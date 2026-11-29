@@ -7,7 +7,7 @@
   "homepage": "https://hale.ngo/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Hale-MTU/landing-page.git"
+    "url": "https://github.com/Hale-MTU/Hale-MTU.github.io.git"
   },
   "scripts": {
     "dev": "next dev --webpack",
