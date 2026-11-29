@@ -74,10 +74,27 @@ export type Messages = {
     /** Goes before the date. */
     updated: string
   }
+  /** The stripe above the header on every page; the link opens Liberapay. */
+  banner: { text: string; link: string }
+  donate: {
+    metaDescription: string
+    title: string
+    why: string[]
+    button: string
+    supportTitle: string
+    supportText: string
+    /** Introduces the plans, which depend on donations growing. */
+    plansIntro: string
+    plans: string[]
+    accountsText: string
+    reports: string
+  }
   nav: {
     primary: string
     docs: string
     blog: string
+    /** The donation page, in the header and the footer. */
+    donate: string
     menu: string
     closeMenu: string
     install: string

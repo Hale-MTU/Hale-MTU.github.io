@@ -124,10 +124,36 @@ const de: Messages = {
     ],
     updated: 'Zuletzt aktualisiert:'
   },
+  banner: {
+    text: 'Die Gesundheits-Apps von Hale sind für alle kostenlos.',
+    link: 'Spende für kostenlose Gesundheits-Apps.'
+  },
+  donate: {
+    metaDescription: 'Warum Hale um Spenden bittet und was deine Spende unterstützen würde.',
+    title: 'Warum wir um Spenden bitten',
+    why: [
+      'Säßen wir dir am Tisch gegenüber, würden wir so anfangen: Die Apps von Hale sind kostenlos, und das sollen sie für alle bleiben. Sie enthalten keine Werbung, und wir verdienen kein Geld mit deinen Daten.',
+      'Trotzdem kostet der Verein Geld. Laut unserer bisher veröffentlichten Buchführung stammen alle Einnahmen aus Spenden. Im September und Oktober 2026 haben wir mehr ausgegeben als eingenommen.',
+      'Du musst nie spenden, um die Apps zu nutzen. Wenn sie dir aber helfen und du 5 € übrig hast, hilfst du uns, die nächste Rechnung zu bezahlen. Danke.'
+    ],
+    button: 'Mit Liberapay spenden',
+    supportTitle: 'Was deine Spende unterstützen würde',
+    supportText: 'Alle Spenden kommen in einen Topf, egal wie hoch sie sind. Sie helfen uns, das zu bezahlen, was wir für den Betrieb von Hale brauchen, etwa E-Mail, Dateispeicher und App-Store-Gebühren.',
+    plansIntro: 'Wenn mehr Spenden eingehen, möchten wir außerdem:',
+    plans: [
+      'eine eigene Infrastruktur für CI aufbauen, das automatische System, das unsere Apps baut und testet',
+      'iOS-Geräte für Entwicklung und Tests kaufen, um die App im Apple-Ökosystem zu veröffentlichen',
+      'Mitwirkende belohnen',
+      'eine Marke bezahlen'
+    ],
+    accountsText: 'Auf Liberapay kannst du den Betrag selbst wählen. Jeden Monat veröffentlichen wir in unserer öffentlichen Buchführung, was wir einnehmen und ausgeben.',
+    reports: 'Monatsberichte und Daten ansehen'
+  },
   nav: {
     primary: 'Hauptnavigation',
     docs: 'Doku',
     blog: 'Blog',
+    donate: 'Für Spendende',
     menu: 'Menü',
     closeMenu: 'Menü schließen',
     install: 'Installieren',

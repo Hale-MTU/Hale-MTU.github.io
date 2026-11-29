@@ -124,10 +124,36 @@ const et: Messages = {
     ],
     updated: 'Viimati uuendatud:'
   },
+  banner: {
+    text: 'Hale terviserakendused on kõigile tasuta.',
+    link: 'Anneta tasuta terviserakenduste toetuseks.'
+  },
+  donate: {
+    metaDescription: 'Miks Hale annetusi palub ja mida sinu annetus toetaks.',
+    title: 'Miks me annetusi palume',
+    why: [
+      'Kui istuksime sinuga ühe laua taga, alustaksime sellest: Hale rakendused on tasuta ja soovime, et need jääksid kõigile tasuta. Neis pole reklaame ja me ei teeni sinu andmetega raha.',
+      'Ühingu tegevus maksab siiski raha. Seni avaldatud raamatupidamise järgi on kogu tulu tulnud annetustest. 2026. aasta septembris ja oktoobris kulutasime rohkem, kui saime.',
+      'Rakenduste kasutamiseks ei pea kunagi annetama. Aga kui neist on sulle abi ja saad 5 € loovutada, aitad meil tasuda järgmise arve. Aitäh!'
+    ],
+    button: 'Anneta Liberapay kaudu',
+    supportTitle: 'Mida sinu annetus toetaks',
+    supportText: 'Kõik annetused lähevad ühte kassasse, olenemata suurusest. Need aitavad tasuda Hale tegevuseks vajaliku eest, näiteks e-posti, failihoidla ja rakendusepoodide tasud.',
+    plansIntro: 'Kui annetusi koguneb rohkem, soovime ka:',
+    plans: [
+      'luua oma CI-taristu ehk automaatse süsteemi, mis meie rakendusi koostab ja testib',
+      'osta arenduseks ja testimiseks iOS-i seadmeid, et rakendus Apple\'i ökosüsteemis välja anda',
+      'tasustada kaastöölisi',
+      'maksta kaubamärgi eest'
+    ],
+    accountsText: 'Liberapays saad summa ise valida. Avaldame iga kuu oma avalikus raamatupidamises, kui palju saame ja kulutame.',
+    reports: 'Vaata kuuaruandeid ja andmeid'
+  },
   nav: {
     primary: 'Põhinavigatsioon',
     docs: 'Juhendid',
     blog: 'Blogi',
+    donate: 'Annetajatele',
     menu: 'Menüü',
     closeMenu: 'Sulge menüü',
     install: 'Paigalda',

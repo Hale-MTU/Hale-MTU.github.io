@@ -124,10 +124,36 @@ const fi: Messages = {
     ],
     updated: 'Päivitetty viimeksi:'
   },
+  banner: {
+    text: 'Halen terveyssovellukset ovat kaikille ilmaisia.',
+    link: 'Lahjoita ilmaisten terveyssovellusten tueksi.'
+  },
+  donate: {
+    metaDescription: 'Miksi Hale pyytää lahjoituksia ja mitä lahjoituksesi tukisi.',
+    title: 'Miksi pyydämme lahjoituksia',
+    why: [
+      'Jos istuisimme kanssasi saman pöydän ääressä, aloittaisimme tästä: Halen sovellukset ovat ilmaisia, ja haluamme niiden pysyvän ilmaisina kaikille. Niissä ei ole mainoksia, emmekä ansaitse rahaa tiedoillasi.',
+      'Yhdistyksen toiminta maksaa silti. Tähän mennessä julkaistussa kirjanpidossamme kaikki tulot ovat lahjoituksia. Syys- ja lokakuussa 2026 käytimme enemmän kuin saimme.',
+      'Sovellusten käyttö ei koskaan edellytä lahjoitusta. Mutta jos niistä on sinulle apua ja voit antaa 5 €, autat meitä maksamaan seuraavan laskun. Kiitos.'
+    ],
+    button: 'Lahjoita Liberapayn kautta',
+    supportTitle: 'Mitä lahjoituksesi tukisi',
+    supportText: 'Kaikki lahjoitukset menevät samaan kassaan niiden koosta riippumatta. Niillä maksetaan Halen toiminnan kuluja, kuten sähköpostia, tiedostojen tallennusta ja sovelluskauppojen maksuja.',
+    plansIntro: 'Kun lahjoitukset kasvavat, haluamme myös:',
+    plans: [
+      'rakentaa oman infrastruktuurin CI:lle eli automaattiselle järjestelmälle, joka kokoaa ja testaa sovelluksemme',
+      'ostaa iOS-laitteita kehitykseen ja testaukseen, jotta voimme julkaista sovelluksen Applen ekosysteemissä',
+      'palkita projektiin osallistuvia',
+      'maksaa tavaramerkin'
+    ],
+    accountsText: 'Voit valita summan itse Liberapayssa. Julkaisemme joka kuukausi julkisessa kirjanpidossamme, mitä saamme ja käytämme.',
+    reports: 'Katso kuukausiraportit ja tiedot'
+  },
   nav: {
     primary: 'Päävalikko',
     docs: 'Ohjeet',
     blog: 'Blogi',
+    donate: 'Lahjoittajille',
     menu: 'Valikko',
     closeMenu: 'Sulje valikko',
     install: 'Asenna',

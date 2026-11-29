@@ -124,10 +124,36 @@ const en: Messages = {
     ],
     updated: 'Last updated:'
   },
+  banner: {
+    text: 'Hale health apps are free to use for everyone.',
+    link: 'Donate to support free health apps.'
+  },
+  donate: {
+    metaDescription: 'Why Hale asks for donations and what your donation would support.',
+    title: 'Why we ask for donations',
+    why: [
+      'If we were sitting across the table from you, we\'d start with this: Hale\'s apps are free, and we want them to stay free for everyone. They have no ads, and we don\'t make money from your data.',
+      'Running the association still costs money. In our public accounts so far, all the income comes from donations. In September and October 2026, we spent more than we received.',
+      'You never have to donate to use the apps. But if they help you and you can spare €5, you\'ll help us pay the next bill. Thank you.'
+    ],
+    button: 'Donate with Liberapay',
+    supportTitle: 'What your donation would support',
+    supportText: 'All donations go into one pot, whatever their size. They help pay for what we need to run Hale, such as email, file storage and app store fees.',
+    plansIntro: 'As donations grow, we also want to:',
+    plans: [
+      'set up our own infrastructure for CI, the automated system that builds and tests our apps',
+      'buy iOS devices for development and testing, so we can release the app on Apple\'s ecosystem',
+      'reward contributors',
+      'pay for a trademark'
+    ],
+    accountsText: 'You can choose your own amount on Liberapay. Each month, we publish what we receive and spend in our public accounts.',
+    reports: 'See the monthly reports and data'
+  },
   nav: {
     primary: 'Primary navigation',
     docs: 'Docs',
     blog: 'Blog',
+    donate: 'For donors',
     menu: 'Menu',
     closeMenu: 'Close menu',
     install: 'Install',

@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1
     },
     ...locales.flatMap((locale) =>
-      ['', ...apps.map((app) => `${app}/`), 'privacy/'].map((path) => ({
+      ['', ...apps.map((app) => `${app}/`), 'donate/', 'privacy/'].map((path) => ({
         url: `https://hale.ngo/${locale}/${path}`,
         lastModified,
         changeFrequency: 'weekly' as const,

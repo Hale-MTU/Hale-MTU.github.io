@@ -22,7 +22,7 @@ export function NavMenu({
 
   // The sidebar is only for narrow screens, so widening the window closes it.
   useEffect(() => {
-    const wide = window.matchMedia('(min-width: 761px)')
+    const wide = window.matchMedia('(min-width: 1181px)')
     const closeWhenWide = () => {
       if (wide.matches) drawer.current?.close()
     }

@@ -124,10 +124,36 @@ const fr: Messages = {
     ],
     updated: 'Dernière mise à jour :'
   },
+  banner: {
+    text: 'Les applis de santé Hale sont gratuites pour tout le monde.',
+    link: 'Faites un don pour soutenir des applis de santé gratuites.'
+  },
+  donate: {
+    metaDescription: 'Pourquoi Hale demande des dons et ce que le vôtre soutiendrait.',
+    title: 'Pourquoi nous demandons des dons',
+    why: [
+      'Si nous étions à la même table que vous, nous commencerions ainsi : les applis Hale sont gratuites et nous voulons qu\'elles le restent pour tout le monde. Elles ne contiennent pas de publicité et nous ne gagnons pas d\'argent avec vos données.',
+      'Faire vivre l\'association a tout de même un coût. Dans les comptes publiés jusqu\'ici, toutes les recettes proviennent de dons. En septembre et octobre 2026, nous avons dépensé plus que nous n\'avons reçu.',
+      'Vous n\'aurez jamais à faire un don pour utiliser les applis. Mais si elles vous aident et que vous pouvez donner 5 €, vous nous aiderez à payer la prochaine facture. Merci.'
+    ],
+    button: 'Faire un don avec Liberapay',
+    supportTitle: 'Ce que votre don soutiendrait',
+    supportText: 'Tous les dons vont dans un pot commun, quel que soit leur montant. Ils aident à payer ce dont nous avons besoin pour faire vivre Hale, comme l\'e-mail, le stockage de fichiers et les frais des boutiques d\'applis.',
+    plansIntro: 'À mesure que les dons augmenteront, nous voulons aussi :',
+    plans: [
+      'mettre en place notre propre infrastructure de CI, le système automatique qui compile et teste nos applis',
+      'acheter des appareils iOS pour le développement et les tests, afin de publier l\'appli dans l\'écosystème Apple',
+      'récompenser les personnes qui contribuent au projet',
+      'payer le dépôt d\'une marque'
+    ],
+    accountsText: 'Sur Liberapay, vous choisissez le montant. Chaque mois, nous publions dans nos comptes publics ce que nous recevons et dépensons.',
+    reports: 'Voir les rapports mensuels et les données'
+  },
   nav: {
     primary: 'Navigation principale',
     docs: 'Documentation',
     blog: 'Blog',
+    donate: 'Pour les donateurs',
     menu: 'Menu',
     closeMenu: 'Fermer le menu',
     install: 'Installer',
