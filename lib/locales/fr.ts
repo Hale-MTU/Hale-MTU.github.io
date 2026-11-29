@@ -146,7 +146,7 @@ const fr: Messages = {
     cards: [
       {
         title: 'Toutes vos mesures au même endroit',
-        text: "Activité, sommeil, cœur, corps, hydratation, nutrition et cycle sur un seul tableau de bord quotidien. Tendances, statistiques et écrans détaillés s'ouvrent d'un simple appui quand vous voulez savoir ce qui a changé.",
+        text: "Activité, sommeil, cœur, corps, hydratation, nutrition et cycle sur un seul tableau de bord quotidien. Tendances, statistiques et écrans détaillés s'ouvrent d'un simple appui quand vous voulez savoir ce qui a changé. Chaque tuile se règle de petite à grande, et les pas, les boissons et le sommeil affichent un graphique quand ils ont la place.",
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const fr: Messages = {
       },
       {
         title: 'Fonctionne avec votre montre',
-        text: "Les montres Garmin et Wear OS et la balance Xiaomi se synchronisent via OpenWatch, du même projet ; tout autre objet connecté via Gadgetbridge ou l'application du fabricant. Tout arrive dans Santé Connect et dans un seul tableau de bord. Avec OpenWatch sur le téléphone, les deux applications partagent un même profil corporel, le tableau de bord affiche la batterie de votre montre avec un bouton de synchronisation, et un enregistrement peut utiliser la fréquence cardiaque de la montre.",
+        text: "Les montres Garmin et Wear OS et la balance Xiaomi se synchronisent via OpenWatch, du même projet ; tout autre objet connecté via Gadgetbridge ou l'application du fabricant. Tout arrive dans Santé Connect et dans un seul tableau de bord. Avec OpenWatch sur le téléphone, les deux applications partagent un même profil corporel et l'objectif d'eau quotidien, le tableau de bord affiche la batterie de votre montre avec un bouton de synchronisation, et un enregistrement peut utiliser la fréquence cardiaque de la montre.",
         accent: '#a07b00'
       },
       {

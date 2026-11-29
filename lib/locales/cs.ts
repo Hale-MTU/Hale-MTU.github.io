@@ -146,7 +146,7 @@ const cs: Messages = {
     cards: [
       {
         title: 'Všechny metriky na jednom místě',
-        text: 'Aktivita, spánek, srdce, tělo, hydratace, výživa a cyklus v jednom denním přehledu. Trendy, statistiky a podrobné obrazovky máte o klepnutí dál, když chcete vědět, co se změnilo.',
+        text: 'Aktivita, spánek, srdce, tělo, hydratace, výživa a cyklus v jednom denním přehledu. Trendy, statistiky a podrobné obrazovky máte o klepnutí dál, když chcete vědět, co se změnilo. Každou dlaždici lze nastavit od malé po velkou a kroky, nápoje a spánek při dostatku místa kreslí graf.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const cs: Messages = {
       },
       {
         title: 'Funguje s vašimi hodinkami',
-        text: 'Hodinky Garmin a Wear OS a váha Xiaomi se synchronizují přes OpenWatch ze stejného projektu, jakékoli jiné nositelné zařízení přes Gadgetbridge nebo aplikaci výrobce. Vše končí v Health Connect a v jednom společném přehledu. S OpenWatch v telefonu mají obě aplikace jeden tělesný profil, přehled ukazuje baterii hodinek s tlačítkem pro synchronizaci a záznam může využít tep z hodinek.',
+        text: 'Hodinky Garmin a Wear OS a váha Xiaomi se synchronizují přes OpenWatch ze stejného projektu, jakékoli jiné nositelné zařízení přes Gadgetbridge nebo aplikaci výrobce. Vše končí v Health Connect a v jednom společném přehledu. S OpenWatch v telefonu mají obě aplikace jeden tělesný profil a denní cíl pitného režimu, přehled ukazuje baterii hodinek s tlačítkem pro synchronizaci a záznam může využít tep z hodinek.',
         accent: '#a07b00'
       },
       {

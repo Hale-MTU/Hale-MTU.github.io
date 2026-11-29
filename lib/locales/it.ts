@@ -146,7 +146,7 @@ const it: Messages = {
     cards: [
       {
         title: 'Tutte le metriche in un unico posto',
-        text: "Attività, sonno, cuore, corpo, idratazione, nutrizione e ciclo in un'unica dashboard giornaliera. Tendenze, statistiche e schermate di dettaglio sono a un tocco di distanza quando vuoi capire cosa è cambiato.",
+        text: "Attività, sonno, cuore, corpo, idratazione, nutrizione e ciclo in un'unica dashboard giornaliera. Tendenze, statistiche e schermate di dettaglio sono a un tocco di distanza quando vuoi capire cosa è cambiato. Ogni riquadro va da piccolo a grande, e passi, bevande e sonno disegnano un grafico quando hanno spazio.",
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const it: Messages = {
       },
       {
         title: 'Funziona con il tuo orologio',
-        text: "Gli orologi Garmin e Wear OS e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare e una registrazione può usare il battito dell'orologio.",
+        text: "Gli orologi Garmin e Wear OS e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo e l'obiettivo giornaliero d'acqua, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare e una registrazione può usare il battito dell'orologio.",
         accent: '#a07b00'
       },
       {

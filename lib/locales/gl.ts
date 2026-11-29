@@ -146,7 +146,7 @@ const gl: Messages = {
     cards: [
       {
         title: 'Todas as métricas nun só lugar',
-        text: 'Actividade, sono, corazón, corpo, hidratación, nutrición e ciclo nun panel diario. As tendencias, as estatísticas e as pantallas de detalle están a un toque cando queres saber que cambiou.',
+        text: 'Actividade, sono, corazón, corpo, hidratación, nutrición e ciclo nun panel diario. As tendencias, as estatísticas e as pantallas de detalle están a un toque cando queres saber que cambiou. Cada tarxeta pode ir de pequena a grande, e os pasos, as bebidas e o sono debuxan un gráfico cando teñen espazo.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const gl: Messages = {
       },
       {
         title: 'Funciona co teu reloxo',
-        text: 'Os reloxos Garmin e Wear OS e a báscula Xiaomi sincronízanse a través de OpenWatch, do mesmo proxecto; calquera outro wearable, con Gadgetbridge ou coa app do fabricante. Todo chega a Health Connect e a un único panel. Con OpenWatch no teléfono, as dúas apps comparten un perfil corporal, o panel mostra a batería do teu reloxo cun botón para sincronizar e unha gravación pode usar a frecuencia cardíaca do reloxo.',
+        text: 'Os reloxos Garmin e Wear OS e a báscula Xiaomi sincronízanse a través de OpenWatch, do mesmo proxecto; calquera outro wearable, con Gadgetbridge ou coa app do fabricante. Todo chega a Health Connect e a un único panel. Con OpenWatch no teléfono, as dúas apps comparten un perfil corporal e o obxectivo diario de auga, o panel mostra a batería do teu reloxo cun botón para sincronizar e unha gravación pode usar a frecuencia cardíaca do reloxo.',
         accent: '#a07b00'
       },
       {

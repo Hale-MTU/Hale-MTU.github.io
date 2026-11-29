@@ -146,7 +146,7 @@ const pl: Messages = {
     cards: [
       {
         title: 'Wszystkie wskaźniki w jednym miejscu',
-        text: 'Aktywność, sen, serce, ciało, nawodnienie, odżywianie i cykl w jednym dziennym panelu. Trendy, statystyki i ekrany szczegółów są o jedno dotknięcie dalej, gdy chcesz wiedzieć, co się zmieniło.',
+        text: 'Aktywność, sen, serce, ciało, nawodnienie, odżywianie i cykl w jednym dziennym panelu. Trendy, statystyki i ekrany szczegółów są o jedno dotknięcie dalej, gdy chcesz wiedzieć, co się zmieniło. Każdy kafelek ma rozmiar od małego do dużego, a kroki, napoje i sen rysują wykres, gdy mają miejsce.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const pl: Messages = {
       },
       {
         title: 'Działa z Twoim zegarkiem',
-        text: 'Zegarki Garmin i Wear OS oraz waga Xiaomi synchronizują się przez OpenWatch z tego samego projektu, każde inne urządzenie noszone przez Gadgetbridge lub aplikację producenta. Wszystko trafia do Health Connect i do jednego wspólnego panelu. Z OpenWatch na telefonie obie aplikacje mają jeden profil ciała, panel pokazuje baterię zegarka z przyciskiem synchronizacji, a nagrywanie może korzystać z tętna z zegarka.',
+        text: 'Zegarki Garmin i Wear OS oraz waga Xiaomi synchronizują się przez OpenWatch z tego samego projektu, każde inne urządzenie noszone przez Gadgetbridge lub aplikację producenta. Wszystko trafia do Health Connect i do jednego wspólnego panelu. Z OpenWatch na telefonie obie aplikacje mają jeden profil ciała i dzienny cel nawodnienia, panel pokazuje baterię zegarka z przyciskiem synchronizacji, a nagrywanie może korzystać z tętna z zegarka.',
         accent: '#a07b00'
       },
       {

@@ -146,7 +146,7 @@ const pt: Messages = {
     cards: [
       {
         title: 'Todas as métricas num só lugar',
-        text: 'Atividade, sono, coração, corpo, hidratação, nutrição e ciclo num painel diário. As tendências, as estatísticas e os ecrãs de detalhe estão a um toque de distância quando quiser saber o que mudou.',
+        text: 'Atividade, sono, coração, corpo, hidratação, nutrição e ciclo num painel diário. As tendências, as estatísticas e os ecrãs de detalhe estão a um toque de distância quando quiser saber o que mudou. Cada mosaico pode ir de pequeno a grande, e os passos, as bebidas e o sono desenham um gráfico quando têm espaço.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const pt: Messages = {
       },
       {
         title: 'Funciona com o seu relógio',
-        text: 'Os relógios Garmin e Wear OS e a balança Xiaomi sincronizam através do OpenWatch, do mesmo projeto; qualquer outro wearable através do Gadgetbridge ou da aplicação do fabricante. Tudo chega ao Health Connect e a um único painel. Com o OpenWatch no telemóvel, as duas aplicações partilham um perfil corporal, o painel mostra a bateria do seu relógio com um botão para sincronizar e uma gravação pode usar a frequência cardíaca do relógio.',
+        text: 'Os relógios Garmin e Wear OS e a balança Xiaomi sincronizam através do OpenWatch, do mesmo projeto; qualquer outro wearable através do Gadgetbridge ou da aplicação do fabricante. Tudo chega ao Health Connect e a um único painel. Com o OpenWatch no telemóvel, as duas aplicações partilham um perfil corporal e o objetivo diário de água, o painel mostra a bateria do seu relógio com um botão para sincronizar e uma gravação pode usar a frequência cardíaca do relógio.',
         accent: '#a07b00'
       },
       {

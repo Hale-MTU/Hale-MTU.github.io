@@ -146,7 +146,7 @@ const fi: Messages = {
     cards: [
       {
         title: 'Kaikki mittarit yhdessä paikassa',
-        text: 'Aktiivisuus, uni, sydän, keho, nesteytys, ravinto ja kierto samassa päivän yhteenvedossa. Trendit, tilastot ja yksityiskohtaiset näkymät ovat yhden napautuksen päässä, kun haluat tietää, mikä muuttui.',
+        text: 'Aktiivisuus, uni, sydän, keho, nesteytys, ravinto ja kierto samassa päivän yhteenvedossa. Trendit, tilastot ja yksityiskohtaiset näkymät ovat yhden napautuksen päässä, kun haluat tietää, mikä muuttui. Jokaisen ruudun koon voi valita pienestä suureen, ja askeleet, juomat ja uni piirtävät kaavion, kun tilaa on.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const fi: Messages = {
       },
       {
         title: 'Toimii kellosi kanssa',
-        text: 'Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili, yhteenveto näyttää kellon akun ja synkronointipainikkeen, ja tallennus voi käyttää kellon sykettä.',
+        text: 'Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili ja päivittäinen juomatavoite, yhteenveto näyttää kellon akun ja synkronointipainikkeen, ja tallennus voi käyttää kellon sykettä.',
         accent: '#a07b00'
       },
       {

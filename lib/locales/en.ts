@@ -146,7 +146,7 @@ const en: Messages = {
     cards: [
       {
         title: 'Every metric in one place',
-        text: 'Activity, sleep, heart, body, hydration, nutrition, and cycle on one daily dashboard. Trends, statistics, and detail screens are one tap deeper when you want to know what changed.',
+        text: 'Activity, sleep, heart, body, hydration, nutrition, and cycle on one daily dashboard. Trends, statistics, and detail screens are one tap deeper when you want to know what changed. Each tile can be sized from small to large, and steps, beverages, and sleep draw a chart when they have room.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const en: Messages = {
       },
       {
         title: 'Works with your watch',
-        text: "Garmin and Wear OS watches and the Xiaomi scale sync through OpenWatch, from the same project; any other wearable through Gadgetbridge or your vendor's app. Everything lands in Health Connect and in one unified dashboard. With OpenWatch on the phone, the two apps keep one body profile, the dashboard shows your watch's battery with a sync button, and a recording can use the watch's heart rate.",
+        text: "Garmin and Wear OS watches and the Xiaomi scale sync through OpenWatch, from the same project; any other wearable through Gadgetbridge or your vendor's app. Everything lands in Health Connect and in one unified dashboard. With OpenWatch on the phone, the two apps keep one body profile and the daily water goal, the dashboard shows your watch's battery with a sync button, and a recording can use the watch's heart rate.",
         accent: '#a07b00'
       },
       {

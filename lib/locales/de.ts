@@ -146,7 +146,7 @@ const de: Messages = {
     cards: [
       {
         title: 'Alle Messwerte an einem Ort',
-        text: 'Aktivität, Schlaf, Herz, Körper, Hydrierung, Ernährung und Zyklus auf einer Tagesübersicht. Trends, Statistiken und Detailseiten sind nur einen Tipp entfernt, wenn du wissen willst, was sich verändert hat.',
+        text: 'Aktivität, Schlaf, Herz, Körper, Hydrierung, Ernährung und Zyklus auf einer Tagesübersicht. Trends, Statistiken und Detailseiten sind nur einen Tipp entfernt, wenn du wissen willst, was sich verändert hat. Jede Kachel lässt sich von klein bis groß einstellen, und Schritte, Getränke und Schlaf zeigen ein Diagramm, wenn sie Platz haben.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const de: Messages = {
       },
       {
         title: 'Funktioniert mit deiner Uhr',
-        text: 'Garmin- und Wear-OS-Uhren und die Xiaomi-Waage synchronisieren über OpenWatch aus demselben Projekt, jedes andere Wearable über Gadgetbridge oder die App des Herstellers. Alles landet in Health Connect und in einer gemeinsamen Übersicht. Mit OpenWatch auf dem Telefon teilen sich beide Apps ein Körperprofil, die Übersicht zeigt den Akku deiner Uhr mit einer Schaltfläche zum Synchronisieren, und eine Aufzeichnung kann die Herzfrequenz der Uhr nutzen.',
+        text: 'Garmin- und Wear-OS-Uhren und die Xiaomi-Waage synchronisieren über OpenWatch aus demselben Projekt, jedes andere Wearable über Gadgetbridge oder die App des Herstellers. Alles landet in Health Connect und in einer gemeinsamen Übersicht. Mit OpenWatch auf dem Telefon teilen sich beide Apps ein Körperprofil und das tägliche Trinkziel, die Übersicht zeigt den Akku deiner Uhr mit einer Schaltfläche zum Synchronisieren, und eine Aufzeichnung kann die Herzfrequenz der Uhr nutzen.',
         accent: '#a07b00'
       },
       {

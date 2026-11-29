@@ -146,7 +146,7 @@ const et: Messages = {
     cards: [
       {
         title: 'Kõik näitajad ühes kohas',
-        text: 'Aktiivsus, uni, süda, keha, vedelikutarbimine, toitumine ja tsükkel ühes päevakokkuvõttes. Trendid, statistika ja üksikasjalikud vaated on ühe puudutuse kaugusel, kui tahad teada, mis muutus.',
+        text: 'Aktiivsus, uni, süda, keha, vedelikutarbimine, toitumine ja tsükkel ühes päevakokkuvõttes. Trendid, statistika ja üksikasjalikud vaated on ühe puudutuse kaugusel, kui tahad teada, mis muutus. Iga paani suurust saab muuta väikesest suureni ning sammud, joogid ja uni joonistavad graafiku, kui ruumi on.',
         accent: '#0f766e'
       },
       {
@@ -161,7 +161,7 @@ const et: Messages = {
       },
       {
         title: 'Töötab sinu kellaga',
-        text: "Garmini ja Wear OS-i kellad ning Xiaomi kaal sünkroonivad sama projekti OpenWatchi kaudu, mis tahes muu kantav seade Gadgetbridge'i või tootja rakenduse kaudu. Kõik jõuab Health Connecti ja ühte ühisesse kokkuvõttesse. Kui telefonis on OpenWatch, on mõlemal rakendusel üks kehaprofiil, kokkuvõte näitab kella akut koos sünkroonimisnupuga ja salvestus saab kasutada kella pulssi.",
+        text: "Garmini ja Wear OS-i kellad ning Xiaomi kaal sünkroonivad sama projekti OpenWatchi kaudu, mis tahes muu kantav seade Gadgetbridge'i või tootja rakenduse kaudu. Kõik jõuab Health Connecti ja ühte ühisesse kokkuvõttesse. Kui telefonis on OpenWatch, on mõlemal rakendusel üks kehaprofiil ja päevane vee-eesmärk, kokkuvõte näitab kella akut koos sünkroonimisnupuga ja salvestus saab kasutada kella pulssi.",
         accent: '#a07b00'
       },
       {
