@@ -1,4 +1,5 @@
 import type { Locale } from './i18n'
+import type { websitePrivacyLinks } from './links'
 import cs from './locales/cs'
 import de from './locales/de'
 import en from './locales/en'
@@ -57,6 +58,21 @@ export type Messages = {
     steps: string[]
     statusTitle: string
     statusText: string
+  }
+  /** The website's own privacy notice, not the apps'. */
+  websitePrivacy: {
+    metaDescription: string
+    title: string
+    intro: string
+    /** Introduces the links to each app's policy. */
+    appsIntro: string
+    sections: {
+      title: string
+      text: string[]
+      link?: { hrefKey: keyof typeof websitePrivacyLinks; label: string }
+    }[]
+    /** Goes before the date. */
+    updated: string
   }
   nav: {
     primary: string

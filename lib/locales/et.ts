@@ -13,7 +13,7 @@ const et: Messages = {
   hale: {
     eyebrow: 'Tasuta võrguühenduseta terviserakendused Androidile',
     title: 'Sinu terviseandmed, sinu telefonis ja mitte kusagil mujal.',
-    text: 'Hale MTÜ on mittetulundusühing rakenduste OpenVitals, OpenWatch ja OpenBridge taga: ei kontosid, ei reklaame, ei analüütikat, ei pilve.',
+    text: 'Hale MTÜ on mittetulundusühing rakenduste OpenVitals, OpenWatch ja OpenBridge taga. Rakendustes pole kontosid, reklaame, analüütikat ega pilve.',
     appsLabel: 'Rakendused',
     apps: {
       openvitals: { text: 'Töölaud. Loeb sinu Health Connecti kirjeid ja teeb neist päevavaate; impordib, salvestab ja logib, kõik telefonis.', link: 'OpenVitalsist lähemalt' },
@@ -25,7 +25,7 @@ const et: Messages = {
     principlesTitle: 'Mis on kolmel rakendusel ühist',
     principles: [
       { title: 'Ei kontot, ei Hale pilve', text: 'Midagi pole vaja registreerida ja Hale serverit pole. Sinu kirjed jäävad Androidi Health Connecti, kui sa ise neid edasi ei saada.' },
-      { title: 'Ei reklaame, ei analüütikat', text: 'Üheski rakenduses pole jälgimis-SDK-sid ega äri sinu andmetega.' },
+      { title: 'Rakendustes pole reklaame ega analüütikat', text: 'Üheski rakenduses pole jälgimis-SDK-sid ega äri sinu andmetega.' },
       { title: 'Vaba ja avatud lähtekoodiga', text: 'Iga rakendus on vaba tarkvara AGPL-3.0-or-later litsentsi all ja selle lähtekood on GitHubis.' },
       { title: 'Mittetulundusühingu hallata', text: 'Hale MTÜ on mittetulundusühing. Ühingu tulu läheb ainult põhikirjaliste eesmärkide täitmiseks ja seda ei jagata.' }
     ],
@@ -65,6 +65,64 @@ const et: Messages = {
     ],
     statusTitle: 'Kus asi on',
     statusText: 'Ükski veebiteenus pole veel ühendatud ja jagamise liides on praegu ainult OpenVitalsi testversioonides. Jälgi tööd GitHubis.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Mida hale.ngo külastamisel kogub: küpsisteta statistika, keeleküpsis ja majutuse logid.',
+    title: 'Veebilehe privaatsus',
+    intro: 'See teave käib veebilehe hale.ngo, mitte rakenduste kohta. Rakendustes pole analüütikat.',
+    appsIntro: 'Igal rakendusel on oma privaatsuspoliitika:',
+    sections: [
+      {
+        title: 'Kes vastutab',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), Eestis registreeritud mittetulundusühing, registrikood 80677610. Kontakt: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Veebilehe statistika',
+        text: [
+          'Külastuste mõõtmiseks kasutame teenust Plausible Analytics, mis töötleb neid andmeid meie nimel. See salvestab vaadatud lehe, veebilehe või kampaania, mille kaudu tulid, sinu brauseri, operatsioonisüsteemi ja seadme tüübi, ligikaudse asukoha (riik, piirkond ja linn), külastuse aja, kui kaugele sa kerid ja kui kauaks jääd. Samuti salvestab see klõpsud teistele veebilehtedele viivatel linkidel ja failide allalaadimised.',
+          'Plausible ei kasuta küpsiseid ega salvesta sinu seadmesse midagi. Sinu IP-aadressi ja brauseri andmete (User-Agent) põhjal teeb see kindlaks asukoha ja seadme tüübi ning loob tunnuse, mis eristab külastusi. Tunnus põhineb juhuslikul väärtusel, mis kustutatakse iga 24 tunni järel. Plausible ei salvesta sinu IP-aadressi ega täielikku User-Agenti.',
+          'Mõni aadress, näiteks hale.ngo/, suunab sind edasi veebilehe teisele lehele. Siis lisatakse lingile korraks selle lehe aadress, kust sa tulid, ilma otsinguparameetriteta, et saaksime mõõta, kust külastused tulevad. Uus leht eemaldab selle aadressiribalt.'
+        ]
+      },
+      {
+        title: 'Miks me statistikat kasutame',
+        text: [
+          'Kasutame seda, et mõista, kuidas inimesed veebilehe leiavad ja seda kasutavad, ning et seda paremaks muuta. Õiguslik alus on meie õigustatud huvi (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f).'
+        ]
+      },
+      {
+        title: 'Kus ja kui kaua statistikat hoitakse',
+        text: [
+          'Plausible hoiab külastajate andmeid ELis. Säilitame statistikat seni, kuni kasutame Plausible\'it, kui me seda varem ei kustuta.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Plausible\'i andmepoliitika' }
+      },
+      {
+        title: 'Keeleküpsis',
+        text: [
+          'Kui avad lehe, salvestab veebileht selle keele kuni üheks aastaks küpsisesse NEXT_LOCALE, et hale.ngo/ avaneks järgmisel korral samas keeles. Seda ei kasutata statistika jaoks ja saad selle brauseris kustutada.'
+        ]
+      },
+      {
+        title: 'Majutus ja annetusnupp',
+        text: [
+          'Veebileht on majutatud GitHub Pagesis. GitHub logib turvalisuse huvides külastajate IP-aadresse ja võib neid töödelda väljaspool ELi. Õiguslik alus on meie õigustatud huvi turvalise ja toimiva veebilehe vastu (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f).',
+          'OpenVitalsi lehel olev annetusnupu pilt laaditakse aadressilt liberapay.com, seega saab Liberapay pildi laadimisel sinu IP-aadressi.'
+        ],
+        link: { hrefKey: 'github', label: 'GitHubi privaatsusteade' }
+      },
+      {
+        title: 'Sinu õigused',
+        text: [
+          'Võid küsida meilt juurdepääsu oma isikuandmetele, nende parandamist, kustutamist või töötlemise piiramist. Samuti võid esitada nende töötlemisele vastuväite. Kirjuta aadressil hello@hale.ngo. Me ei pruugi suuta kindlaks teha, milline statistika on sinu oma, sest Plausible ei loo püsivat tunnust.',
+          'Võid esitada kaebuse ka oma andmekaitseasutusele. Eestis on see Andmekaitse Inspektsioon.'
+        ],
+        link: { hrefKey: 'authority', label: 'Andmekaitse Inspektsioon' }
+      }
+    ],
+    updated: 'Viimati uuendatud:'
   },
   nav: {
     primary: 'Põhinavigatsioon',

@@ -13,7 +13,7 @@ const zh: Messages = {
   hale: {
     eyebrow: '面向 Android 的免费离线健康应用',
     title: '你的健康数据只在你的手机里，不在别处。',
-    text: 'Hale MTÜ 是 OpenVitals、OpenWatch 和 OpenBridge 背后的非营利协会：没有账户、没有广告、没有分析、没有云端。',
+    text: 'Hale MTÜ 是 OpenVitals、OpenWatch 和 OpenBridge 背后的非营利协会。这些应用没有账户、没有广告、没有分析、没有云端。',
     appsLabel: '应用',
     apps: {
       openvitals: { text: '仪表板。读取你的 Health Connect 记录并整理成每日视图；导入、记录和手动录入，全部在手机上完成。', link: '关于 OpenVitals' },
@@ -25,7 +25,7 @@ const zh: Messages = {
     principlesTitle: '三款应用的共同点',
     principles: [
       { title: '没有账户，没有 Hale 云', text: '无需注册，也没有 Hale 服务器。除非你自己选择转出，你的记录一直留在 Android 的 Health Connect 中。' },
-      { title: '没有广告，没有分析', text: '所有应用都不含追踪 SDK，也没有任何基于你数据的生意。' },
+      { title: '应用内没有广告和分析', text: '所有应用都不含追踪 SDK，也没有任何基于你数据的生意。' },
       { title: '自由开源', text: '每款应用都是采用 AGPL-3.0-or-later 许可的自由软件，源代码在 GitHub 上。' },
       { title: '由非营利协会运营', text: 'Hale MTÜ 是一家非营利协会。它的收入只用于章程目标，从不分配。' }
     ],
@@ -65,6 +65,64 @@ const zh: Messages = {
     ],
     statusTitle: '目前进展',
     statusText: '目前还没有连接任何在线服务，共享 API 暂时只在 OpenVitals 的测试版本中提供。可以在 GitHub 上关注进展。'
+  },
+  websitePrivacy: {
+    metaDescription: '访问 hale.ngo 时会收集哪些信息：不使用 Cookie 的统计、语言 Cookie 和托管日志。',
+    title: '网站隐私',
+    intro: '本说明适用于 hale.ngo 网站，不适用于应用。应用中没有分析功能。',
+    appsIntro: '每款应用都有各自的隐私政策：',
+    sections: [
+      {
+        title: '谁负责处理数据',
+        text: [
+          'Mittetulundusühing Hale（Hale MTÜ），在爱沙尼亚注册的非营利协会，注册号 80677610。联系方式：hello@hale.ngo。'
+        ]
+      },
+      {
+        title: '网站统计',
+        text: [
+          '我们使用 Plausible Analytics 统计访问情况，它代表我们处理这些数据。它会记录你查看的页面、来源网站或推广活动、浏览器、操作系统和设备类型、大致位置（国家、地区和城市）、访问时间、页面滚动深度和停留时间，也会记录你点击的外部网站链接和下载的文件。',
+          'Plausible 不使用 Cookie，也不会在你的设备上存储任何内容。它根据你的 IP 地址和浏览器信息（User-Agent）判断位置和设备类型，并生成用于区分访问的标识符。生成标识符所用的随机值每 24 小时删除一次。Plausible 不会存储你的 IP 地址或完整的 User-Agent。',
+          'hale.ngo/ 等部分网址会将你转到网站的其他页面。此时，你来源页面的网址（不含搜索参数）会短暂添加到链接中，以便我们统计访问来源。新页面会将它从地址栏中移除。'
+        ]
+      },
+      {
+        title: '为什么使用统计',
+        text: [
+          '我们用这些统计了解人们如何找到和使用网站，并加以改进。法律依据是我们为此目的所拥有的正当利益（GDPR 第 6(1)(f) 条）。'
+        ]
+      },
+      {
+        title: '统计数据的存储位置和期限',
+        text: [
+          'Plausible 将访客数据存储在欧盟境内。除非我们提前删除，否则统计数据会在我们使用 Plausible 期间一直保留。'
+        ],
+        link: { hrefKey: 'plausible', label: 'Plausible 数据政策' }
+      },
+      {
+        title: '语言 Cookie',
+        text: [
+          '当你打开页面时，网站会将页面语言保存在名为 NEXT_LOCALE 的 Cookie 中，最长保存一年，以便下次用该语言打开 hale.ngo/。它不用于统计，你可以在浏览器中将其删除。'
+        ]
+      },
+      {
+        title: '托管和捐赠按钮',
+        text: [
+          '本网站托管在 GitHub Pages 上。GitHub 出于安全目的记录访客的 IP 地址，并可能在欧盟境外处理这些地址。法律依据是我们在维护网站安全和正常运行方面的正当利益（GDPR 第 6(1)(f) 条）。',
+          'OpenVitals 页面上的捐赠按钮图片从 liberapay.com 加载，因此 Liberapay 会在加载图片时收到你的 IP 地址。'
+        ],
+        link: { hrefKey: 'github', label: 'GitHub 隐私声明' }
+      },
+      {
+        title: '你的权利',
+        text: [
+          '你可以要求访问、更正或删除你的个人数据，或限制对这些数据的处理，也可以反对处理这些数据。请发送邮件至 hello@hale.ngo。由于 Plausible 不会生成永久标识符，我们可能无法确定哪些统计数据属于你。',
+          '你也可以向当地的数据保护机构投诉。在爱沙尼亚，该机构是数据保护监察局。'
+        ],
+        link: { hrefKey: 'authority', label: '爱沙尼亚数据保护监察局' }
+      }
+    ],
+    updated: '最后更新：'
   },
   nav: {
     primary: '主导航',

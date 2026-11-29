@@ -13,7 +13,7 @@ const it: Messages = {
   hale: {
     eyebrow: 'App per la salute gratuite e offline per Android',
     title: 'I tuoi dati sulla salute, sul tuo telefono e da nessun\'altra parte.',
-    text: 'Hale MTÜ è l\'associazione senza scopo di lucro dietro OpenVitals, OpenWatch e OpenBridge: niente account, niente pubblicità, niente analitiche, niente cloud.',
+    text: 'Hale MTÜ è l\'associazione senza scopo di lucro dietro OpenVitals, OpenWatch e OpenBridge. Le app non hanno account, pubblicità, analitiche né cloud.',
     appsLabel: 'Le app',
     apps: {
       openvitals: { text: 'Il cruscotto. Legge i tuoi record di Health Connect e li trasforma in una vista giornaliera; importa, registra e annota, tutto sul telefono.', link: 'Informazioni su OpenVitals' },
@@ -25,7 +25,7 @@ const it: Messages = {
     principlesTitle: 'Cosa hanno in comune le tre app',
     principles: [
       { title: 'Nessun account, nessun cloud Hale', text: 'Niente da registrare e nessun server Hale. I tuoi dati restano in Health Connect di Android, a meno che tu non scelga di inoltrarli.' },
-      { title: 'Niente pubblicità, niente analitiche', text: 'Nessun SDK di tracciamento in nessuna app e nessun business costruito sui tuoi dati.' },
+      { title: 'Niente pubblicità né analitiche nelle app', text: 'Nessun SDK di tracciamento in nessuna app e nessun business costruito sui tuoi dati.' },
       { title: 'Libere e open source', text: 'Ogni app è software libero con licenza AGPL-3.0-or-later e il suo codice è su GitHub.' },
       { title: 'Gestite da un\'associazione senza scopo di lucro', text: 'Hale MTÜ è un\'associazione senza scopo di lucro. Le sue entrate servono solo ai suoi scopi e non vengono mai distribuite.' }
     ],
@@ -65,6 +65,64 @@ const it: Messages = {
     ],
     statusTitle: 'A che punto è',
     statusText: 'Nessun servizio online è ancora collegato e per ora l\'API di condivisione è presente solo nelle versioni di prova di OpenVitals. Segui il lavoro su GitHub.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Cosa raccoglie hale.ngo quando lo visiti: statistiche senza cookie, un cookie per la lingua e i log dell\'hosting.',
+    title: 'Privacy del sito web',
+    intro: 'Questa informativa riguarda il sito hale.ngo, non le app. Le app non contengono analitiche.',
+    appsIntro: 'Ogni app ha la propria informativa sulla privacy:',
+    sections: [
+      {
+        title: 'Chi è il titolare',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), associazione senza scopo di lucro registrata in Estonia, numero di registro 80677610. Contatto: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Statistiche del sito',
+        text: [
+          'Per misurare le visite usiamo Plausible Analytics, che tratta questi dati per nostro conto. Registra la pagina che visualizzi, il sito o la campagna da cui arrivi, il browser, il sistema operativo e il tipo di dispositivo, la tua posizione approssimativa (paese, regione e città), l\'ora della visita, fin dove scorri la pagina e quanto tempo resti. Registra anche i clic sui link ad altri siti e i download di file.',
+          'Plausible non usa cookie e non salva nulla sul tuo dispositivo. Usa il tuo indirizzo IP e i dati del browser (User-Agent) per ricavare la posizione e il tipo di dispositivo e per creare un identificatore che distingue le visite. L\'identificatore si basa su un valore casuale che viene eliminato ogni 24 ore. Plausible non conserva il tuo indirizzo IP né lo User-Agent completo.',
+          'Alcuni indirizzi, come hale.ngo/, ti reindirizzano a un\'altra pagina del sito. In quel momento l\'indirizzo della pagina da cui arrivi, senza i parametri di ricerca, viene aggiunto brevemente al link per misurare la provenienza delle visite. La nuova pagina lo rimuove dalla barra degli indirizzi.'
+        ]
+      },
+      {
+        title: 'Perché usiamo le statistiche',
+        text: [
+          'Le usiamo per capire come le persone trovano e usano il sito e per migliorarlo. La base giuridica è il nostro legittimo interesse a farlo (articolo 6, paragrafo 1, lettera f, del GDPR).'
+        ]
+      },
+      {
+        title: 'Dove e per quanto tempo conserviamo le statistiche',
+        text: [
+          'Plausible conserva i dati dei visitatori nell\'UE. Conserviamo le statistiche finché usiamo Plausible, salvo eliminarle prima.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Politica sui dati di Plausible' }
+      },
+      {
+        title: 'Cookie per la lingua',
+        text: [
+          'Quando apri una pagina, il sito ne salva la lingua nel cookie NEXT_LOCALE per un massimo di un anno, così la volta successiva hale.ngo/ si apre in quella lingua. Non viene usato per le statistiche e puoi eliminarlo dal browser.'
+        ]
+      },
+      {
+        title: 'Hosting e pulsante per le donazioni',
+        text: [
+          'Il sito è ospitato su GitHub Pages. GitHub registra gli indirizzi IP dei visitatori per motivi di sicurezza e può trattarli al di fuori dell\'UE. La base giuridica è il nostro legittimo interesse ad avere un sito sicuro e funzionante (articolo 6, paragrafo 1, lettera f, del GDPR).',
+          'L\'immagine del pulsante per le donazioni nella pagina di OpenVitals viene caricata da liberapay.com, quindi Liberapay riceve il tuo indirizzo IP durante il caricamento.'
+        ],
+        link: { hrefKey: 'github', label: 'Informativa sulla privacy di GitHub' }
+      },
+      {
+        title: 'I tuoi diritti',
+        text: [
+          'Puoi chiederci di accedere ai tuoi dati personali, di rettificarli, cancellarli o limitarne il trattamento. Puoi anche opporti al loro trattamento. Scrivi a hello@hale.ngo. Potremmo non essere in grado di capire quali statistiche ti riguardano, perché Plausible non crea identificatori duraturi.',
+          'Puoi anche presentare un reclamo alla tua autorità per la protezione dei dati. In Estonia è l\'Ispettorato per la protezione dei dati.'
+        ],
+        link: { hrefKey: 'authority', label: 'Ispettorato estone per la protezione dei dati' }
+      }
+    ],
+    updated: 'Ultimo aggiornamento:'
   },
   nav: {
     primary: 'Navigazione principale',

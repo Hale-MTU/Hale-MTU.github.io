@@ -4,6 +4,12 @@ Marketing landing page for [hale.ngo](https://hale.ngo/), built with TypeScript 
 
 The page is available in the 14 languages of the app: English (`/en`), Czech (`/cs`), German (`/de`), Spanish (`/es`), Estonian (`/et`), Finnish (`/fi`), French (`/fr`), Galician (`/gl`), Italian (`/it`), Japanese (`/ja`), Polish (`/pl`), European Portuguese (`/pt`), Russian (`/ru`) and Simplified Chinese (`/zh`). Each language is one file in `lib/locales/`. Visiting `/` sends the browser to a locale: the one in the `NEXT_LOCALE` cookie when set, otherwise the first of the browser's languages the page has, otherwise English. Every language page sets that cookie, so a later visit to `/` returns to the last language seen. Without JavaScript, `/` lists the languages instead.
 
+## Analytics and privacy
+
+Every language page loads [Plausible](https://plausible.io/) (`app/components/PlausibleAnalytics.tsx`); `/` only redirects, so it isn't counted. The browser would report that redirect as the referrer, so the site's redirects carry the original one in a `landing_referrer` parameter (`lib/referrer.ts`). The landing page removes the parameter from the address and passes its value to Plausible.
+
+The website's privacy notice is at `/<locale>/privacy/`, with its text in `lib/locales/`. When what the site collects changes, update the notice in every language and `websitePrivacyUpdated` in `lib/links.ts`.
+
 ## Development
 
 ```sh

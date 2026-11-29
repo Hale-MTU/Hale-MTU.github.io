@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 import { notFound } from 'next/navigation'
+import { PlausibleAnalytics } from '@/app/components/PlausibleAnalytics'
 import { isLocale, localeTags, locales, type Locale } from '@/lib/i18n'
 import { siteUrl } from '@/lib/links'
 import '../globals.css'
@@ -41,6 +42,9 @@ export default async function LocaleLayout({
 
   return (
     <html lang={localeTags[locale]}>
+      <head>
+        <PlausibleAnalytics />
+      </head>
       <body>{children}</body>
     </html>
   )

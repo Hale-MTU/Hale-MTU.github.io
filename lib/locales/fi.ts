@@ -13,7 +13,7 @@ const fi: Messages = {
   hale: {
     eyebrow: 'Ilmaisia, verkottomia terveyssovelluksia Androidille',
     title: 'Terveystietosi omassa puhelimessasi, eikä missään muualla.',
-    text: 'Hale MTÜ on voittoa tavoittelematon yhdistys OpenVitalsin, OpenWatchin ja OpenBridgen takana: ei tilejä, ei mainoksia, ei analytiikkaa, ei pilveä.',
+    text: 'Hale MTÜ on voittoa tavoittelematon yhdistys OpenVitalsin, OpenWatchin ja OpenBridgen takana. Sovelluksissa ei ole tilejä, mainoksia, analytiikkaa eikä pilveä.',
     appsLabel: 'Sovellukset',
     apps: {
       openvitals: { text: 'Kojelauta. Lukee Health Connect -tietueesi ja kokoaa niistä päivänäkymän; tuo, tallentaa ja kirjaa, kaikki puhelimessa.', link: 'Tietoa OpenVitalsista' },
@@ -25,7 +25,7 @@ const fi: Messages = {
     principlesTitle: 'Mitä kolmella sovelluksella on yhteistä',
     principles: [
       { title: 'Ei tiliä, ei Halen pilveä', text: 'Ei rekisteröitymistä eikä Halen palvelinta. Tietosi pysyvät Androidin Health Connectissa, ellet itse päätä välittää niitä eteenpäin.' },
-      { title: 'Ei mainoksia, ei analytiikkaa', text: 'Missään sovelluksessa ei ole seurantakirjastoja, eikä tiedoillasi tehdä liiketoimintaa.' },
+      { title: 'Sovelluksissa ei mainoksia eikä analytiikkaa', text: 'Missään sovelluksessa ei ole seurantakirjastoja, eikä tiedoillasi tehdä liiketoimintaa.' },
       { title: 'Vapaata ja avointa lähdekoodia', text: 'Jokainen sovellus on vapaata ohjelmistoa AGPL-3.0-or-later-lisenssillä, ja sen lähdekoodi on GitHubissa.' },
       { title: 'Voittoa tavoittelemattoman yhdistyksen ylläpitämä', text: 'Hale MTÜ on voittoa tavoittelematon yhdistys. Sen tulot käytetään vain sen tarkoituksiin eikä niitä jaeta.' }
     ],
@@ -65,6 +65,64 @@ const fi: Messages = {
     ],
     statusTitle: 'Missä mennään',
     statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty, ja jakamisrajapinta on toistaiseksi vain OpenVitalsin testiversioissa. Seuraa työtä GitHubissa.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Mitä hale.ngo kerää vierailusi aikana: evästeettömät tilastot, kielieväste ja palvelinlokit.',
+    title: 'Verkkosivuston tietosuoja',
+    intro: 'Tämä seloste koskee hale.ngo-sivustoa, ei sovelluksia. Sovelluksissa ei ole analytiikkaa.',
+    appsIntro: 'Jokaisella sovelluksella on oma tietosuojaselosteensa:',
+    sections: [
+      {
+        title: 'Rekisterinpitäjä',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), Viroon rekisteröity voittoa tavoittelematon yhdistys, rekisterinumero 80677610. Yhteystiedot: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Sivuston tilastot',
+        text: [
+          'Mittaamme käyntejä Plausible Analytics -palvelulla, joka käsittelee tietoja puolestamme. Se tallentaa katsomasi sivun, sivuston tai kampanjan, jonka kautta tulit, selaimesi, käyttöjärjestelmäsi ja laitetyyppisi, likimääräisen sijaintisi (maa, alue ja kaupunki), käynnin ajankohdan, kuinka pitkälle vierität ja kuinka kauan viivyt. Se tallentaa myös muille sivustoille vievien linkkien klikkaukset ja tiedostojen lataukset.',
+          'Plausible ei käytä evästeitä eikä tallenna mitään laitteellesi. Se päättelee IP-osoitteestasi ja selaimesi tiedoista (User-Agent) sijainnin ja laitetyypin sekä luo tunnisteen, jolla käynnit erotetaan toisistaan. Tunniste perustuu satunnaiseen arvoon, joka poistetaan 24 tunnin välein. Plausible ei tallenna IP-osoitettasi eikä täydellistä User-Agent-tietoa.',
+          'Jotkin osoitteet, kuten hale.ngo/, ohjaavat sinut sivuston toiselle sivulle. Silloin linkkiin lisätään hetkeksi sen sivun osoite, jolta tulit, ilman hakuparametreja, jotta voimme mitata, mistä käynnit tulevat. Uusi sivu poistaa sen osoiteriviltä.'
+        ]
+      },
+      {
+        title: 'Miksi käytämme tilastoja',
+        text: [
+          'Niiden avulla ymmärrämme, miten sivusto löydetään ja miten sitä käytetään, ja voimme parantaa sitä. Oikeusperuste on oikeutettu etumme tähän (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta).'
+        ]
+      },
+      {
+        title: 'Missä ja kuinka kauan tilastoja säilytetään',
+        text: [
+          'Plausible säilyttää kävijätiedot EU:ssa. Säilytämme tilastot niin kauan kuin käytämme Plausiblea, ellemme poista niitä aiemmin.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Plausiblen tietokäytäntö' }
+      },
+      {
+        title: 'Kielieväste',
+        text: [
+          'Kun avaat sivun, sivusto tallentaa sen kielen NEXT_LOCALE-evästeeseen enintään vuodeksi, jotta hale.ngo/ avautuu seuraavalla kerralla samalla kielellä. Sitä ei käytetä tilastoihin, ja voit poistaa sen selaimessasi.'
+        ]
+      },
+      {
+        title: 'Palvelin ja lahjoituspainike',
+        text: [
+          'Sivusto toimii GitHub Pages -palvelussa. GitHub kirjaa kävijöiden IP-osoitteet turvallisuussyistä ja voi käsitellä niitä EU:n ulkopuolella. Oikeusperuste on oikeutettu etumme pitää sivusto turvallisena ja toimivana (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta).',
+          'OpenVitals-sivun lahjoituspainikkeen kuva ladataan osoitteesta liberapay.com, joten Liberapay saa IP-osoitteesi kuvan latautuessa.'
+        ],
+        link: { hrefKey: 'github', label: 'GitHubin tietosuojaseloste' }
+      },
+      {
+        title: 'Oikeutesi',
+        text: [
+          'Voit pyytää meiltä pääsyä henkilötietoihisi, niiden oikaisemista tai poistamista tai niiden käsittelyn rajoittamista. Voit myös vastustaa niiden käsittelyä. Kirjoita osoitteeseen hello@hale.ngo. Emme välttämättä pysty tunnistamaan sinua koskevia tilastoja, koska Plausible ei luo pysyvää tunnistetta.',
+          'Voit myös tehdä valituksen tietosuojaviranomaisellesi. Virossa se on Viron tietosuojaviranomainen Andmekaitse Inspektsioon.'
+        ],
+        link: { hrefKey: 'authority', label: 'Viron tietosuojaviranomainen' }
+      }
+    ],
+    updated: 'Päivitetty viimeksi:'
   },
   nav: {
     primary: 'Päävalikko',
