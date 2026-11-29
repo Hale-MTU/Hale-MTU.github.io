@@ -3,10 +3,12 @@ import { localeTags, type Locale } from './i18n'
 export const siteUrl = 'https://hale.ngo'
 export const orgUrl = 'https://github.com/Hale-MTU'
 
-export const docsUrl = 'https://docs.hale.ngo'
-export const blogUrl = 'https://blog.hale.ngo'
+// The docs and the blog are sections of this site: GitHub Pages serves their
+// repositories under hale.ngo, at /docs and /blog.
+export const docsUrl = `${siteUrl}/docs/`
+export const blogUrl = `${siteUrl}/blog/`
 /** The OpenVitals section of the docs; the docs give each app its own. */
-export const openVitalsDocsUrl = `${docsUrl}/openvitals/`
+export const openVitalsDocsUrl = `${docsUrl}openvitals/`
 export const installUrl = `${openVitalsDocsUrl}app/install/`
 export const privacyUrl = `${openVitalsDocsUrl}app/privacy/`
 export const supportUrl = `${openVitalsDocsUrl}support/`

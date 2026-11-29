@@ -9,6 +9,12 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/'
     },
-    sitemap: 'https://hale.ngo/sitemap.xml'
+    // One robots.txt for the whole domain: the docs and the blog are served under
+    // it and write their own sitemaps.
+    sitemap: [
+      'https://hale.ngo/sitemap.xml',
+      'https://hale.ngo/docs/sitemap.xml',
+      'https://hale.ngo/blog/sitemap.xml'
+    ]
   }
 }
