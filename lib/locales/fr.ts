@@ -13,7 +13,7 @@ const fr: Messages = {
   hale: {
     eyebrow: 'Des applis santé gratuites et hors ligne pour Android',
     title: 'Vos données de santé, sur votre téléphone et nulle part ailleurs.',
-    text: 'Hale MTÜ est l\'association à but non lucratif derrière OpenVitals, OpenWatch et OpenBridge : pas de compte, pas de publicité, pas d\'analytique, pas de cloud.',
+    text: 'Hale MTÜ est l\'association à but non lucratif derrière OpenVitals, OpenWatch et OpenBridge. Les applis n\'ont ni compte, ni publicité, ni analytique, ni cloud.',
     appsLabel: 'Les applis',
     apps: {
       openvitals: { text: 'Le tableau de bord. Lit vos enregistrements Health Connect et en fait une vue quotidienne ; importe, enregistre et consigne, tout sur le téléphone.', link: 'À propos d\'OpenVitals' },
@@ -25,7 +25,7 @@ const fr: Messages = {
     principlesTitle: 'Ce que les trois applis ont en commun',
     principles: [
       { title: 'Pas de compte, pas de cloud Hale', text: 'Rien à créer et aucun serveur Hale. Vos données restent dans Health Connect sur Android, sauf si vous choisissez de les transmettre.' },
-      { title: 'Pas de publicité, pas d\'analytique', text: 'Aucun SDK de suivi dans aucune appli, et aucun commerce fondé sur vos données.' },
+      { title: 'Ni publicité ni analytique dans les applis', text: 'Aucun SDK de suivi dans aucune appli, et aucun commerce fondé sur vos données.' },
       { title: 'Libres et open source', text: 'Chaque appli est un logiciel libre sous licence AGPL-3.0-or-later, avec son code source sur GitHub.' },
       { title: 'Portées par une association', text: 'Hale MTÜ est une association à but non lucratif. Ses revenus servent uniquement ses objectifs et ne sont jamais distribués.' }
     ],
@@ -65,6 +65,64 @@ const fr: Messages = {
     ],
     statusTitle: 'Où elle en est',
     statusText: 'Aucun service en ligne n\'est encore connecté, et l\'API de partage n\'existe pour l\'instant que dans les versions de test d\'OpenVitals. Suivez le travail sur GitHub.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Ce que hale.ngo collecte lors de votre visite : statistiques sans cookies, cookie de langue et journaux d\'hébergement.',
+    title: 'Confidentialité du site web',
+    intro: 'Cette page concerne le site hale.ngo, pas les applis. Les applis ne contiennent aucun outil d\'analytique.',
+    appsIntro: 'Chaque appli a sa propre politique de confidentialité :',
+    sections: [
+      {
+        title: 'Qui est responsable',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), association à but non lucratif enregistrée en Estonie sous le numéro 80677610. Contact : hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Statistiques du site',
+        text: [
+          'Pour mesurer les visites, nous utilisons Plausible Analytics, qui traite ces données pour notre compte. Plausible enregistre la page consultée, le site ou la campagne d\'où vous venez, votre navigateur, votre système d\'exploitation et le type d\'appareil, votre position approximative (pays, région et ville), l\'heure de la visite, jusqu\'où vous faites défiler la page et combien de temps vous restez. Les clics sur les liens vers d\'autres sites et les téléchargements de fichiers sont aussi enregistrés.',
+          'Plausible n\'utilise pas de cookies et n\'enregistre rien sur votre appareil. Votre adresse IP et les informations de votre navigateur (User-Agent) servent à déterminer votre position et le type d\'appareil, et à créer un identifiant qui distingue les visites. Cet identifiant repose sur une valeur aléatoire supprimée toutes les 24 heures. Plausible ne conserve ni votre adresse IP ni le User-Agent complet.',
+          'Certaines adresses, comme hale.ngo/, vous redirigent vers une autre page du site. L\'adresse de la page d\'où vous venez, sans ses paramètres de recherche, est alors brièvement ajoutée au lien pour mesurer la provenance des visites. La nouvelle page la retire de la barre d\'adresse.'
+        ]
+      },
+      {
+        title: 'Pourquoi nous utilisons des statistiques',
+        text: [
+          'Elles nous aident à comprendre comment le site est trouvé et utilisé, et à l\'améliorer. La base légale est notre intérêt légitime à le faire (article 6, paragraphe 1, point f, du RGPD).'
+        ]
+      },
+      {
+        title: 'Où et combien de temps les statistiques sont conservées',
+        text: [
+          'Plausible stocke les données des visiteurs dans l\'UE. Nous conservons les statistiques tant que nous utilisons Plausible, sauf si nous les supprimons plus tôt.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Politique de données de Plausible' }
+      },
+      {
+        title: 'Cookie de langue',
+        text: [
+          'Quand vous ouvrez une page, le site enregistre sa langue dans le cookie NEXT_LOCALE pendant un an au maximum, afin que hale.ngo/ s\'ouvre dans cette langue la prochaine fois. Il ne sert pas aux statistiques et vous pouvez le supprimer dans votre navigateur.'
+        ]
+      },
+      {
+        title: 'Hébergement et bouton de don',
+        text: [
+          'Le site est hébergé sur GitHub Pages. GitHub enregistre les adresses IP des visiteurs pour des raisons de sécurité et peut les traiter en dehors de l\'UE. La base légale est notre intérêt légitime à disposer d\'un site sûr et fonctionnel (article 6, paragraphe 1, point f, du RGPD).',
+          'L\'image du bouton de don de la page OpenVitals est chargée depuis liberapay.com. Liberapay reçoit donc votre adresse IP à ce moment-là.'
+        ],
+        link: { hrefKey: 'github', label: 'Déclaration de confidentialité de GitHub' }
+      },
+      {
+        title: 'Vos droits',
+        text: [
+          'Vous pouvez nous demander d\'accéder à vos données personnelles, de les rectifier, de les effacer ou d\'en limiter le traitement. Vous pouvez aussi vous opposer à leur traitement. Écrivez à hello@hale.ngo. Il est possible que nous ne puissions pas identifier les statistiques qui vous concernent, car Plausible ne crée pas d\'identifiant durable.',
+          'Vous pouvez aussi déposer une plainte auprès de votre autorité de protection des données. En Estonie, il s\'agit de l\'Inspection de la protection des données.'
+        ],
+        link: { hrefKey: 'authority', label: 'Inspection estonienne de la protection des données' }
+      }
+    ],
+    updated: 'Dernière mise à jour :'
   },
   nav: {
     primary: 'Navigation principale',

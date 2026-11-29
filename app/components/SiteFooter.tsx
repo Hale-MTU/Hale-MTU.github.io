@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import type { Locale } from '@/lib/i18n'
-import { docsUrl, orgUrl, privacyUrl, supportUrl, translateUrl } from '@/lib/links'
+import { docsUrl, orgUrl, supportUrl, translateUrl } from '@/lib/links'
 import type { Messages } from '@/lib/messages'
 
 /** The footer every page shares: the publisher, and the links that belong to all three apps. */
@@ -21,7 +21,7 @@ export function SiteFooter({ locale, copy }: { locale: Locale; copy: Messages })
       </div>
       <nav aria-label={copy.footer.nav}>
         <a href={docsUrl}>{copy.footer.documentation}</a>
-        <a href={privacyUrl}>{copy.footer.privacy}</a>
+        <a href={`/${locale}/privacy/`}>{copy.footer.privacy}</a>
         <a href={orgUrl}>{copy.footer.source}</a>
         <a href={translateUrl}>{copy.footer.translate}</a>
         <a href={supportUrl}>{copy.footer.support}</a>

@@ -13,7 +13,7 @@ const pt: Messages = {
   hale: {
     eyebrow: 'Apps de saúde gratuitas e offline para Android',
     title: 'Os seus dados de saúde, no seu telemóvel e em mais lado nenhum.',
-    text: 'A Hale MTÜ é a associação sem fins lucrativos por trás do OpenVitals, do OpenWatch e do OpenBridge: sem contas, sem anúncios, sem análises, sem nuvem.',
+    text: 'A Hale MTÜ é a associação sem fins lucrativos por trás do OpenVitals, do OpenWatch e do OpenBridge. As apps não têm contas, anúncios, análises nem nuvem.',
     appsLabel: 'As apps',
     apps: {
       openvitals: { text: 'O painel. Lê os seus registos do Health Connect e transforma-os numa vista diária; importa, grava e regista, tudo no telemóvel.', link: 'Sobre o OpenVitals' },
@@ -25,7 +25,7 @@ const pt: Messages = {
     principlesTitle: 'O que as três apps têm em comum',
     principles: [
       { title: 'Sem conta, sem nuvem da Hale', text: 'Nada para registar e nenhum servidor da Hale. Os seus registos ficam no Health Connect do Android, a menos que decida enviá-los para outro lado.' },
-      { title: 'Sem anúncios, sem análises', text: 'Nenhum SDK de rastreio em nenhuma app, e nenhum negócio construído sobre os seus dados.' },
+      { title: 'Sem anúncios nem análises nas apps', text: 'Nenhum SDK de rastreio em nenhuma app, e nenhum negócio construído sobre os seus dados.' },
       { title: 'Livres e de código aberto', text: 'Todas as apps são software livre sob a AGPL-3.0-or-later, com o código no GitHub.' },
       { title: 'Geridas por uma associação sem fins lucrativos', text: 'A Hale MTÜ é uma associação sem fins lucrativos. As suas receitas destinam-se apenas aos seus fins e nunca são distribuídas.' }
     ],
@@ -65,6 +65,64 @@ const pt: Messages = {
     ],
     statusTitle: 'Em que ponto está',
     statusText: 'Ainda não há nenhum serviço online ligado e, por agora, a API de partilha só existe nas versões de teste do OpenVitals. Acompanhe o trabalho no GitHub.'
+  },
+  websitePrivacy: {
+    metaDescription: 'O que o hale.ngo recolhe quando o visita: estatísticas sem cookies, um cookie de idioma e registos do alojamento.',
+    title: 'Privacidade do site',
+    intro: 'Este aviso refere-se ao site hale.ngo, não às apps. As apps não contêm ferramentas de análise.',
+    appsIntro: 'Cada app tem a sua própria política de privacidade:',
+    sections: [
+      {
+        title: 'Quem é o responsável',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), associação sem fins lucrativos registada na Estónia, número de registo 80677610. Contacto: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Estatísticas do site',
+        text: [
+          'Para medir as visitas, usamos o Plausible Analytics, que trata estes dados em nosso nome. Regista a página que vê, o site ou a campanha de onde vem, o seu navegador, sistema operativo e tipo de dispositivo, a sua localização aproximada (país, região e cidade), a hora da visita, até onde percorre a página e quanto tempo permanece. Também regista os cliques em ligações para outros sites e as transferências de ficheiros.',
+          'O Plausible não usa cookies nem guarda nada no seu dispositivo. Usa o seu endereço IP e os dados do navegador (User-Agent) para determinar a localização e o tipo de dispositivo, e para criar um identificador que distingue as visitas. O identificador depende de um valor aleatório que é eliminado a cada 24 horas. O Plausible não guarda o seu endereço IP nem o User-Agent completo.',
+          'Alguns endereços, como hale.ngo/, reencaminham para outra página do site. Nesse momento, o endereço da página de onde vem, sem os parâmetros de pesquisa, é adicionado brevemente à ligação para medirmos a origem das visitas. A nova página remove-o da barra de endereço.'
+        ]
+      },
+      {
+        title: 'Porque usamos estatísticas',
+        text: [
+          'Usamo-las para compreender como as pessoas encontram e utilizam o site, e para o melhorar. O fundamento jurídico é o nosso interesse legítimo em fazê-lo (artigo 6.º, n.º 1, alínea f), do RGPD).'
+        ]
+      },
+      {
+        title: 'Onde e durante quanto tempo guardamos as estatísticas',
+        text: [
+          'O Plausible guarda os dados dos visitantes na UE. Conservamos as estatísticas enquanto usarmos o Plausible, salvo se as eliminarmos antes.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Política de dados do Plausible' }
+      },
+      {
+        title: 'Cookie de idioma',
+        text: [
+          'Quando abre uma página, o site guarda o respetivo idioma no cookie NEXT_LOCALE durante um ano, no máximo, para que hale.ngo/ abra nesse idioma da próxima vez. Não é usado para estatísticas e pode eliminá-lo no navegador.'
+        ]
+      },
+      {
+        title: 'Alojamento e botão de donativo',
+        text: [
+          'O site está alojado no GitHub Pages. O GitHub regista os endereços IP dos visitantes por motivos de segurança e pode tratá-los fora da UE. O fundamento jurídico é o nosso interesse legítimo em ter um site seguro e funcional (artigo 6.º, n.º 1, alínea f), do RGPD).',
+          'A imagem do botão de donativo na página do OpenVitals é carregada a partir de liberapay.com, pelo que o Liberapay recebe o seu endereço IP nesse momento.'
+        ],
+        link: { hrefKey: 'github', label: 'Declaração de privacidade do GitHub' }
+      },
+      {
+        title: 'Os seus direitos',
+        text: [
+          'Pode pedir-nos o acesso aos seus dados pessoais, a sua retificação, o seu apagamento ou a limitação do seu tratamento. Também pode opor-se ao seu tratamento. Escreva para hello@hale.ngo. Podemos não conseguir saber quais as estatísticas que lhe dizem respeito, porque o Plausible não cria nenhum identificador permanente.',
+          'Também pode apresentar uma reclamação à sua autoridade de proteção de dados. Na Estónia, é a Inspeção de Proteção de Dados.'
+        ],
+        link: { hrefKey: 'authority', label: 'Inspeção de Proteção de Dados da Estónia' }
+      }
+    ],
+    updated: 'Última atualização:'
   },
   nav: {
     primary: 'Navegação principal',

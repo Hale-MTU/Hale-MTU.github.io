@@ -13,7 +13,7 @@ const es: Messages = {
   hale: {
     eyebrow: 'Apps de salud gratuitas y sin conexión para Android',
     title: 'Tus datos de salud, en tu teléfono y en ningún otro sitio.',
-    text: 'Hale MTÜ es la asociación sin ánimo de lucro detrás de OpenVitals, OpenWatch y OpenBridge: sin cuentas, sin anuncios, sin analíticas, sin nube.',
+    text: 'Hale MTÜ es la asociación sin ánimo de lucro detrás de OpenVitals, OpenWatch y OpenBridge. Las apps no tienen cuentas, anuncios, analíticas ni nube.',
     appsLabel: 'Las apps',
     apps: {
       openvitals: { text: 'El panel. Lee tus registros de Health Connect y los convierte en una vista diaria; importa, registra y anota, todo en el teléfono.', link: 'Sobre OpenVitals' },
@@ -25,7 +25,7 @@ const es: Messages = {
     principlesTitle: 'Lo que comparten las tres apps',
     principles: [
       { title: 'Sin cuenta, sin nube de Hale', text: 'Nada que registrar y ningún servidor de Hale. Tus registros se quedan en Health Connect de Android salvo que decidas enviarlos a otro sitio.' },
-      { title: 'Sin anuncios, sin analíticas', text: 'Ningún SDK de seguimiento en ninguna app, y ningún negocio montado sobre tus datos.' },
+      { title: 'Sin anuncios ni analíticas en las apps', text: 'Ningún SDK de seguimiento en ninguna app, y ningún negocio montado sobre tus datos.' },
       { title: 'Libres y de código abierto', text: 'Todas las apps son software libre bajo la AGPL-3.0-or-later, con su código en GitHub.' },
       { title: 'Gestionadas por una asociación sin ánimo de lucro', text: 'Hale MTÜ es una asociación sin ánimo de lucro. Sus ingresos se destinan solo a sus fines y nunca se reparten.' }
     ],
@@ -65,6 +65,64 @@ const es: Messages = {
     ],
     statusTitle: 'En qué punto está',
     statusText: 'Todavía no hay ningún servicio en línea conectado y, por ahora, la API para compartir solo está en las versiones de prueba de OpenVitals. Sigue el trabajo en GitHub.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Qué recoge hale.ngo cuando lo visitas: estadísticas sin cookies, una cookie de idioma y registros del alojamiento.',
+    title: 'Privacidad del sitio web',
+    intro: 'Este aviso se refiere al sitio web hale.ngo, no a las apps. Las apps no contienen analíticas.',
+    appsIntro: 'Cada app tiene su propia política de privacidad:',
+    sections: [
+      {
+        title: 'Quién es el responsable',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), una asociación sin ánimo de lucro registrada en Estonia, número de registro 80677610. Contacto: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Estadísticas del sitio web',
+        text: [
+          'Para medir las visitas usamos Plausible Analytics, que trata estos datos por cuenta nuestra. Registra la página que ves, el sitio o la campaña desde donde llegas, tu navegador, sistema operativo y tipo de dispositivo, tu ubicación aproximada (país, región y ciudad), la hora de la visita, hasta dónde te desplazas y cuánto tiempo te quedas. También registra los clics en enlaces a otros sitios y las descargas de archivos.',
+          'Plausible no usa cookies ni guarda nada en tu dispositivo. Utiliza tu dirección IP y los datos del navegador (User-Agent) para determinar la ubicación y el tipo de dispositivo, y para crear un identificador que distingue las visitas. El identificador depende de un valor aleatorio que se elimina cada 24 horas. Plausible no guarda tu dirección IP ni el User-Agent completo.',
+          'Algunas direcciones, como hale.ngo/, te redirigen a otra página del sitio. En ese momento se añade brevemente al enlace la dirección de la página de la que vienes, sin sus parámetros de búsqueda, para medir de dónde llegan las visitas. La nueva página la elimina de la barra de direcciones.'
+        ]
+      },
+      {
+        title: 'Por qué usamos estadísticas',
+        text: [
+          'Las usamos para entender cómo se encuentra y se utiliza el sitio web, y para mejorarlo. La base jurídica es nuestro interés legítimo en hacerlo (artículo 6.1.f del RGPD).'
+        ]
+      },
+      {
+        title: 'Dónde y cuánto tiempo se guardan las estadísticas',
+        text: [
+          'Plausible guarda los datos de los visitantes en la UE. Conservamos las estadísticas mientras usemos Plausible, salvo que las eliminemos antes.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Política de datos de Plausible' }
+      },
+      {
+        title: 'Cookie de idioma',
+        text: [
+          'Cuando abres una página, el sitio web guarda su idioma en la cookie NEXT_LOCALE durante un máximo de un año, para que hale.ngo/ se abra en ese idioma la próxima vez. No se usa para estadísticas y puedes eliminarla desde el navegador.'
+        ]
+      },
+      {
+        title: 'Alojamiento y botón de donación',
+        text: [
+          'El sitio web está alojado en GitHub Pages. GitHub registra las direcciones IP de los visitantes por motivos de seguridad y puede tratarlas fuera de la UE. La base jurídica es nuestro interés legítimo en que el sitio web sea seguro y funcione (artículo 6.1.f del RGPD).',
+          'La imagen del botón de donación de la página de OpenVitals se carga desde liberapay.com, por lo que Liberapay recibe tu dirección IP al cargarla.'
+        ],
+        link: { hrefKey: 'github', label: 'Declaración de privacidad de GitHub' }
+      },
+      {
+        title: 'Tus derechos',
+        text: [
+          'Puedes pedirnos acceder a tus datos personales, rectificarlos, suprimirlos o limitar su tratamiento. También puedes oponerte a su tratamiento. Escribe a hello@hale.ngo. Es posible que no podamos saber qué estadísticas son tuyas, porque Plausible no crea ningún identificador permanente.',
+          'También puedes reclamar ante tu autoridad de protección de datos. En Estonia es la Inspección de Protección de Datos.'
+        ],
+        link: { hrefKey: 'authority', label: 'Inspección de Protección de Datos de Estonia' }
+      }
+    ],
+    updated: 'Última actualización:'
   },
   nav: {
     primary: 'Navegación principal',

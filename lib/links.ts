@@ -49,3 +49,20 @@ export const appMarks: Record<App, string> = {
 export function appPath(locale: Locale, app: App, hash = '') {
   return `/${locale}/${app}/${hash}`
 }
+
+/** Each app's own privacy policy; the website's is at /<locale>/privacy/. */
+export const appPrivacyUrls: Record<App, string> = {
+  openvitals: privacyUrl,
+  openwatch: `${docsUrl}/openwatch/privacy/`,
+  openbridge: `${docsUrl}/openbridge/privacy/`
+}
+
+/** Update with the website privacy text in `lib/locales/`. */
+export const websitePrivacyUpdated = '2026-11-29'
+
+export const websitePrivacyLinks = {
+  plausible: 'https://plausible.io/data-policy',
+  github:
+    'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
+  authority: 'https://www.aki.ee/en'
+} as const

@@ -13,7 +13,7 @@ const cs: Messages = {
   hale: {
     eyebrow: 'Bezplatné offline zdravotní aplikace pro Android',
     title: 'Vaše zdravotní data ve vašem telefonu a nikde jinde.',
-    text: 'Hale MTÜ je neziskový spolek, který stojí za aplikacemi OpenVitals, OpenWatch a OpenBridge: bez účtů, bez reklam, bez analytiky, bez cloudu.',
+    text: 'Hale MTÜ je neziskový spolek, který stojí za aplikacemi OpenVitals, OpenWatch a OpenBridge. Aplikace jsou bez účtů, bez reklam, bez analytiky a bez cloudu.',
     appsLabel: 'Aplikace',
     apps: {
       openvitals: { text: 'Přehled. Čte vaše záznamy z Health Connect a převádí je na denní přehled; importuje, zaznamenává a eviduje, vše v telefonu.', link: 'O aplikaci OpenVitals' },
@@ -25,7 +25,7 @@ const cs: Messages = {
     principlesTitle: 'Co mají všechny tři aplikace společné',
     principles: [
       { title: 'Žádný účet, žádný cloud Hale', text: 'Nikde se neregistrujete a neexistuje žádný server Hale. Vaše záznamy zůstávají v Health Connect v Androidu, dokud je sami nepředáte dál.' },
-      { title: 'Žádné reklamy, žádná analytika', text: 'Žádná aplikace neobsahuje sledovací SDK a nikdo nepodniká s vašimi daty.' },
+      { title: 'V aplikacích žádné reklamy ani analytika', text: 'Žádná aplikace neobsahuje sledovací SDK a nikdo nepodniká s vašimi daty.' },
       { title: 'Svobodný a otevřený software', text: 'Každá aplikace je svobodný software pod licencí AGPL-3.0-or-later se zdrojovým kódem na GitHubu.' },
       { title: 'Provozuje je neziskový spolek', text: 'Hale MTÜ je neziskový spolek. Jeho příjmy slouží jen jeho cílům a nikdy se nerozdělují.' }
     ],
@@ -65,6 +65,64 @@ const cs: Messages = {
     ],
     statusTitle: 'Kde to stojí',
     statusText: 'Zatím není připojena žádná online služba a rozhraní pro sdílení je zatím jen v testovacích sestaveních OpenVitals. Vývoj můžete sledovat na GitHubu.'
+  },
+  websitePrivacy: {
+    metaDescription: 'Co hale.ngo shromažďuje při vaší návštěvě: statistiky bez cookies, cookie s jazykem a záznamy hostingu.',
+    title: 'Soukromí na webu',
+    intro: 'Tyto informace se týkají webu hale.ngo, ne aplikací. Aplikace neobsahují žádnou analytiku.',
+    appsIntro: 'Každá aplikace má vlastní zásady ochrany soukromí:',
+    sections: [
+      {
+        title: 'Kdo je správcem',
+        text: [
+          'Mittetulundusühing Hale (Hale MTÜ), neziskový spolek registrovaný v Estonsku, registrační číslo 80677610. Kontakt: hello@hale.ngo.'
+        ]
+      },
+      {
+        title: 'Statistiky webu',
+        text: [
+          'K měření návštěvnosti používáme službu Plausible Analytics, která tyto údaje zpracovává naším jménem. Zaznamenává zobrazenou stránku, web nebo kampaň, odkud jste přišli, váš prohlížeč, operační systém a typ zařízení, přibližnou polohu (zemi, region a město), čas návštěvy, jak daleko stránku posunete a jak dlouho na ní zůstanete. Zaznamenává také kliknutí na odkazy na jiné weby a stahování souborů.',
+          'Plausible nepoužívá cookies a nic neukládá do vašeho zařízení. Z vaší IP adresy a údajů o prohlížeči (User-Agent) zjišťuje polohu a typ zařízení a vytváří identifikátor, který odlišuje jednotlivé návštěvy. Identifikátor závisí na náhodné hodnotě, která se každých 24 hodin maže. Plausible neukládá vaši IP adresu ani úplný User-Agent.',
+          'Některé adresy, například hale.ngo/, vás přesměrují na jinou stránku webu. Do odkazu se přitom nakrátko přidá adresa stránky, ze které jste přišli, bez parametrů vyhledávání, abychom mohli měřit, odkud návštěvy přicházejí. Nová stránka ji z adresního řádku odstraní.'
+        ]
+      },
+      {
+        title: 'Proč statistiky používáme',
+        text: [
+          'Pomáhají nám pochopit, jak lidé web nacházejí a používají, a zlepšovat ho. Právním základem je náš oprávněný zájem na tomto účelu (čl. 6 odst. 1 písm. f) GDPR).'
+        ]
+      },
+      {
+        title: 'Kde a jak dlouho statistiky uchováváme',
+        text: [
+          'Plausible ukládá údaje o návštěvnících v EU. Statistiky uchováváme po dobu, po kterou Plausible používáme, pokud je nesmažeme dříve.'
+        ],
+        link: { hrefKey: 'plausible', label: 'Zásady Plausible pro práci s daty' }
+      },
+      {
+        title: 'Cookie s jazykem',
+        text: [
+          'Když otevřete stránku, web uloží její jazyk do cookie NEXT_LOCALE až na jeden rok, aby se hale.ngo/ příště otevřelo v tomto jazyce. Ke statistikám se nepoužívá a můžete ji smazat v prohlížeči.'
+        ]
+      },
+      {
+        title: 'Hosting a tlačítko pro příspěvky',
+        text: [
+          'Web běží na GitHub Pages. GitHub z bezpečnostních důvodů zaznamenává IP adresy návštěvníků a může je zpracovávat mimo EU. Právním základem je náš oprávněný zájem na bezpečném a funkčním webu (čl. 6 odst. 1 písm. f) GDPR).',
+          'Obrázek tlačítka pro příspěvky na stránce OpenVitals se načítá z liberapay.com, takže Liberapay při jeho načtení získá vaši IP adresu.'
+        ],
+        link: { hrefKey: 'github', label: 'Prohlášení GitHubu o ochraně soukromí' }
+      },
+      {
+        title: 'Vaše práva',
+        text: [
+          'Můžete nás požádat o přístup ke svým osobním údajům, jejich opravu, výmaz nebo omezení zpracování. Můžete také vznést námitku proti jejich zpracování. Napište na hello@hale.ngo. Možná nedokážeme určit, které statistiky se týkají vás, protože Plausible nevytváří žádný trvalý identifikátor.',
+          'Můžete také podat stížnost u svého úřadu pro ochranu osobních údajů. V Estonsku je to Inspektorát pro ochranu údajů.'
+        ],
+        link: { hrefKey: 'authority', label: 'Estonský Inspektorát pro ochranu údajů' }
+      }
+    ],
+    updated: 'Naposledy aktualizováno:'
   },
   nav: {
     primary: 'Hlavní navigace',
