@@ -90,6 +90,119 @@ a {
   gap: 0.25rem;
 }
 
+.site-header .nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+
+/* Only narrow screens fold the links behind it. */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: rgb(255 255 255 / 72%);
+  cursor: pointer;
+}
+
+.nav-toggle svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+/* The narrow screens' sidebar. Closed, it waits past the right edge; display
+   and overlay transition too, so it can also slide back out. */
+.nav-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(20rem, 85vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  transform: translateX(100%);
+  transition:
+    transform 260ms ease,
+    overlay 260ms allow-discrete,
+    display 260ms allow-discrete;
+}
+
+.nav-drawer[open] {
+  transform: none;
+}
+
+.nav-drawer::backdrop {
+  background: rgb(24 32 30 / 42%);
+  opacity: 0;
+  transition:
+    opacity 260ms ease,
+    overlay 260ms allow-discrete,
+    display 260ms allow-discrete;
+}
+
+.nav-drawer[open]::backdrop {
+  opacity: 1;
+}
+
+@starting-style {
+  .nav-drawer[open] {
+    transform: translateX(100%);
+  }
+
+  .nav-drawer[open]::backdrop {
+    opacity: 0;
+  }
+}
+
+/* The page behind the open sidebar stays put. */
+html:has(.nav-drawer[open]) {
+  overflow: hidden;
+}
+
+.nav-drawer-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-height: 100%;
+  padding: 1rem;
+}
+
+.nav-drawer-panel .nav-toggle {
+  flex: 0 0 auto;
+  align-self: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.site-header .nav-drawer a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
+}
+
+.site-header .nav-drawer .nav-action {
+  justify-content: center;
+  margin-top: 0.75rem;
+}
+
 .site-header nav a,
 .site-footer nav a {
   min-height: 40px;
@@ -843,26 +956,24 @@ figcaption {
     padding: 0.8rem 1rem;
   }
 
+  /* The language and the menu button stay in the header; the links and the
+     action move to the sidebar. */
   .site-header nav {
-    gap: 0;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
   }
 
-  .site-header nav a {
+  .site-header .nav-links,
+  .site-header nav > .nav-action {
     display: none;
   }
 
-  .site-header nav .nav-action {
-    display: inline-flex;
-    align-items: center;
-  }
-
-  .site-header nav .language-switcher {
+  .nav-toggle {
     display: inline-flex;
   }
 
-  .site-header nav .language-switcher a {
-    display: inline-flex;
-    align-items: center;
+  .site-header nav > .nav-toggle {
+    order: 1;
   }
 
   .hero {
@@ -1335,6 +1446,8 @@ figcaption {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .nav-drawer,
+  .nav-drawer::backdrop,
   .app-card {
     transition: none;
   }

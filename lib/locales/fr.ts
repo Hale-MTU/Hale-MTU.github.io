@@ -69,6 +69,9 @@ const fr: Messages = {
   nav: {
     primary: 'Navigation principale',
     docs: 'Documentation',
+    blog: 'Blog',
+    menu: 'Menu',
+    closeMenu: 'Fermer le menu',
     install: 'Installer',
     home: 'Accueil Hale',
     language: 'Langue'

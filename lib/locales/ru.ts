@@ -69,6 +69,9 @@ const ru: Messages = {
   nav: {
     primary: 'Основная навигация',
     docs: 'Документация',
+    blog: 'Блог',
+    menu: 'Меню',
+    closeMenu: 'Закрыть меню',
     install: 'Установка',
     home: 'Главная Hale',
     language: 'Язык'

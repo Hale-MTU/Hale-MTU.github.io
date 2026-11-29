@@ -69,6 +69,9 @@ const zh: Messages = {
   nav: {
     primary: '主导航',
     docs: '文档',
+    blog: '博客',
+    menu: '菜单',
+    closeMenu: '关闭菜单',
     install: '安装',
     home: 'Hale 首页',
     language: '语言'

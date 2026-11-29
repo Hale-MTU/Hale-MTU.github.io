@@ -61,6 +61,9 @@ export type Messages = {
   nav: {
     primary: string
     docs: string
+    blog: string
+    menu: string
+    closeMenu: string
     install: string
     home: string
     language: string

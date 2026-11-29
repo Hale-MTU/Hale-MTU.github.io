@@ -69,6 +69,9 @@ const de: Messages = {
   nav: {
     primary: 'Hauptnavigation',
     docs: 'Doku',
+    blog: 'Blog',
+    menu: 'Menü',
+    closeMenu: 'Menü schließen',
     install: 'Installieren',
     home: 'Hale Startseite',
     language: 'Sprache'
