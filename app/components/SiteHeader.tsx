@@ -1,11 +1,12 @@
 import Image from 'next/image'
 import { LanguageSwitcher } from '@/app/components/LanguageSwitcher'
+import { NavMenu } from '@/app/components/NavMenu'
 import type { Locale } from '@/lib/i18n'
-import { appNames, appPath, apps, docsUrl, type App } from '@/lib/links'
+import { appNames, appPath, apps, blogUrl, docsUrl, type App } from '@/lib/links'
 import type { Messages } from '@/lib/messages'
 
 /**
- * The header every page shares: the Hale mark home, the three apps, the docs,
+ * The header every page shares: the Hale mark home, the three apps, the docs, the blog,
  * the language, and on an app page the one action that page is for.
  */
 export function SiteHeader({
@@ -19,6 +20,12 @@ export function SiteHeader({
   current?: App
   action?: { href: string; label: string }
 }) {
+  const actionLink = action && (
+    <a className="nav-action" href={action.href}>
+      {action.label}
+    </a>
+  )
+
   return (
     <header className="site-header" aria-label={copy.nav.primary}>
       <a className="brand" href={`/${locale}/`} aria-label={copy.nav.home}>
@@ -32,22 +39,25 @@ export function SiteHeader({
         />
       </a>
       <nav>
-        {apps.map((app) => (
-          <a
-            key={app}
-            href={appPath(locale, app)}
-            aria-current={app === current ? 'page' : undefined}
-          >
-            {appNames[app]}
-          </a>
-        ))}
-        <a href={docsUrl}>{copy.nav.docs}</a>
+        <NavMenu
+          label={copy.nav.menu}
+          closeLabel={copy.nav.closeMenu}
+          action={actionLink}
+        >
+          {apps.map((app) => (
+            <a
+              key={app}
+              href={appPath(locale, app)}
+              aria-current={app === current ? 'page' : undefined}
+            >
+              {appNames[app]}
+            </a>
+          ))}
+          <a href={docsUrl}>{copy.nav.docs}</a>
+          <a href={blogUrl}>{copy.nav.blog}</a>
+        </NavMenu>
         <LanguageSwitcher locale={locale} label={copy.nav.language} />
-        {action && (
-          <a className="nav-action" href={action.href}>
-            {action.label}
-          </a>
-        )}
+        {actionLink}
       </nav>
     </header>
   )

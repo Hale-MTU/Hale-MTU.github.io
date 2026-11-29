@@ -69,6 +69,9 @@ const fi: Messages = {
   nav: {
     primary: 'Päävalikko',
     docs: 'Ohjeet',
+    blog: 'Blogi',
+    menu: 'Valikko',
+    closeMenu: 'Sulje valikko',
     install: 'Asenna',
     home: 'Halen etusivu',
     language: 'Kieli'

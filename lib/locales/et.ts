@@ -69,6 +69,9 @@ const et: Messages = {
   nav: {
     primary: 'Põhinavigatsioon',
     docs: 'Juhendid',
+    blog: 'Blogi',
+    menu: 'Menüü',
+    closeMenu: 'Sulge menüü',
     install: 'Paigalda',
     home: 'Hale avaleht',
     language: 'Keel'

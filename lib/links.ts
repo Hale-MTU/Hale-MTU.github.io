@@ -4,6 +4,7 @@ export const siteUrl = 'https://hale.ngo'
 export const orgUrl = 'https://github.com/Hale-MTU'
 
 export const docsUrl = 'https://docs.hale.ngo'
+export const blogUrl = 'https://blog.hale.ngo'
 /** The OpenVitals section of the docs; the docs give each app its own. */
 export const openVitalsDocsUrl = `${docsUrl}/openvitals/`
 export const installUrl = `${openVitalsDocsUrl}app/install/`

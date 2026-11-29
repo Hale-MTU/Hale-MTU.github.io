@@ -69,6 +69,9 @@ const en: Messages = {
   nav: {
     primary: 'Primary navigation',
     docs: 'Docs',
+    blog: 'Blog',
+    menu: 'Menu',
+    closeMenu: 'Close menu',
     install: 'Install',
     home: 'Hale home',
     language: 'Language'

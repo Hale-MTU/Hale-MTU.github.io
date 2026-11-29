@@ -69,6 +69,9 @@ const gl: Messages = {
   nav: {
     primary: 'Navegación principal',
     docs: 'Documentación',
+    blog: 'Blog',
+    menu: 'Menú',
+    closeMenu: 'Pechar menú',
     install: 'Instalar',
     home: 'Inicio de Hale',
     language: 'Idioma'

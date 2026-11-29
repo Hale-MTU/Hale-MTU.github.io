@@ -69,6 +69,9 @@ const ja: Messages = {
   nav: {
     primary: 'メインナビゲーション',
     docs: 'ドキュメント',
+    blog: 'ブログ',
+    menu: 'メニュー',
+    closeMenu: 'メニューを閉じる',
     install: 'インストール',
     home: 'Haleのホーム',
     language: '言語'

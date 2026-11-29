@@ -69,6 +69,9 @@ const cs: Messages = {
   nav: {
     primary: 'Hlavní navigace',
     docs: 'Dokumentace',
+    blog: 'Blog',
+    menu: 'Nabídka',
+    closeMenu: 'Zavřít nabídku',
     install: 'Instalace',
     home: 'Domovská stránka Hale',
     language: 'Jazyk'
