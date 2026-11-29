@@ -55,8 +55,8 @@ export function appPath(locale: Locale, app: App, hash = '') {
 /** Each app's own privacy policy; the website's is at /<locale>/privacy/. */
 export const appPrivacyUrls: Record<App, string> = {
   openvitals: privacyUrl,
-  openwatch: `${docsUrl}/openwatch/privacy/`,
-  openbridge: `${docsUrl}/openbridge/privacy/`
+  openwatch: `${docsUrl}openwatch/privacy/`,
+  openbridge: `${docsUrl}openbridge/privacy/`
 }
 
 /** Update with the website privacy text in `lib/locales/`. */
