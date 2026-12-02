@@ -124,10 +124,36 @@ const pt: Messages = {
     ],
     updated: 'Última atualização:'
   },
+  banner: {
+    text: 'As apps de saúde da Hale são gratuitas para todos.',
+    link: 'Doe para apoiar apps de saúde gratuitas.'
+  },
+  donate: {
+    metaDescription: 'Porque a Hale pede donativos e o que o seu apoiaria.',
+    title: 'Porque pedimos donativos',
+    why: [
+      'Se estivéssemos consigo à mesma mesa, começaríamos por isto: as apps da Hale são gratuitas e queremos que continuem a sê-lo para todos. Não têm anúncios e não ganhamos dinheiro com os seus dados.',
+      'Ainda assim, manter a associação custa dinheiro. Nas contas publicadas até agora, todas as receitas vêm de donativos. Em setembro e outubro de 2026, gastámos mais do que recebemos.',
+      'Nunca terá de fazer um donativo para usar as apps. Mas, se lhe são úteis e pode dar 5 €, ajuda-nos a pagar a próxima fatura. Obrigado.'
+    ],
+    button: 'Doar com o Liberapay',
+    supportTitle: 'O que o seu donativo apoiaria',
+    supportText: 'Todos os donativos vão para um fundo comum, seja qual for o valor. Ajudam a pagar o que precisamos para manter a Hale, como o e-mail, o armazenamento de ficheiros e as taxas das lojas de apps.',
+    plansIntro: 'À medida que os donativos aumentarem, também queremos:',
+    plans: [
+      'criar a nossa própria infraestrutura de CI, o sistema automático que compila e testa as nossas apps',
+      'comprar dispositivos iOS para desenvolvimento e testes, para lançar a app no ecossistema da Apple',
+      'recompensar quem contribui para o projeto',
+      'pagar o registo de uma marca'
+    ],
+    accountsText: 'No Liberapay, pode escolher o valor. Todos os meses, publicamos nas nossas contas públicas o que recebemos e gastamos.',
+    reports: 'Ver os relatórios mensais e os dados'
+  },
   nav: {
     primary: 'Navegação principal',
     docs: 'Documentação',
     blog: 'Blog',
+    donate: 'Para doadores',
     menu: 'Menu',
     closeMenu: 'Fechar menu',
     install: 'Instalar',

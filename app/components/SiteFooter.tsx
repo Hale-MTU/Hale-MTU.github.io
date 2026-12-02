@@ -25,6 +25,7 @@ export function SiteFooter({ locale, copy }: { locale: Locale; copy: Messages })
         <a href={orgUrl}>{copy.footer.source}</a>
         <a href={translateUrl}>{copy.footer.translate}</a>
         <a href={supportUrl}>{copy.footer.support}</a>
+        <a href={`/${locale}/donate/`}>{copy.nav.donate}</a>
       </nav>
     </footer>
   )

@@ -124,10 +124,36 @@ const es: Messages = {
     ],
     updated: 'Última actualización:'
   },
+  banner: {
+    text: 'Las apps de salud de Hale son gratuitas para todo el mundo.',
+    link: 'Dona para apoyar las apps de salud gratuitas.'
+  },
+  donate: {
+    metaDescription: 'Por qué Hale pide donaciones y qué apoyaría la tuya.',
+    title: 'Por qué pedimos donaciones',
+    why: [
+      'Si estuviéramos contigo en la misma mesa, empezaríamos por esto: las apps de Hale son gratuitas y queremos que lo sigan siendo para todo el mundo. No tienen anuncios y no ganamos dinero con tus datos.',
+      'Aun así, mantener la asociación cuesta dinero. En las cuentas que hemos publicado hasta ahora, todos los ingresos proceden de donaciones. En septiembre y octubre de 2026 gastamos más de lo que recibimos.',
+      'Nunca tendrás que donar para usar las apps. Pero si te ayudan y puedes aportar 5 €, nos ayudarás a pagar la próxima factura. Gracias.'
+    ],
+    button: 'Donar con Liberapay',
+    supportTitle: 'Qué apoyaría tu donación',
+    supportText: 'Todas las donaciones van a un fondo común, sea cual sea su importe. Ayudan a pagar lo que necesitamos para mantener Hale, como el correo, el almacenamiento de archivos y las tarifas de las tiendas de apps.',
+    plansIntro: 'A medida que aumenten las donaciones, también queremos:',
+    plans: [
+      'montar nuestra propia infraestructura de CI, el sistema automático que compila y prueba nuestras apps',
+      'comprar dispositivos iOS para desarrollo y pruebas, y así publicar la app en el ecosistema de Apple',
+      'recompensar a quienes colaboran en el proyecto',
+      'pagar el registro de una marca'
+    ],
+    accountsText: 'En Liberapay puedes elegir el importe. Cada mes publicamos en nuestras cuentas públicas lo que recibimos y gastamos.',
+    reports: 'Ver los informes mensuales y los datos'
+  },
   nav: {
     primary: 'Navegación principal',
     docs: 'Docs',
     blog: 'Blog',
+    donate: 'Para donantes',
     menu: 'Menú',
     closeMenu: 'Cerrar menú',
     install: 'Instalar',

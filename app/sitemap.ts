@@ -14,8 +14,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 1
     },
+    {
+      url: 'https://hale.ngo/en/mission/',
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.8
+    },
     ...locales.flatMap((locale) =>
-      ['', ...apps.map((app) => `${app}/`), 'privacy/'].map((path) => ({
+      ['', ...apps.map((app) => `${app}/`), 'donate/', 'privacy/'].map((path) => ({
         url: `https://hale.ngo/${locale}/${path}`,
         lastModified,
         changeFrequency: 'weekly' as const,

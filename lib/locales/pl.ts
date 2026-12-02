@@ -124,10 +124,36 @@ const pl: Messages = {
     ],
     updated: 'Ostatnia aktualizacja:'
   },
+  banner: {
+    text: 'Aplikacje zdrowotne Hale są bezpłatne dla wszystkich.',
+    link: 'Przekaż darowiznę na bezpłatne aplikacje zdrowotne.'
+  },
+  donate: {
+    metaDescription: 'Dlaczego Hale prosi o darowizny i co wsparłaby Twoja.',
+    title: 'Dlaczego prosimy o darowizny',
+    why: [
+      'Gdybyśmy siedzieli z Tobą przy jednym stole, zaczęlibyśmy tak: aplikacje Hale są bezpłatne i chcemy, żeby takie pozostały dla wszystkich. Nie ma w nich reklam i nie zarabiamy na Twoich danych.',
+      'Prowadzenie stowarzyszenia mimo to kosztuje. Według dotychczas opublikowanych rozliczeń wszystkie przychody pochodzą z darowizn. We wrześniu i październiku 2026 r. wydaliśmy więcej, niż otrzymaliśmy.',
+      'Korzystanie z aplikacji nigdy nie wymaga darowizny. Jeśli jednak Ci pomagają i możesz przekazać 5 €, pomożesz nam opłacić kolejny rachunek. Dziękujemy.'
+    ],
+    button: 'Wpłać przez Liberapay',
+    supportTitle: 'Co wsparłaby Twoja darowizna',
+    supportText: 'Wszystkie darowizny, niezależnie od kwoty, trafiają do wspólnej puli. Pomagają opłacić to, czego potrzebujemy do prowadzenia Hale, na przykład pocztę e-mail, przechowywanie plików i opłaty za sklepy z aplikacjami.',
+    plansIntro: 'Gdy darowizn będzie więcej, chcemy też:',
+    plans: [
+      'zbudować własną infrastrukturę CI, czyli automatycznego systemu, który kompiluje i testuje nasze aplikacje',
+      'kupić urządzenia z iOS do programowania i testów, aby wydać aplikację w ekosystemie Apple',
+      'nagradzać osoby współtworzące projekt',
+      'opłacić znak towarowy'
+    ],
+    accountsText: 'W Liberapay możesz samodzielnie wybrać kwotę. Co miesiąc publikujemy w naszych publicznych rozliczeniach, ile otrzymujemy i wydajemy.',
+    reports: 'Zobacz miesięczne raporty i dane'
+  },
   nav: {
     primary: 'Główna nawigacja',
     docs: 'Dokumentacja',
     blog: 'Blog',
+    donate: 'Dla darczyńców',
     menu: 'Menu',
     closeMenu: 'Zamknij menu',
     install: 'Instalacja',

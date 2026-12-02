@@ -124,10 +124,36 @@ const gl: Messages = {
     ],
     updated: 'Última actualización:'
   },
+  banner: {
+    text: 'As apps de saúde de Hale son gratuítas para todo o mundo.',
+    link: 'Doa para apoiar as apps de saúde gratuítas.'
+  },
+  donate: {
+    metaDescription: 'Por que Hale pide doazóns e que apoiaría a túa.',
+    title: 'Por que pedimos doazóns',
+    why: [
+      'Se estivésemos contigo na mesma mesa, comezariamos por isto: as apps de Hale son gratuítas e queremos que o sigan sendo para todo o mundo. Non teñen anuncios e non gañamos cartos cos teus datos.',
+      'Aínda así, manter a asociación custa cartos. Nas contas que publicamos ata agora, todos os ingresos proceden de doazóns. En setembro e outubro de 2026 gastamos máis do que recibimos.',
+      'Nunca terás que doar para usar as apps. Pero se che axudan e podes achegar 5 €, axudarasnos a pagar a próxima factura. Grazas.'
+    ],
+    button: 'Doar con Liberapay',
+    supportTitle: 'Que apoiaría a túa doazón',
+    supportText: 'Todas as doazóns van a un fondo común, sexa cal sexa o seu importe. Axudan a pagar o que necesitamos para manter Hale, como o correo, o almacenamento de ficheiros e as tarifas das tendas de apps.',
+    plansIntro: 'A medida que aumenten as doazóns, tamén queremos:',
+    plans: [
+      'montar a nosa propia infraestrutura de CI, o sistema automático que compila e proba as nosas apps',
+      'mercar dispositivos iOS para desenvolvemento e probas, e así publicar a app no ecosistema de Apple',
+      'recompensar as persoas que colaboran no proxecto',
+      'pagar o rexistro dunha marca'
+    ],
+    accountsText: 'En Liberapay podes elixir o importe. Cada mes publicamos nas nosas contas públicas o que recibimos e gastamos.',
+    reports: 'Ver os informes mensuais e os datos'
+  },
   nav: {
     primary: 'Navegación principal',
     docs: 'Documentación',
     blog: 'Blog',
+    donate: 'Para doantes',
     menu: 'Menú',
     closeMenu: 'Pechar menú',
     install: 'Instalar',

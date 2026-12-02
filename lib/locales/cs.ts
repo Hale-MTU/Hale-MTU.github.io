@@ -124,10 +124,36 @@ const cs: Messages = {
     ],
     updated: 'Naposledy aktualizováno:'
   },
+  banner: {
+    text: 'Zdravotní aplikace Hale jsou zdarma pro všechny.',
+    link: 'Přispějte na bezplatné zdravotní aplikace.'
+  },
+  donate: {
+    metaDescription: 'Proč Hale žádá o příspěvky a co by ten váš podpořil.',
+    title: 'Proč žádáme o příspěvky',
+    why: [
+      'Kdybychom seděli naproti vám u stolu, začali bychom takto: aplikace Hale jsou zdarma a chceme, aby zdarma zůstaly pro všechny. Nejsou v nich reklamy a na vašich datech nevyděláváme.',
+      'Provoz spolku přesto něco stojí. Podle našeho dosavadního veřejného účetnictví pocházejí všechny příjmy z příspěvků. V září a říjnu 2026 jsme utratili víc, než jsme dostali.',
+      'Aplikace můžete používat, aniž byste přispěli. Pokud vám ale pomáhají a můžete postrádat 5 €, pomůžete nám zaplatit další účet. Děkujeme.'
+    ],
+    button: 'Přispět přes Liberapay',
+    supportTitle: 'Co by váš příspěvek podpořil',
+    supportText: 'Všechny příspěvky jdou do společného rozpočtu, ať jsou jakkoli velké. Pomáhají platit to, co k provozu Hale potřebujeme, například e-mail, úložiště souborů a poplatky obchodům s aplikacemi.',
+    plansIntro: 'Až bude příspěvků víc, chceme také:',
+    plans: [
+      'vybudovat vlastní infrastrukturu pro CI, automatický systém, který naše aplikace sestavuje a testuje',
+      'koupit zařízení s iOS pro vývoj a testování, abychom mohli aplikaci vydat v ekosystému Apple',
+      'odměňovat přispěvatele',
+      'zaplatit ochrannou známku'
+    ],
+    accountsText: 'Na Liberapay si můžete zvolit vlastní částku. Každý měsíc ve veřejném účetnictví zveřejňujeme, kolik jsme dostali a utratili.',
+    reports: 'Zobrazit měsíční přehledy a data'
+  },
   nav: {
     primary: 'Hlavní navigace',
     docs: 'Dokumentace',
     blog: 'Blog',
+    donate: 'Pro dárce',
     menu: 'Nabídka',
     closeMenu: 'Zavřít nabídku',
     install: 'Instalace',

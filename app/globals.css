@@ -20,6 +20,8 @@
 
 html {
   scroll-behavior: smooth;
+  /* Keeps linked sections clear of the banner and header. */
+  scroll-padding-top: 8rem;
 }
 
 body {
@@ -48,12 +50,41 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-.site-header {
-  position: fixed;
+/* The donation banner and the header, which stay in view. The header overlaps
+   the page below it; the banner, however many lines it takes, pushes it down. */
+.site-top {
+  position: sticky;
   z-index: 20;
   top: 0;
-  left: 0;
-  right: 0;
+  margin-bottom: -73px;
+}
+
+.donate-banner {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  color: #ffffff;
+  background: var(--hale-deep);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.donate-banner a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.donate-banner a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.donate-banner a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.site-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -229,10 +260,21 @@ html:has(.nav-drawer[open]) {
   align-items: center;
   gap: 0.15rem;
   margin: 0 0.15rem;
-  padding: 0.2rem;
+  padding: 0.2rem 1.6rem 0.2rem 0.6rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: rgb(255 255 255 / 72%);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1.5 5 5 5-5' fill='none' stroke='%235f6f68' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65rem center;
+  background-size: 0.65rem auto;
+  appearance: none;
+}
+
+@media (min-width: 1181px) {
+  .site-header nav > .language-switcher {
+    margin-left: 0.5rem;
+  }
 }
 
 .language-switcher a {
@@ -900,6 +942,30 @@ figcaption {
   font-size: 0.8rem;
 }
 
+/* Below this the links don't fit on one row in every language. NavMenu.tsx
+   uses the same width. */
+@media (max-width: 1180px) {
+  /* The language and the menu button stay in the header; the links and the
+     action move to the sidebar. */
+  .site-header nav {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .site-header .nav-links,
+  .site-header nav > .nav-action {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-header nav > .nav-toggle {
+    order: 1;
+  }
+}
+
 @media (max-width: 1040px) {
   .site-header {
     padding-inline: 2rem;
@@ -951,29 +1017,17 @@ figcaption {
 }
 
 @media (max-width: 760px) {
+  /* Here the header doesn't overlap the page. */
+  .site-top {
+    margin-bottom: 0;
+  }
+
+  .donate-banner {
+    font-size: 0.82rem;
+  }
+
   .site-header {
-    position: sticky;
     padding: 0.8rem 1rem;
-  }
-
-  /* The language and the menu button stay in the header; the links and the
-     action move to the sidebar. */
-  .site-header nav {
-    flex-wrap: nowrap;
-    gap: 0.5rem;
-  }
-
-  .site-header .nav-links,
-  .site-header nav > .nav-action {
-    display: none;
-  }
-
-  .nav-toggle {
-    display: inline-flex;
-  }
-
-  .site-header nav > .nav-toggle {
-    order: 1;
   }
 
   .hero {
@@ -1128,6 +1182,8 @@ figcaption {
   --hale-deep: #1f4e5f;
   --hale-blue: #006e8f;
   --hale-pale: #e8f2f5;
+  /* The dot in the logo. */
+  --hale-orange: #e0735a;
 }
 
 /* The header and footer carry the wordmark alone; the mark is the page icon. */
@@ -1362,6 +1418,51 @@ figcaption {
   text-decoration: underline;
 }
 
+.donate-page h1 {
+  max-width: none;
+}
+
+.mission-page {
+  padding-bottom: 2rem;
+}
+
+.mission-page .mission-lede {
+  color: var(--hale-deep);
+  font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+  line-height: 1.45;
+}
+
+.mission-page section {
+  margin-top: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.mission-page section h2 {
+  margin: 0;
+}
+
+.mission-page section p {
+  max-width: 68ch;
+}
+
+.mission-page > .button {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+.donate-page .button {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+.donate-separator {
+  width: 100%;
+  margin: 0.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
 .product-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1546,6 +1647,12 @@ figcaption {
   .principles-grid,
   .about-hale {
     grid-template-columns: 1fr;
+  }
+
+  .donate-page {
+    width: min(100% - 2rem, 760px);
+    /* The header doesn't overlap the page here. */
+    padding-top: 2.5rem;
   }
 
   .site-footer {
