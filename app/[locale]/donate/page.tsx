@@ -61,6 +61,15 @@ export default async function DonatePage({
             ))}
           </ul>
           <p>{page.accountsText}</p>
+          {page.mission && (
+            <>
+              <hr className="donate-separator" />
+              <p>
+                <strong>{page.mission.emphasis}</strong> {page.mission.text}
+              </p>
+              <p>{page.mission.encouragement}</p>
+            </>
+          )}
           <a className="text-link" href={financesUrl}>
             {page.reports}
             <ExternalIcon />

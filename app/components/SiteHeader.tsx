@@ -16,7 +16,7 @@ import type { Messages } from '@/lib/messages'
 /**
  * The top every page shares, which stays in view: the donation banner, then
  * the header with the Hale mark home, the three apps, the docs, the blog,
- * the donation page, the language, and on an app page the one action that page is for.
+ * the mission and donation pages, the language, and on an app page the one action that page is for.
  */
 export function SiteHeader({
   locale,
@@ -26,7 +26,7 @@ export function SiteHeader({
 }: {
   locale: Locale
   copy: Messages
-  current?: App | 'donate'
+  current?: App | 'donate' | 'mission'
   action?: { href: string; label: string }
 }) {
   const actionLink = action && (
@@ -68,6 +68,14 @@ export function SiteHeader({
             ))}
             <a href={docsUrl}>{copy.nav.docs}</a>
             <a href={blogUrl}>{copy.nav.blog}</a>
+            {copy.missionPage && (
+              <a
+                href={`/${locale}/mission/`}
+                aria-current={current === 'mission' ? 'page' : undefined}
+              >
+                {copy.missionPage.navLabel}
+              </a>
+            )}
             <a
               className="nav-donate"
               href={`/${locale}/donate/`}

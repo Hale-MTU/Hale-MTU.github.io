@@ -143,11 +143,41 @@ const en: Messages = {
     plans: [
       'set up our own infrastructure for CI, the automated system that builds and tests our apps',
       'buy iOS devices for development and testing, so we can release the app on Apple\'s ecosystem',
-      'reward contributors',
-      'pay for a trademark'
+      'reward contributors whose work has been fuelled by love for open-source software and digital privacy…',
+      'pay for a trademark so no greedy corpo can make business out of what we do non-profit'
     ],
+    mission: {
+      emphasis: 'We are on important mission',
+      text: 'to stop tech companies from using your health data as a commodity.',
+      encouragement: 'By supporting us, even if you can’t contribute financially, you make the internet a bit safer and do something good for the next generation. And of course, it shows that you put yourself and your personal data first. Well done you!'
+    },
     accountsText: 'You can choose your own amount on Liberapay. Each month, we publish what we receive and spend in our public accounts.',
     reports: 'See the monthly reports and data'
+  },
+  missionPage: {
+    navLabel: 'Mission',
+    metaDescription: 'Why Hale builds free, private health apps and why health data should stay on your phone.',
+    title: 'Our mission',
+    lead: 'We are on important mission',
+    leadContinuation: 'to stop tech companies from using your health data as a commodity.',
+    introduction: [
+      'We say commodity, because everyone sells data. Be it a health tracker, period tracker, even dating and therapy apps were caught red-handed at some point.',
+      'Hale’s health app started free and will always be free. Because we believe in the fundamental right to collect and manage your own data.',
+      'We believe that health data must be private, offline, and stored on your phone instead of cloud. You are the first and last person to give and withdraw all permissions.'
+    ],
+    whyTitle: 'Why it matters',
+    why: [
+      'Tech platforms have been using data for targeted advertising for at least 20 years. Data protection laws are still catching up.',
+      'Women health data leaks in the US put millions of women in danger in the states with strict abortion laws. Leaked data from dating apps and therapy apps was used in real-time bidding auctions for advertisers to show targeted ads. In some cases, fitness apps GPS data was used to track and harass victims who shared their location.',
+      'We are dealing with something that is still early in the making. But the scale of it is frightening.'
+    ],
+    timeTitle: 'The time to act is now',
+    time: [
+      'We are reaching a critical juncture where things could get slightly better or far, far worse. Think of Aldous Huxley kind of worse. Or, if you are into movies, then maybe Black Mirror is a better analogy.',
+      'Running a non-profit still costs money. All our income comes from donations and in September and October 2026, we spent more than we received.',
+      'You never have to donate to use our apps. But if they help you and you can spare €5, you’ll help us pay the next bill.'
+    ],
+    donateButton: 'Donate with Liberapay'
   },
   nav: {
     primary: 'Primary navigation',

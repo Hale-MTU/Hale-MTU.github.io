@@ -15,7 +15,8 @@ export function pageMetadata({
   title,
   description,
   image,
-  absoluteTitle = false
+  absoluteTitle = false,
+  alternateLanguages = true
 }: {
   locale: Locale
   path: string
@@ -23,6 +24,7 @@ export function pageMetadata({
   description: string
   image: ShareImage
   absoluteTitle?: boolean
+  alternateLanguages?: boolean
 }): Metadata {
   const url = `/${locale}/${path}`
   return {
@@ -30,10 +32,12 @@ export function pageMetadata({
     description,
     alternates: {
       canonical: url,
-      languages: {
-        ...Object.fromEntries(locales.map((code) => [localeTags[code], `/${code}/${path}`])),
-        'x-default': `/en/${path}`
-      }
+      ...(alternateLanguages && {
+        languages: {
+          ...Object.fromEntries(locales.map((code) => [localeTags[code], `/${code}/${path}`])),
+          'x-default': `/en/${path}`
+        }
+      })
     },
     openGraph: {
       title,

@@ -86,8 +86,22 @@ export type Messages = {
     /** Introduces the plans, which depend on donations growing. */
     plansIntro: string
     plans: string[]
+    mission?: { emphasis: string; text: string; encouragement: string }
     accountsText: string
     reports: string
+  }
+  missionPage?: {
+    navLabel: string
+    metaDescription: string
+    title: string
+    lead: string
+    leadContinuation: string
+    introduction: string[]
+    whyTitle: string
+    why: string[]
+    timeTitle: string
+    time: string[]
+    donateButton: string
   }
   nav: {
     primary: string
