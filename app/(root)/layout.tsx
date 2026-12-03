@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { OrganizationJsonLd } from '@/app/components/OrganizationJsonLd'
 import '../globals.css'
 
 /** `/` has no content of its own; it only sends visitors to their language. */
@@ -9,7 +10,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <OrganizationJsonLd />
+        {children}
+      </body>
     </html>
   )
 }

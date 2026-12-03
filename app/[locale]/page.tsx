@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ArrowIcon, CheckIcon } from '@/app/components/Icons'
 import { OpenVitalsHashForward } from '@/app/components/OpenVitalsHashForward'
+import { OrganizationJsonLd } from '@/app/components/OrganizationJsonLd'
 import { SiteFooter } from '@/app/components/SiteFooter'
 import { SiteHeader } from '@/app/components/SiteHeader'
 import { isLocale, type Locale } from '@/lib/i18n'
@@ -40,6 +41,7 @@ export default async function Home({
 
   return (
     <main>
+      <OrganizationJsonLd />
       <OpenVitalsHashForward locale={locale} />
       <SiteHeader locale={locale} copy={copy} />
 
