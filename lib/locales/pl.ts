@@ -40,7 +40,7 @@ const pl: Messages = {
     devicesTitle: 'Obsługiwane urządzenia',
     devices: [
       { title: 'Zegarki Garmin', text: 'Aktywności, sen i samopoczucie synchronizowane własnym protokołem Bluetooth Garmina, a do tego powiadomienia, sterowanie muzyką, pogoda, kalendarz, alarmy i znajdowanie zegarka.' },
-      { title: 'Zegarki Wear OS', text: 'Aplikacja OpenWatch na zegarek zapisuje tętno, kroki i piętra, treningi z GPS, strefami tętna i pomiarem regeneracji tętna, a w nocy zmienność rytmu serca, na zegarku Samsung także SpO2 i temperaturę skóry. Zapisuj na nadgarstku wodę, wagę lub ciśnienie krwi, mierz doraźnie tętno lub HRV i synchronizuj wszystko jednym dotknięciem lub według harmonogramu, co noc z szacunkiem snu.' },
+      { title: 'Zegarki Wear OS', text: 'Aplikacja OpenWatch na zegarek zapisuje tętno, kroki i piętra, treningi z GPS, strefami tętna i pomiarem regeneracji tętna, pływanie w basenie z blokadą wody, a w nocy zmienność rytmu serca, na zegarku Samsung także SpO2 i temperaturę skóry. Z czujników ruchu wylicza dynamikę biegu oraz długości i ruchy podczas pływania. Zapisuj na nadgarstku wodę, wagę lub ciśnienie krwi, mierz doraźnie tętno lub HRV i synchronizuj wszystko jednym dotknięciem lub według harmonogramu, co noc z szacunkiem snu.' },
       { title: 'Waga Xiaomi S400', text: 'Każde ważenie trafia od razu do Health Connect, przy otwartej lub zamkniętej aplikacji. Tkankę tłuszczową, beztłuszczową masę ciała i wodę szacuje telefon.' },
       { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Nowość w OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const pl: Messages = {
       },
       {
         title: 'Działa z Twoim zegarkiem',
-        text: 'Zegarki Garmin i Wear OS oraz waga Xiaomi synchronizują się przez OpenWatch z tego samego projektu, każde inne urządzenie noszone przez Gadgetbridge lub aplikację producenta. Wszystko trafia do Health Connect i do jednego wspólnego panelu. Z OpenWatch na telefonie obie aplikacje mają jeden profil ciała i dzienny cel nawodnienia, panel pokazuje baterię zegarka z przyciskiem synchronizacji, a nagrywanie może korzystać z tętna z zegarka.',
+        text: 'Zegarki Garmin i Wear OS oraz waga Xiaomi synchronizują się przez OpenWatch z tego samego projektu, każde inne urządzenie noszone przez Gadgetbridge lub aplikację producenta. Wszystko trafia do Health Connect i do jednego wspólnego panelu. Z OpenWatch na telefonie obie aplikacje mają jeden profil ciała i dzienny cel nawodnienia, panel pokazuje baterię zegarka z przyciskiem synchronizacji, nagrywanie może korzystać z tętna z zegarka, a bieg nagrany na zegarku Wear OS pokazuje dynamikę biegu.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const pl: Messages = {
       },
       {
         title: 'Kopia lokalna Health Connect',
-        text: 'OpenVitals przechowuje kopię wpisów Health Connect, które może odczytywać, a ekrany czytają tę kopię zamiast czekać na Health Connect, więc otwierają się szybko, a limit zapytań już ich nie opróżnia. To, co zapisujesz lub importujesz, od razu trafia do kopii i dociera do Health Connect tak szybko, jak ten je przyjmuje, więc nawet duży eksport z Apple Health dobiega końca. Kopia zostaje w Twoim telefonie.',
+        text: 'OpenVitals przechowuje kopię wpisów Health Connect, które może odczytywać, a ekrany czytają tę kopię zamiast czekać na Health Connect, więc otwierają się szybko, a limit zapytań już ich nie opróżnia. To, co zapisujesz lub importujesz, od razu trafia do kopii i dociera do Health Connect tak szybko, jak ten je przyjmuje, więc nawet duży eksport z Apple Health dobiega końca. Kopia zostaje w Twoim telefonie, a w sekcji Ustawienia, Kopia zapasowa zapiszesz wszystko w jednym pliku zaszyfrowanym hasłem, który zachowujesz u siebie.',
         accent: '#52606d'
       }
     ]

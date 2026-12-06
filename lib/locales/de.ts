@@ -40,7 +40,7 @@ const de: Messages = {
     devicesTitle: 'Die unterstützten Geräte',
     devices: [
       { title: 'Garmin-Uhren', text: 'Aktivitäten, Schlaf und Wellness über Garmins eigenes Bluetooth-Protokoll synchronisiert, dazu Benachrichtigungen, Musiksteuerung, Wetter, Kalender, Wecker und Uhr finden.' },
-      { title: 'Wear-OS-Uhren', text: 'Die OpenWatch-Uhren-App zeichnet Herzfrequenz, Schritte und Etagen auf, Trainings mit GPS, Herzfrequenzzonen und einer Messung des Erholungspulses und nachts die Herzfrequenzvariabilität, auf einer Samsung-Uhr auch SpO2 und Hauttemperatur. Trag Wasser, Gewicht oder Blutdruck am Handgelenk ein, miss Herzfrequenz oder HRV als Einzelmessung und synchronisiere alles per Tipp oder nach Zeitplan, mit geschätztem Schlaf jede Nacht.' },
+      { title: 'Wear-OS-Uhren', text: 'Die OpenWatch-Uhren-App zeichnet Herzfrequenz, Schritte und Etagen auf, Trainings mit GPS, Herzfrequenzzonen und einer Messung des Erholungspulses, Schwimmen im Becken mit Wassersperre und nachts die Herzfrequenzvariabilität, auf einer Samsung-Uhr auch SpO2 und Hauttemperatur. Aus den Bewegungssensoren berechnet sie die Laufdynamik und beim Schwimmen Bahnen und Züge. Trag Wasser, Gewicht oder Blutdruck am Handgelenk ein, miss Herzfrequenz oder HRV als Einzelmessung und synchronisiere alles per Tipp oder nach Zeitplan, mit geschätztem Schlaf jede Nacht.' },
       { title: 'Xiaomi-Waage S400', text: 'Jede Wägung landet sofort in Health Connect, ob die App offen ist oder nicht. Körperfett, Magermasse und Körperwasser schätzt das Telefon.' },
       { title: 'Standard-Bluetooth-Geräte', text: 'Herzfrequenzgurte, Waagen, Blutdruck- und Blutzuckermessgeräte, die die Standard-Gesundheitsprofile von Bluetooth beherrschen: ihre Messwerte landen in Health Connect. Neu in OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const de: Messages = {
       },
       {
         title: 'Funktioniert mit deiner Uhr',
-        text: 'Garmin- und Wear-OS-Uhren und die Xiaomi-Waage synchronisieren über OpenWatch aus demselben Projekt, jedes andere Wearable über Gadgetbridge oder die App des Herstellers. Alles landet in Health Connect und in einer gemeinsamen Übersicht. Mit OpenWatch auf dem Telefon teilen sich beide Apps ein Körperprofil und das tägliche Trinkziel, die Übersicht zeigt den Akku deiner Uhr mit einer Schaltfläche zum Synchronisieren, und eine Aufzeichnung kann die Herzfrequenz der Uhr nutzen.',
+        text: 'Garmin- und Wear-OS-Uhren und die Xiaomi-Waage synchronisieren über OpenWatch aus demselben Projekt, jedes andere Wearable über Gadgetbridge oder die App des Herstellers. Alles landet in Health Connect und in einer gemeinsamen Übersicht. Mit OpenWatch auf dem Telefon teilen sich beide Apps ein Körperprofil und das tägliche Trinkziel, die Übersicht zeigt den Akku deiner Uhr mit einer Schaltfläche zum Synchronisieren, eine Aufzeichnung kann die Herzfrequenz der Uhr nutzen, und ein auf einer Wear-OS-Uhr aufgezeichneter Lauf zeigt seine Laufdynamik.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const de: Messages = {
       },
       {
         title: 'Eine lokale Kopie von Health Connect',
-        text: 'OpenVitals behält eine Kopie der Health-Connect-Einträge, die es lesen darf, und die Bildschirme lesen diese Kopie, statt auf Health Connect zu warten. So öffnen sie sich schnell, und das Ratenlimit lässt sie nicht mehr leer. Was du speicherst oder importierst, landet sofort in der Kopie und erreicht Health Connect so schnell, wie es das annimmt, sodass auch ein großer Export aus Apple Health durchläuft. Die Kopie bleibt auf deinem Telefon.',
+        text: 'OpenVitals behält eine Kopie der Health-Connect-Einträge, die es lesen darf, und die Bildschirme lesen diese Kopie, statt auf Health Connect zu warten. So öffnen sie sich schnell, und das Ratenlimit lässt sie nicht mehr leer. Was du speicherst oder importierst, landet sofort in der Kopie und erreicht Health Connect so schnell, wie es das annimmt, sodass auch ein großer Export aus Apple Health durchläuft. Die Kopie bleibt auf deinem Telefon, und unter Einstellungen, Sicherung speicherst du alles in einer einzigen, mit Passwort verschlüsselten Datei, die du behältst.',
         accent: '#52606d'
       }
     ]

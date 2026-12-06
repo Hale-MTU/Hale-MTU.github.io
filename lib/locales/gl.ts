@@ -40,7 +40,7 @@ const gl: Messages = {
     devicesTitle: 'Os dispositivos compatibles',
     devices: [
       { title: 'Reloxos Garmin', text: 'Actividades, sono e benestar sincronizados co propio protocolo Bluetooth de Garmin, ademais de notificacións, control da música, tempo, calendario, alarmas e buscar o reloxo.' },
-      { title: 'Reloxos Wear OS', text: 'A app de OpenWatch para o reloxo rexistra o pulso, os pasos e os pisos, adestramentos con GPS, zonas de frecuencia cardíaca e unha medición da recuperación cardíaca e, pola noite, a variabilidade da frecuencia cardíaca e, nun reloxo Samsung, SpO2 e temperatura da pel. Rexistra auga, peso ou presión arterial no propio reloxo, mide ao momento o pulso ou a VFC e sincronízao todo cun toque ou de forma programada, cunha estimación do sono cada noite.' },
+      { title: 'Reloxos Wear OS', text: 'A app de OpenWatch para o reloxo rexistra o pulso, os pasos e os pisos, adestramentos con GPS, zonas de frecuencia cardíaca e unha medición da recuperación cardíaca, natación en piscina con bloqueo de auga e, pola noite, a variabilidade da frecuencia cardíaca e, nun reloxo Samsung, SpO2 e temperatura da pel. Cos seus sensores de movemento calcula a dinámica dunha carreira e os largos e as brazadas dunha sesión de natación. Rexistra auga, peso ou presión arterial no propio reloxo, mide ao momento o pulso ou a VFC e sincronízao todo cun toque ou de forma programada, cunha estimación do sono cada noite.' },
       { title: 'Báscula Xiaomi S400', text: 'Cada pesaxe gárdase en Health Connect ao momento, coa app aberta ou pechada. A graxa corporal, a masa magra e a auga corporal estímanse no teléfono.' },
       { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardíaca, básculas, tensiómetros e glucómetros compatibles cos perfís de saúde estándar de Bluetooth: as súas lecturas van a Health Connect. Novidade en OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const gl: Messages = {
       },
       {
         title: 'Funciona co teu reloxo',
-        text: 'Os reloxos Garmin e Wear OS e a báscula Xiaomi sincronízanse a través de OpenWatch, do mesmo proxecto; calquera outro wearable, con Gadgetbridge ou coa app do fabricante. Todo chega a Health Connect e a un único panel. Con OpenWatch no teléfono, as dúas apps comparten un perfil corporal e o obxectivo diario de auga, o panel mostra a batería do teu reloxo cun botón para sincronizar e unha gravación pode usar a frecuencia cardíaca do reloxo.',
+        text: 'Os reloxos Garmin e Wear OS e a báscula Xiaomi sincronízanse a través de OpenWatch, do mesmo proxecto; calquera outro wearable, con Gadgetbridge ou coa app do fabricante. Todo chega a Health Connect e a un único panel. Con OpenWatch no teléfono, as dúas apps comparten un perfil corporal e o obxectivo diario de auga, o panel mostra a batería do teu reloxo cun botón para sincronizar, unha gravación pode usar a frecuencia cardíaca do reloxo e unha carreira gravada nun reloxo Wear OS mostra a súa dinámica de carreira.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const gl: Messages = {
       },
       {
         title: 'Unha copia local de Health Connect',
-        text: 'OpenVitals garda unha copia dos rexistros de Health Connect que pode ler, e as súas pantallas len esa copia en vez de agardar por Health Connect, así que se abren axiña e o límite de peticións xa non as deixa baleiras. O que gardas ou importas entra na copia ao momento e chega a Health Connect tan rápido como o acepta, así que unha exportación grande de Apple Health chega ata o final. A copia queda no teu teléfono.',
+        text: 'OpenVitals garda unha copia dos rexistros de Health Connect que pode ler, e as súas pantallas len esa copia en vez de agardar por Health Connect, así que se abren axiña e o límite de peticións xa non as deixa baleiras. O que gardas ou importas entra na copia ao momento e chega a Health Connect tan rápido como o acepta, así que unha exportación grande de Apple Health chega ata o final. A copia queda no teu teléfono, e en Axustes, Copia de seguridade gardas todo nun único ficheiro cifrado con contrasinal que conservas ti.',
         accent: '#52606d'
       }
     ]

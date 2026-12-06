@@ -40,7 +40,7 @@ const et: Messages = {
     devicesTitle: 'Toetatud seadmed',
     devices: [
       { title: 'Garmini kellad', text: 'Tegevused, uni ja heaolu sünkroonitakse Garmini enda Bluetoothi-protokolliga, lisaks teavitused, muusika juhtimine, ilm, kalender, äratused ja kella otsimine.' },
-      { title: 'Wear OS-i kellad', text: 'OpenWatchi kellarakendus salvestab pulsi, sammud ja korrused, GPS-iga treeningud koos pulsitsoonide ja pulsi taastumise mõõtmisega ning öösel pulsi varieeruvuse ja Samsungi kellal ka SpO2 ja naha temperatuuri. Logi randmel vett, kaalu või vererõhku, mõõda kohe pulssi või HRV-d ja sünkrooni kõik puudutusega või ajakava järgi, iga öö kohta une hinnanguga.' },
+      { title: 'Wear OS-i kellad', text: 'OpenWatchi kellarakendus salvestab pulsi, sammud ja korrused, GPS-iga treeningud koos pulsitsoonide ja pulsi taastumise mõõtmisega, basseiniujumised veelukuga ning öösel pulsi varieeruvuse ja Samsungi kellal ka SpO2 ja naha temperatuuri. Liikumisandurite abil arvutab see jooksu dünaamika ning ujumise basseinipikkused ja tõmbed. Logi randmel vett, kaalu või vererõhku, mõõda kohe pulssi või HRV-d ja sünkrooni kõik puudutusega või ajakava järgi, iga öö kohta une hinnanguga.' },
       { title: 'Xiaomi S400 kaal', text: 'Iga kaalumine salvestub kohe Health Connecti, olgu rakendus avatud või suletud. Keharasva, rasvavaba massi ja kehavett hindab telefon.' },
       { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Uus OpenWatchi versioonis 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const et: Messages = {
       },
       {
         title: 'Töötab sinu kellaga',
-        text: "Garmini ja Wear OS-i kellad ning Xiaomi kaal sünkroonivad sama projekti OpenWatchi kaudu, mis tahes muu kantav seade Gadgetbridge'i või tootja rakenduse kaudu. Kõik jõuab Health Connecti ja ühte ühisesse kokkuvõttesse. Kui telefonis on OpenWatch, on mõlemal rakendusel üks kehaprofiil ja päevane vee-eesmärk, kokkuvõte näitab kella akut koos sünkroonimisnupuga ja salvestus saab kasutada kella pulssi.",
+        text: "Garmini ja Wear OS-i kellad ning Xiaomi kaal sünkroonivad sama projekti OpenWatchi kaudu, mis tahes muu kantav seade Gadgetbridge'i või tootja rakenduse kaudu. Kõik jõuab Health Connecti ja ühte ühisesse kokkuvõttesse. Kui telefonis on OpenWatch, on mõlemal rakendusel üks kehaprofiil ja päevane vee-eesmärk, kokkuvõte näitab kella akut koos sünkroonimisnupuga, salvestus saab kasutada kella pulssi ja Wear OS-i kellal salvestatud jooks näitab oma jooksudünaamikat.",
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const et: Messages = {
       },
       {
         title: 'Health Connecti kohalik koopia',
-        text: 'OpenVitals hoiab koopiat Health Connecti kirjetest, mida tal on lubatud lugeda, ja ekraanid loevad seda koopiat Health Connecti ootamata, nii et need avanevad kiiresti ja piirmäär ei jäta neid enam tühjaks. Mida salvestad või impordid, jõuab kohe koopiasse ja sealt Health Connecti nii kiiresti, kui see vastu võtab, nii et ka suur Apple Healthi eksport jõuab lõpuni. Koopia jääb sinu telefoni.',
+        text: 'OpenVitals hoiab koopiat Health Connecti kirjetest, mida tal on lubatud lugeda, ja ekraanid loevad seda koopiat Health Connecti ootamata, nii et need avanevad kiiresti ja piirmäär ei jäta neid enam tühjaks. Mida salvestad või impordid, jõuab kohe koopiasse ja sealt Health Connecti nii kiiresti, kui see vastu võtab, nii et ka suur Apple Healthi eksport jõuab lõpuni. Koopia jääb sinu telefoni ning jaotises Seaded, Varukoopia salvestad kõik ühte parooliga krüptitud faili, mille hoiad endale.',
         accent: '#52606d'
       }
     ]

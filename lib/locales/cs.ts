@@ -40,7 +40,7 @@ const cs: Messages = {
     devicesTitle: 'Podporovaná zařízení',
     devices: [
       { title: 'Hodinky Garmin', text: 'Aktivity, spánek a wellness synchronizované vlastním protokolem Garmin přes Bluetooth, k tomu oznámení, ovládání hudby, počasí, kalendář, budíky a hledání hodinek.' },
-      { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, tepovými zónami a měřením zotavení tepu a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
+      { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, tepovými zónami a měřením zotavení tepu, plavání v bazénu se zámkem vody a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Z pohybových senzorů vypočítá dynamiku běhu a u plavání délky a záběry. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
       { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const cs: Messages = {
       },
       {
         title: 'Funguje s vašimi hodinkami',
-        text: 'Hodinky Garmin a Wear OS a váha Xiaomi se synchronizují přes OpenWatch ze stejného projektu, jakékoli jiné nositelné zařízení přes Gadgetbridge nebo aplikaci výrobce. Vše končí v Health Connect a v jednom společném přehledu. S OpenWatch v telefonu mají obě aplikace jeden tělesný profil a denní cíl pitného režimu, přehled ukazuje baterii hodinek s tlačítkem pro synchronizaci a záznam může využít tep z hodinek.',
+        text: 'Hodinky Garmin a Wear OS a váha Xiaomi se synchronizují přes OpenWatch ze stejného projektu, jakékoli jiné nositelné zařízení přes Gadgetbridge nebo aplikaci výrobce. Vše končí v Health Connect a v jednom společném přehledu. S OpenWatch v telefonu mají obě aplikace jeden tělesný profil a denní cíl pitného režimu, přehled ukazuje baterii hodinek s tlačítkem pro synchronizaci, záznam může využít tep z hodinek a u běhu zaznamenaného na hodinkách Wear OS uvidíte dynamiku běhu.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const cs: Messages = {
       },
       {
         title: 'Místní kopie Health Connect',
-        text: 'OpenVitals uchovává kopii záznamů Health Connect, které smí číst, a obrazovky čtou tuto kopii místo čekání na Health Connect, takže se otevírají rychle a limit požadavků je už nevyprázdní. Co uložíte nebo importujete, se hned zapíše do kopie a do Health Connect dorazí tak rychle, jak to Health Connect dovolí, takže i velký export z Apple Health doběhne do konce. Kopie zůstává ve vašem telefonu.',
+        text: 'OpenVitals uchovává kopii záznamů Health Connect, které smí číst, a obrazovky čtou tuto kopii místo čekání na Health Connect, takže se otevírají rychle a limit požadavků je už nevyprázdní. Co uložíte nebo importujete, se hned zapíše do kopie a do Health Connect dorazí tak rychle, jak to Health Connect dovolí, takže i velký export z Apple Health doběhne do konce. Kopie zůstává ve vašem telefonu a v Nastavení, Záloha uložíte vše do jednoho souboru šifrovaného heslem, který si necháte u sebe.',
         accent: '#52606d'
       }
     ]

@@ -40,7 +40,7 @@ const zh: Messages = {
     devicesTitle: '支持的设备',
     devices: [
       { title: 'Garmin 手表', text: '通过 Garmin 自己的蓝牙协议同步活动、睡眠和健康数据，还支持通知、音乐控制、天气、日历、闹钟和查找手表。' },
-      { title: 'Wear OS 手表', text: 'OpenWatch 手表应用记录心率、步数和爬楼层数，以及带 GPS、心率区间和心率恢复测量的锻炼，夜间记录心率变异性，在三星手表上还记录 SpO2 和皮肤温度。可在手腕上记录饮水、体重或血压，立即测量心率或 HRV，并一键或按计划同步所有数据，每晚估算睡眠。' },
+      { title: 'Wear OS 手表', text: 'OpenWatch 手表应用记录心率、步数和爬楼层数，以及带 GPS、心率区间和心率恢复测量的锻炼，还有开启防水锁定的泳池游泳，夜间记录心率变异性，在三星手表上还记录 SpO2 和皮肤温度。它通过运动传感器计算跑步动态，以及游泳的趟数和划水次数。可在手腕上记录饮水、体重或血压，立即测量心率或 HRV，并一键或按计划同步所有数据，每晚估算睡眠。' },
       { title: '小米 S400 体重秤', text: '每次称重都会立即写入 Health Connect，无论应用是否打开。体脂、去脂体重和身体水分由手机估算。' },
       { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。OpenWatch 0.5.0 新增支持。' }
     ],
@@ -248,7 +248,7 @@ const zh: Messages = {
       },
       {
         title: '与你的手表配合使用',
-        text: 'Garmin 和 Wear OS 手表以及小米体重秤通过同一项目的 OpenWatch 同步；其他可穿戴设备则通过 Gadgetbridge 或厂商应用同步。所有数据都汇入 Health Connect 和同一个概览。手机上装有 OpenWatch 时，两个应用共用一份身体档案和每日饮水目标，概览显示手表电量和同步按钮，记录时还能使用手表的心率。',
+        text: 'Garmin 和 Wear OS 手表以及小米体重秤通过同一项目的 OpenWatch 同步；其他可穿戴设备则通过 Gadgetbridge 或厂商应用同步。所有数据都汇入 Health Connect 和同一个概览。手机上装有 OpenWatch 时，两个应用共用一份身体档案和每日饮水目标，概览显示手表电量和同步按钮，记录时还能使用手表的心率，在 Wear OS 手表上记录的跑步还会显示跑步动态。',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const zh: Messages = {
       },
       {
         title: 'Health Connect 本地副本',
-        text: 'OpenVitals 会保留一份它有权读取的 Health Connect 记录副本，各个页面直接读取这份副本，无需等待 Health Connect，因此打开很快，也不会再因速率限制而显示为空。你保存或导入的内容会立即进入副本，再以 Health Connect 能接受的速度写入，因此大型 Apple Health 导出也能完整导入。副本只保留在你的手机上。',
+        text: 'OpenVitals 会保留一份它有权读取的 Health Connect 记录副本，各个页面直接读取这份副本，无需等待 Health Connect，因此打开很快，也不会再因速率限制而显示为空。你保存或导入的内容会立即进入副本，再以 Health Connect 能接受的速度写入，因此大型 Apple Health 导出也能完整导入。副本只保留在你的手机上，你还可以在“设置 > 备份”中将所有内容保存到一个由你保管、用密码加密的文件。',
         accent: '#52606d'
       }
     ]

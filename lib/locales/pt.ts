@@ -40,7 +40,7 @@ const pt: Messages = {
     devicesTitle: 'Os dispositivos compatíveis',
     devices: [
       { title: 'Relógios Garmin', text: 'Atividades, sono e bem-estar sincronizados com o próprio protocolo Bluetooth da Garmin, além de notificações, controlo de música, meteorologia, calendário, alarmes e encontrar o relógio.' },
-      { title: 'Relógios Wear OS', text: 'A app OpenWatch para o relógio regista a frequência cardíaca, os passos e os pisos, treinos com GPS, zonas de frequência cardíaca e uma medição da recuperação cardíaca e, à noite, a variabilidade da frequência cardíaca e, num relógio Samsung, SpO2 e temperatura da pele. Registe no pulso água, peso ou tensão arterial, meça na hora a frequência cardíaca ou a VFC e sincronize tudo com um toque ou de forma agendada, com uma estimativa do sono todas as noites.' },
+      { title: 'Relógios Wear OS', text: 'A app OpenWatch para o relógio regista a frequência cardíaca, os passos e os pisos, treinos com GPS, zonas de frequência cardíaca e uma medição da recuperação cardíaca, natação em piscina com bloqueio de água e, à noite, a variabilidade da frequência cardíaca e, num relógio Samsung, SpO2 e temperatura da pele. Com os sensores de movimento calcula a dinâmica de uma corrida e os comprimentos e as braçadas de uma sessão de natação. Registe no pulso água, peso ou tensão arterial, meça na hora a frequência cardíaca ou a VFC e sincronize tudo com um toque ou de forma agendada, com uma estimativa do sono todas as noites.' },
       { title: 'Balança Xiaomi S400', text: 'Cada pesagem é guardada no Health Connect de imediato, com a app aberta ou fechada. A gordura corporal, a massa magra e a água corporal são estimadas no telemóvel.' },
       { title: 'Dispositivos Bluetooth padrão', text: 'Cintas de frequência cardíaca, balanças, medidores de tensão arterial e glucómetros compatíveis com os perfis de saúde padrão do Bluetooth: as suas leituras vão para o Health Connect. Novidade no OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const pt: Messages = {
       },
       {
         title: 'Funciona com o seu relógio',
-        text: 'Os relógios Garmin e Wear OS e a balança Xiaomi sincronizam através do OpenWatch, do mesmo projeto; qualquer outro wearable através do Gadgetbridge ou da aplicação do fabricante. Tudo chega ao Health Connect e a um único painel. Com o OpenWatch no telemóvel, as duas aplicações partilham um perfil corporal e o objetivo diário de água, o painel mostra a bateria do seu relógio com um botão para sincronizar e uma gravação pode usar a frequência cardíaca do relógio.',
+        text: 'Os relógios Garmin e Wear OS e a balança Xiaomi sincronizam através do OpenWatch, do mesmo projeto; qualquer outro wearable através do Gadgetbridge ou da aplicação do fabricante. Tudo chega ao Health Connect e a um único painel. Com o OpenWatch no telemóvel, as duas aplicações partilham um perfil corporal e o objetivo diário de água, o painel mostra a bateria do seu relógio com um botão para sincronizar, uma gravação pode usar a frequência cardíaca do relógio e uma corrida gravada num relógio Wear OS mostra a sua dinâmica de corrida.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const pt: Messages = {
       },
       {
         title: 'Uma cópia local do Health Connect',
-        text: 'O OpenVitals guarda uma cópia dos registos do Health Connect que pode ler, e os ecrãs leem essa cópia em vez de esperar pelo Health Connect, por isso abrem depressa e o limite de pedidos já não os deixa vazios. O que guarda ou importa entra logo na cópia e chega ao Health Connect tão depressa quanto ele aceita, por isso uma exportação grande do Apple Health chega ao fim. A cópia fica no seu telemóvel.',
+        text: 'O OpenVitals guarda uma cópia dos registos do Health Connect que pode ler, e os ecrãs leem essa cópia em vez de esperar pelo Health Connect, por isso abrem depressa e o limite de pedidos já não os deixa vazios. O que guarda ou importa entra logo na cópia e chega ao Health Connect tão depressa quanto ele aceita, por isso uma exportação grande do Apple Health chega ao fim. A cópia fica no seu telemóvel, e em Definições, Cópia de segurança guarda tudo num único ficheiro encriptado com palavra-passe que fica consigo.',
         accent: '#52606d'
       }
     ]

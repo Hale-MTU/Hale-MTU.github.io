@@ -40,7 +40,7 @@ const it: Messages = {
     devicesTitle: 'I dispositivi supportati',
     devices: [
       { title: 'Orologi Garmin', text: 'Attività, sonno e benessere sincronizzati con il protocollo Bluetooth di Garmin, oltre a notifiche, controllo della musica, meteo, calendario, sveglie e trova orologio.' },
-      { title: 'Orologi Wear OS', text: 'L\'app OpenWatch per l\'orologio registra battito, passi e piani, allenamenti con GPS, zone di frequenza cardiaca e una misurazione del recupero cardiaco e, di notte, la variabilità della frequenza cardiaca e, su un orologio Samsung, SpO2 e temperatura cutanea. Registra dal polso acqua, peso o pressione sanguigna, misura all\'istante battito o HRV e sincronizza tutto con un tocco o secondo una pianificazione, con una stima del sonno ogni notte.' },
+      { title: 'Orologi Wear OS', text: 'L\'app OpenWatch per l\'orologio registra battito, passi e piani, allenamenti con GPS, zone di frequenza cardiaca e una misurazione del recupero cardiaco, nuotate in piscina con il blocco acqua e, di notte, la variabilità della frequenza cardiaca e, su un orologio Samsung, SpO2 e temperatura cutanea. Dai sensori di movimento calcola la dinamica di una corsa e le vasche e le bracciate di una nuotata. Registra dal polso acqua, peso o pressione sanguigna, misura all\'istante battito o HRV e sincronizza tutto con un tocco o secondo una pianificazione, con una stima del sonno ogni notte.' },
       { title: 'Bilancia Xiaomi S400', text: 'Ogni pesata viene salvata subito in Health Connect, con l\'app aperta o chiusa. Massa grassa, massa magra e acqua corporea sono stimate sul telefono.' },
       { title: 'Dispositivi Bluetooth standard', text: 'Fasce cardio, bilance, misuratori di pressione e glucometri compatibili con i profili standard Bluetooth per la salute: le loro letture vanno in Health Connect. Novità di OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const it: Messages = {
       },
       {
         title: 'Funziona con il tuo orologio',
-        text: "Gli orologi Garmin e Wear OS e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo e l'obiettivo giornaliero d'acqua, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare e una registrazione può usare il battito dell'orologio.",
+        text: "Gli orologi Garmin e Wear OS e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo e l'obiettivo giornaliero d'acqua, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare, una registrazione può usare il battito dell'orologio e una corsa registrata su un orologio Wear OS mostra la sua dinamica di corsa.",
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const it: Messages = {
       },
       {
         title: 'Una copia locale di Health Connect',
-        text: 'OpenVitals conserva una copia dei dati di Health Connect che può leggere, e le schermate leggono quella copia invece di aspettare Health Connect: così si aprono in fretta e il limite di richieste non le svuota più. Quello che salvi o importi entra subito nella copia e arriva a Health Connect alla velocità con cui lo accetta, così anche una grande esportazione di Apple Health arriva in fondo. La copia resta sul tuo telefono.',
+        text: 'OpenVitals conserva una copia dei dati di Health Connect che può leggere, e le schermate leggono quella copia invece di aspettare Health Connect: così si aprono in fretta e il limite di richieste non le svuota più. Quello che salvi o importi entra subito nella copia e arriva a Health Connect alla velocità con cui lo accetta, così anche una grande esportazione di Apple Health arriva in fondo. La copia resta sul tuo telefono, e da Impostazioni, Backup salvi tutto in un unico file cifrato con password che conservi tu.',
         accent: '#52606d'
       }
     ]

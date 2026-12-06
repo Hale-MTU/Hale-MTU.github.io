@@ -40,7 +40,7 @@ const fi: Messages = {
     devicesTitle: 'Tuetut laitteet',
     devices: [
       { title: 'Garmin-kellot', text: 'Aktiviteetit, uni ja hyvinvointi synkronoidaan Garminin omalla Bluetooth-protokollalla, lisäksi ilmoitukset, musiikin ohjaus, sää, kalenteri, herätykset ja kellon etsiminen.' },
-      { title: 'Wear OS -kellot', text: 'OpenWatchin kellosovellus tallentaa sykkeen, askeleet ja kerrokset, GPS-treenit sykealueineen ja palautumismittauksineen sekä yöllä sykevälivaihtelun ja Samsung-kellossa myös SpO2:n ja ihon lämpötilan. Kirjaa kellossa vesi, paino tai verenpaine, mittaa syke tai HRV kertamittauksena ja synkronoi kaikki napautuksella tai aikataulun mukaan, joka yöltä arvio unesta.' },
+      { title: 'Wear OS -kellot', text: 'OpenWatchin kellosovellus tallentaa sykkeen, askeleet ja kerrokset, GPS-treenit sykealueineen ja palautumismittauksineen, allasuinnit vesilukko päällä sekä yöllä sykevälivaihtelun ja Samsung-kellossa myös SpO2:n ja ihon lämpötilan. Liikeantureista se laskee juoksun dynamiikan sekä uinnin altaanmitat ja vedot. Kirjaa kellossa vesi, paino tai verenpaine, mittaa syke tai HRV kertamittauksena ja synkronoi kaikki napautuksella tai aikataulun mukaan, joka yöltä arvio unesta.' },
       { title: 'Xiaomi S400 -vaaka', text: 'Jokainen punnitus tallentuu heti Health Connectiin, oli sovellus auki tai kiinni. Kehon rasvan, rasvattoman massan ja kehon veden arvioi puhelin.' },
       { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const fi: Messages = {
       },
       {
         title: 'Toimii kellosi kanssa',
-        text: 'Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili ja päivittäinen juomatavoite, yhteenveto näyttää kellon akun ja synkronointipainikkeen, ja tallennus voi käyttää kellon sykettä.',
+        text: 'Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili ja päivittäinen juomatavoite, yhteenveto näyttää kellon akun ja synkronointipainikkeen, tallennus voi käyttää kellon sykettä, ja Wear OS -kellolla tallennetulle juoksulle näytetään juoksun dynamiikka.',
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const fi: Messages = {
       },
       {
         title: 'Paikallinen kopio Health Connectista',
-        text: 'OpenVitals pitää kopion niistä Health Connectin tiedoista, joita se saa lukea, ja näkymät lukevat kopiota odottamatta Health Connectia, joten ne avautuvat nopeasti eikä pyyntöraja enää tyhjennä niitä. Mitä tallennat tai tuot, menee heti kopioon ja sieltä Health Connectiin niin nopeasti kuin se ottaa vastaan, joten suurikin Apple Health -vienti menee loppuun asti. Kopio pysyy puhelimessasi.',
+        text: 'OpenVitals pitää kopion niistä Health Connectin tiedoista, joita se saa lukea, ja näkymät lukevat kopiota odottamatta Health Connectia, joten ne avautuvat nopeasti eikä pyyntöraja enää tyhjennä niitä. Mitä tallennat tai tuot, menee heti kopioon ja sieltä Health Connectiin niin nopeasti kuin se ottaa vastaan, joten suurikin Apple Health -vienti menee loppuun asti. Kopio pysyy puhelimessasi, ja kohdassa Asetukset, Varmuuskopio tallennat kaiken yhteen salasanalla salattuun tiedostoon, jonka pidät itselläsi.',
         accent: '#52606d'
       }
     ]

@@ -40,7 +40,7 @@ const fr: Messages = {
     devicesTitle: 'Les appareils pris en charge',
     devices: [
       { title: 'Montres Garmin', text: 'Activités, sommeil et bien-être synchronisés avec le protocole Bluetooth de Garmin, plus les notifications, le contrôle de la musique, la météo, l\'agenda, les alarmes et la recherche de la montre.' },
-      { title: 'Montres Wear OS', text: 'L\'appli OpenWatch pour la montre enregistre la fréquence cardiaque, les pas et les étages, les entraînements avec GPS, zones de fréquence cardiaque et mesure de la récupération cardiaque et, la nuit, la variabilité de la fréquence cardiaque et, sur une montre Samsung, la SpO2 et la température cutanée. Saisissez au poignet l\'eau bue, le poids ou la tension artérielle, mesurez ponctuellement le pouls ou la VFC et synchronisez le tout d\'une touche ou selon un horaire, avec chaque nuit une estimation du sommeil.' },
+      { title: 'Montres Wear OS', text: 'L\'appli OpenWatch pour la montre enregistre la fréquence cardiaque, les pas et les étages, les entraînements avec GPS, zones de fréquence cardiaque et mesure de la récupération cardiaque, la natation en piscine avec verrouillage eau et, la nuit, la variabilité de la fréquence cardiaque et, sur une montre Samsung, la SpO2 et la température cutanée. À partir de ses capteurs de mouvement, elle calcule la dynamique d\'une course ainsi que les longueurs et les mouvements de bras d\'une séance de natation. Saisissez au poignet l\'eau bue, le poids ou la tension artérielle, mesurez ponctuellement le pouls ou la VFC et synchronisez le tout d\'une touche ou selon un horaire, avec chaque nuit une estimation du sommeil.' },
       { title: 'Balance Xiaomi S400', text: 'Chaque pesée est enregistrée dans Health Connect aussitôt, appli ouverte ou fermée. La masse grasse, la masse maigre et l\'eau corporelle sont estimées sur le téléphone.' },
       { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' }
     ],
@@ -248,7 +248,7 @@ const fr: Messages = {
       },
       {
         title: 'Fonctionne avec votre montre',
-        text: "Les montres Garmin et Wear OS et la balance Xiaomi se synchronisent via OpenWatch, du même projet ; tout autre objet connecté via Gadgetbridge ou l'application du fabricant. Tout arrive dans Santé Connect et dans un seul tableau de bord. Avec OpenWatch sur le téléphone, les deux applications partagent un même profil corporel et l'objectif d'eau quotidien, le tableau de bord affiche la batterie de votre montre avec un bouton de synchronisation, et un enregistrement peut utiliser la fréquence cardiaque de la montre.",
+        text: "Les montres Garmin et Wear OS et la balance Xiaomi se synchronisent via OpenWatch, du même projet ; tout autre objet connecté via Gadgetbridge ou l'application du fabricant. Tout arrive dans Santé Connect et dans un seul tableau de bord. Avec OpenWatch sur le téléphone, les deux applications partagent un même profil corporel et l'objectif d'eau quotidien, le tableau de bord affiche la batterie de votre montre avec un bouton de synchronisation, un enregistrement peut utiliser la fréquence cardiaque de la montre, et une course enregistrée sur une montre Wear OS affiche sa dynamique de course.",
         accent: '#a07b00'
       },
       {
@@ -278,7 +278,7 @@ const fr: Messages = {
       },
       {
         title: 'Une copie locale de Santé Connect',
-        text: "OpenVitals garde une copie des enregistrements Santé Connect qu'il peut lire, et ses écrans lisent cette copie au lieu d'attendre Santé Connect : ils s'ouvrent vite et la limite de requêtes ne les vide plus. Ce que vous enregistrez ou importez arrive aussitôt dans la copie et rejoint Santé Connect aussi vite qu'il l'accepte, si bien qu'un gros export Apple Santé va jusqu'au bout. La copie reste sur votre téléphone.",
+        text: "OpenVitals garde une copie des enregistrements Santé Connect qu'il peut lire, et ses écrans lisent cette copie au lieu d'attendre Santé Connect : ils s'ouvrent vite et la limite de requêtes ne les vide plus. Ce que vous enregistrez ou importez arrive aussitôt dans la copie et rejoint Santé Connect aussi vite qu'il l'accepte, si bien qu'un gros export Apple Santé va jusqu'au bout. La copie reste sur votre téléphone, et Réglages, Sauvegarde enregistre tout dans un seul fichier chiffré par mot de passe que vous conservez.",
         accent: '#52606d'
       }
     ]
