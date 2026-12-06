@@ -233,7 +233,7 @@ const fr: Messages = {
     cards: [
       {
         title: 'Toutes vos mesures au même endroit',
-        text: "Activité, sommeil, cœur, corps, hydratation, nutrition et cycle sur un seul tableau de bord quotidien. Tendances, statistiques et écrans détaillés s'ouvrent d'un simple appui quand vous voulez savoir ce qui a changé. Chaque tuile se règle de petite à grande, et les pas, les boissons et le sommeil affichent un graphique quand ils ont la place.",
+        text: "Activité, sommeil, cœur, corps, hydratation, nutrition, cycle et médicaments sur un seul tableau de bord quotidien. Tendances, statistiques et écrans détaillés s'ouvrent d'un simple appui quand vous voulez savoir ce qui a changé. Chaque tuile se règle de petite à grande, et les pas, les boissons et le sommeil affichent un graphique quand ils ont la place.",
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const fr: Messages = {
       },
       {
         title: 'Un rapport à remettre à votre médecin',
-        text: "Choisissez des mesures et une période, et l'application crée un PDF sur votre téléphone : graphiques, statistiques et sections cliniques pour la tension artérielle, la glycémie, les entraînements, le sommeil et le suivi du cycle. Chaque nutriment que vous saisissez, des fibres au sélénium, peut avoir son propre graphique. Partagez-le ou enregistrez-le ; rien n'est mis en ligne.",
+        text: "Choisissez des mesures et une période, et l'application crée un PDF sur votre téléphone : graphiques, statistiques et sections cliniques pour la tension artérielle, la glycémie, les entraînements, le sommeil, le suivi du cycle et les médicaments. Chaque nutriment que vous saisissez, des fibres au sélénium, peut avoir son propre graphique. Partagez-le ou enregistrez-le ; rien n'est mis en ligne.",
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const fr: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Vos médicaments, selon votre calendrier',
+        text: "Un calendrier quotidien, certains jours de la semaine, tous les quelques jours ou si besoin. Le rappel de chaque prise vous permet de noter la dose comme prise, de l'ignorer ou de la repousser de 10 minutes, et le journal des prises affiche des totaux et un graphique. Les noms de médicaments sont proposés à partir de registres publics pendant la saisie et, à partir d'Android 14, un médicament figure aussi dans vos dossiers médicaux.",
+        accent: '#a3459a'
+      },
+      {
         title: 'Des indicateurs calculés sur votre téléphone',
         text: "Scores de sommeil, Énergie corporelle et Forme du jour sont calculés sur l'appareil, par rapport à vos propres références. L'Énergie corporelle tient compte de la qualité de votre sommeil, pas seulement de sa durée : efficacité, temps éveillé, sommeil profond et sommeil paradoxal (REM). Aucun cloud ne lit vos données pour vous dire comment vous avez dormi.",
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Une copie locale de Santé Connect',
+        text: "OpenVitals garde une copie des enregistrements Santé Connect qu'il peut lire, et ses écrans lisent cette copie au lieu d'attendre Santé Connect : ils s'ouvrent vite et la limite de requêtes ne les vide plus. Ce que vous enregistrez ou importez arrive aussitôt dans la copie et rejoint Santé Connect aussi vite qu'il l'accepte, si bien qu'un gros export Apple Santé va jusqu'au bout. La copie reste sur votre téléphone.",
+        accent: '#52606d'
       }
     ]
   },

@@ -233,7 +233,7 @@ const fi: Messages = {
     cards: [
       {
         title: 'Kaikki mittarit yhdessä paikassa',
-        text: 'Aktiivisuus, uni, sydän, keho, nesteytys, ravinto ja kierto samassa päivän yhteenvedossa. Trendit, tilastot ja yksityiskohtaiset näkymät ovat yhden napautuksen päässä, kun haluat tietää, mikä muuttui. Jokaisen ruudun koon voi valita pienestä suureen, ja askeleet, juomat ja uni piirtävät kaavion, kun tilaa on.',
+        text: 'Aktiivisuus, uni, sydän, keho, nesteytys, ravinto, kierto ja lääkkeet samassa päivän yhteenvedossa. Trendit, tilastot ja yksityiskohtaiset näkymät ovat yhden napautuksen päässä, kun haluat tietää, mikä muuttui. Jokaisen ruudun koon voi valita pienestä suureen, ja askeleet, juomat ja uni piirtävät kaavion, kun tilaa on.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const fi: Messages = {
       },
       {
         title: 'Terveysraportti lääkärin käteen',
-        text: 'Valitse mittarit ja aikaväli, niin sovellus koostaa puhelimessasi PDF:n: kaaviot, tilastot ja kliiniset osiot verenpaineesta, verensokerista, treeneistä, unesta ja kuukautiskierron seurannasta. Jokainen kirjaamasi ravintoaine kuidusta seleeniin voi saada oman kaavionsa. Jaa tai tallenna se. Mitään ei ladata verkkoon.',
+        text: 'Valitse mittarit ja aikaväli, niin sovellus koostaa puhelimessasi PDF:n: kaaviot, tilastot ja kliiniset osiot verenpaineesta, verensokerista, treeneistä, unesta, kuukautiskierron seurannasta ja lääkkeistä. Jokainen kirjaamasi ravintoaine kuidusta seleeniin voi saada oman kaavionsa. Jaa tai tallenna se. Mitään ei ladata verkkoon.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const fi: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Lääkkeet omalla aikataulullasi',
+        text: 'Aikataulu voi olla joka päivä, tiettyinä viikonpäivinä, muutaman päivän välein tai tarvittaessa. Jokaisen annoksen muistutuksesta merkitset annoksen otetuksi, ohitat sen tai pyydät muistutuksen uudelleen 10 minuutin päästä, ja annosloki näyttää määrät ja kaavion. Lääkkeiden nimiä ehdotetaan kirjoittaessasi julkisista rekistereistä, ja Android 14:ssä ja uudemmissa lääke on myös terveystiedoissasi.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Havainnot syntyvät puhelimessasi',
         text: 'Unipisteet, kehon energia ja päivän valmius lasketaan laitteella omiin perustasoihisi verraten. Kehon energia huomioi, kuinka hyvin nukuit (tehokkuus, hereillä oltu aika, syvä uni ja REM-uni), ei vain kuinka kauan. Mikään pilvipalvelu ei lue tietojasi kertoakseen, miten nukuit.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Paikallinen kopio Health Connectista',
+        text: 'OpenVitals pitää kopion niistä Health Connectin tiedoista, joita se saa lukea, ja näkymät lukevat kopiota odottamatta Health Connectia, joten ne avautuvat nopeasti eikä pyyntöraja enää tyhjennä niitä. Mitä tallennat tai tuot, menee heti kopioon ja sieltä Health Connectiin niin nopeasti kuin se ottaa vastaan, joten suurikin Apple Health -vienti menee loppuun asti. Kopio pysyy puhelimessasi.',
+        accent: '#52606d'
       }
     ]
   },

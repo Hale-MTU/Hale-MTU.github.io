@@ -263,7 +263,7 @@ const en: Messages = {
     cards: [
       {
         title: 'Every metric in one place',
-        text: 'Activity, sleep, heart, body, hydration, nutrition, and cycle on one daily dashboard. Trends, statistics, and detail screens are one tap deeper when you want to know what changed. Each tile can be sized from small to large, and steps, beverages, and sleep draw a chart when they have room.',
+        text: 'Activity, sleep, heart, body, hydration, nutrition, cycle, and medications on one daily dashboard. Trends, statistics, and detail screens are one tap deeper when you want to know what changed. Each tile can be sized from small to large, and steps, beverages, and sleep draw a chart when they have room.',
         accent: '#0f766e'
       },
       {
@@ -288,7 +288,7 @@ const en: Messages = {
       },
       {
         title: 'A report your doctor can hold',
-        text: 'Pick metrics and a time range, and the app builds a PDF on your phone: charts, statistics, and clinical sections for blood pressure, glucose, workouts, sleep, and cycle tracking. Every nutrient you log, from fibre to selenium, can get a chart of its own. Share it or save it; nothing is uploaded.',
+        text: 'Pick metrics and a time range, and the app builds a PDF on your phone: charts, statistics, and clinical sections for blood pressure, glucose, workouts, sleep, cycle tracking, and medications. Every nutrient you log, from fibre to selenium, can get a chart of its own. Share it or save it; nothing is uploaded.',
         accent: '#4f5d9e'
       },
       {
@@ -297,9 +297,19 @@ const en: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Medications on your schedule',
+        text: 'Schedules for every day, chosen weekdays, every few days, or as needed. A reminder at each dose lets you mark it taken, skip it, or be reminded in 10 minutes, and the dose log shows counts and a chart. Medicine names come from public registers as you type, and on Android 14 and later a medication is kept in medical records too.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Insights made on your phone',
         text: 'Sleep scores, Body Energy, and daily readiness are computed on-device against your own baselines. Body Energy reads how well you slept - efficiency, time awake, deep and REM - not just how long. No cloud reads your data to tell you how you slept.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'A local copy of Health Connect',
+        text: 'OpenVitals keeps a copy of the Health Connect records it may read, and its screens read that copy instead of waiting on Health Connect, so they open quickly and a rate limit no longer empties them. What you save or import lands in the copy at once and reaches Health Connect as fast as it takes it, so a large Apple Health export finishes. The copy stays on your phone.',
+        accent: '#52606d'
       }
     ]
   },

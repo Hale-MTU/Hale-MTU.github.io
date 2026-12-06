@@ -233,7 +233,7 @@ const pl: Messages = {
     cards: [
       {
         title: 'Wszystkie wskaźniki w jednym miejscu',
-        text: 'Aktywność, sen, serce, ciało, nawodnienie, odżywianie i cykl w jednym dziennym panelu. Trendy, statystyki i ekrany szczegółów są o jedno dotknięcie dalej, gdy chcesz wiedzieć, co się zmieniło. Każdy kafelek ma rozmiar od małego do dużego, a kroki, napoje i sen rysują wykres, gdy mają miejsce.',
+        text: 'Aktywność, sen, serce, ciało, nawodnienie, odżywianie, cykl i leki w jednym dziennym panelu. Trendy, statystyki i ekrany szczegółów są o jedno dotknięcie dalej, gdy chcesz wiedzieć, co się zmieniło. Każdy kafelek ma rozmiar od małego do dużego, a kroki, napoje i sen rysują wykres, gdy mają miejsce.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const pl: Messages = {
       },
       {
         title: 'Raport zdrowotny, który wręczysz lekarzowi',
-        text: 'Wybierz wskaźniki i okres, a aplikacja utworzy PDF na Twoim telefonie: wykresy, statystyki i sekcje kliniczne dotyczące ciśnienia krwi, glukozy, treningów, snu i śledzenia cyklu. Każdy składnik, który zapisujesz, od błonnika po selen, może mieć własny wykres. Udostępnij go lub zapisz; nic nie jest nigdzie wysyłane.',
+        text: 'Wybierz wskaźniki i okres, a aplikacja utworzy PDF na Twoim telefonie: wykresy, statystyki i sekcje kliniczne dotyczące ciśnienia krwi, glukozy, treningów, snu, śledzenia cyklu i leków. Każdy składnik, który zapisujesz, od błonnika po selen, może mieć własny wykres. Udostępnij go lub zapisz; nic nie jest nigdzie wysyłane.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const pl: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Leki według Twojego harmonogramu',
+        text: 'Harmonogram może być codzienny, w wybrane dni tygodnia, co kilka dni albo w razie potrzeby. Przypomnienie o każdej dawce pozwala oznaczyć ją jako przyjętą, pominąć ją albo odłożyć przypomnienie o 10 minut, a dziennik dawek pokazuje liczby i wykres. Nazwy leków są podpowiadane z publicznych rejestrów podczas pisania, a od Androida 14 lek jest też w Twojej dokumentacji medycznej.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Oceny liczone w Twoim telefonie',
         text: 'Wynik snu, energia ciała i codzienna gotowość są liczone na urządzeniu względem Twoich własnych poziomów bazowych. Energia ciała ocenia nie tylko długość snu, ale też to, jak dobrze Ci się spało: efektywność, czas czuwania, sen głęboki i REM. Żadna chmura nie czyta Twoich danych, żeby ocenić Twój sen.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Kopia lokalna Health Connect',
+        text: 'OpenVitals przechowuje kopię wpisów Health Connect, które może odczytywać, a ekrany czytają tę kopię zamiast czekać na Health Connect, więc otwierają się szybko, a limit zapytań już ich nie opróżnia. To, co zapisujesz lub importujesz, od razu trafia do kopii i dociera do Health Connect tak szybko, jak ten je przyjmuje, więc nawet duży eksport z Apple Health dobiega końca. Kopia zostaje w Twoim telefonie.',
+        accent: '#52606d'
       }
     ]
   },

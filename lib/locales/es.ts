@@ -233,7 +233,7 @@ const es: Messages = {
     cards: [
       {
         title: 'Todas las métricas en un solo lugar',
-        text: 'Actividad, sueño, corazón, cuerpo, hidratación, nutrición y ciclo en un panel diario. Tendencias, estadísticas y pantallas de detalle están a un toque cuando quieras saber qué cambió. Cada tarjeta puede ir de pequeña a grande, y pasos, bebidas y sueño dibujan un gráfico cuando tienen espacio.',
+        text: 'Actividad, sueño, corazón, cuerpo, hidratación, nutrición, ciclo y medicamentos en un panel diario. Tendencias, estadísticas y pantallas de detalle están a un toque cuando quieras saber qué cambió. Cada tarjeta puede ir de pequeña a grande, y pasos, bebidas y sueño dibujan un gráfico cuando tienen espacio.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const es: Messages = {
       },
       {
         title: 'Un informe que tu médico puede tener',
-        text: 'Elige métricas y un intervalo, y la app genera un PDF en tu teléfono: gráficos, estadísticas y secciones clínicas para presión arterial, glucosa, entrenamientos, sueño y seguimiento del ciclo. Cada nutriente que registras, de la fibra al selenio, puede tener su propio gráfico. Compártelo o guárdalo; no se sube nada.',
+        text: 'Elige métricas y un intervalo, y la app genera un PDF en tu teléfono: gráficos, estadísticas y secciones clínicas para presión arterial, glucosa, entrenamientos, sueño, seguimiento del ciclo y medicamentos. Cada nutriente que registras, de la fibra al selenio, puede tener su propio gráfico. Compártelo o guárdalo; no se sube nada.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const es: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Medicamentos según tu pauta',
+        text: 'Pautas para todos los días, ciertos días de la semana, cada varios días o cuando sea necesario. Con el recordatorio de cada toma la marcas como tomada, la omites o pides que te lo recuerde en 10 minutos, y el registro de tomas muestra recuentos y un gráfico. Los nombres de medicamentos salen de registros públicos mientras escribes, y desde Android 14 el medicamento también queda en tu historial médico.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Insights hechos en tu teléfono',
         text: 'Las puntuaciones de sueño, la Energía corporal y la preparación diaria se calculan en el dispositivo frente a tus propias baselines. La Energía corporal lee lo bien que dormiste - eficiencia, tiempo despierto, sueño profundo y REM - no solo cuánto. Ninguna nube lee tus datos para decirte cómo dormiste.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Una copia local de Health Connect',
+        text: 'OpenVitals guarda una copia de los registros de Health Connect que puede leer, y sus pantallas leen esa copia en lugar de esperar a Health Connect, así que se abren rápido y el límite de Health Connect ya no las deja vacías. Lo que guardas o importas entra en la copia al momento y llega a Health Connect tan rápido como lo acepta, así que una exportación grande de Apple Health llega hasta el final. La copia se queda en tu teléfono.',
+        accent: '#52606d'
       }
     ]
   },

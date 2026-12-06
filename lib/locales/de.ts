@@ -233,7 +233,7 @@ const de: Messages = {
     cards: [
       {
         title: 'Alle Messwerte an einem Ort',
-        text: 'Aktivität, Schlaf, Herz, Körper, Hydrierung, Ernährung und Zyklus auf einer Tagesübersicht. Trends, Statistiken und Detailseiten sind nur einen Tipp entfernt, wenn du wissen willst, was sich verändert hat. Jede Kachel lässt sich von klein bis groß einstellen, und Schritte, Getränke und Schlaf zeigen ein Diagramm, wenn sie Platz haben.',
+        text: 'Aktivität, Schlaf, Herz, Körper, Hydrierung, Ernährung, Zyklus und Medikamente auf einer Tagesübersicht. Trends, Statistiken und Detailseiten sind nur einen Tipp entfernt, wenn du wissen willst, was sich verändert hat. Jede Kachel lässt sich von klein bis groß einstellen, und Schritte, Getränke und Schlaf zeigen ein Diagramm, wenn sie Platz haben.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const de: Messages = {
       },
       {
         title: 'Ein Gesundheitsbericht für deinen Arzt',
-        text: 'Wähle Messwerte und einen Zeitraum, und die App erstellt auf deinem Telefon ein PDF: Diagramme, Statistiken und klinische Abschnitte zu Blutdruck, Blutzucker, Trainings, Schlaf und Zyklusverfolgung. Jeder Nährstoff, den du erfasst, von Ballaststoffen bis Selen, kann ein eigenes Diagramm bekommen. Teile oder speichere es. Hochgeladen wird nichts.',
+        text: 'Wähle Messwerte und einen Zeitraum, und die App erstellt auf deinem Telefon ein PDF: Diagramme, Statistiken und klinische Abschnitte zu Blutdruck, Blutzucker, Trainings, Schlaf, Zyklusverfolgung und Medikamenten. Jeder Nährstoff, den du erfasst, von Ballaststoffen bis Selen, kann ein eigenes Diagramm bekommen. Teile oder speichere es. Hochgeladen wird nichts.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const de: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Medikamente nach deinem Zeitplan',
+        text: 'Zeitpläne für jeden Tag, bestimmte Wochentage, alle paar Tage oder bei Bedarf. Bei der Erinnerung zu jeder Dosis markierst du sie als genommen, lässt sie aus oder wirst in 10 Minuten erneut erinnert, und das Dosisprotokoll zeigt Zahlen und ein Diagramm. Medikamentennamen kommen beim Tippen aus öffentlichen Registern, und ab Android 14 steht ein Medikament auch in deinen medizinischen Unterlagen.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Einblicke, auf deinem Telefon berechnet',
         text: 'Schlafwerte, Körperenergie und tägliche Bereitschaft werden auf dem Gerät berechnet, gemessen an deinen eigenen Basiswerten. Körperenergie berücksichtigt, wie gut du geschlafen hast (Effizienz, Wachzeit, Tief- und REM-Schlaf), nicht nur wie lange. Keine Cloud liest deine Daten, um dir zu sagen, wie du geschlafen hast.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Eine lokale Kopie von Health Connect',
+        text: 'OpenVitals behält eine Kopie der Health-Connect-Einträge, die es lesen darf, und die Bildschirme lesen diese Kopie, statt auf Health Connect zu warten. So öffnen sie sich schnell, und das Ratenlimit lässt sie nicht mehr leer. Was du speicherst oder importierst, landet sofort in der Kopie und erreicht Health Connect so schnell, wie es das annimmt, sodass auch ein großer Export aus Apple Health durchläuft. Die Kopie bleibt auf deinem Telefon.',
+        accent: '#52606d'
       }
     ]
   },

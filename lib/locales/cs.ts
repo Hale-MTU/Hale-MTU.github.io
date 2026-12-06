@@ -233,7 +233,7 @@ const cs: Messages = {
     cards: [
       {
         title: 'Všechny metriky na jednom místě',
-        text: 'Aktivita, spánek, srdce, tělo, hydratace, výživa a cyklus v jednom denním přehledu. Trendy, statistiky a podrobné obrazovky máte o klepnutí dál, když chcete vědět, co se změnilo. Každou dlaždici lze nastavit od malé po velkou a kroky, nápoje a spánek při dostatku místa kreslí graf.',
+        text: 'Aktivita, spánek, srdce, tělo, hydratace, výživa, cyklus a léky v jednom denním přehledu. Trendy, statistiky a podrobné obrazovky máte o klepnutí dál, když chcete vědět, co se změnilo. Každou dlaždici lze nastavit od malé po velkou a kroky, nápoje a spánek při dostatku místa kreslí graf.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const cs: Messages = {
       },
       {
         title: 'Zdravotní zpráva, kterou dáte lékaři do ruky',
-        text: 'Vyberte metriky a období a aplikace vytvoří PDF přímo v telefonu: grafy, statistiky a klinické oddíly pro krevní tlak, glykémii, tréninky, spánek a sledování cyklu. Každá živina, kterou zapisujete, od vlákniny po selen, může mít vlastní graf. Sdílejte ho, nebo uložte; nic se nikam nenahrává.',
+        text: 'Vyberte metriky a období a aplikace vytvoří PDF přímo v telefonu: grafy, statistiky a klinické oddíly pro krevní tlak, glykémii, tréninky, spánek, sledování cyklu a léky. Každá živina, kterou zapisujete, od vlákniny po selen, může mít vlastní graf. Sdílejte ho, nebo uložte; nic se nikam nenahrává.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const cs: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Léky podle vašeho rozvrhu',
+        text: 'Rozvrh na každý den, na vybrané dny v týdnu, jednou za několik dní nebo podle potřeby. U připomenutí každé dávky ji označíte jako užitou, vynecháte, nebo odložíte o 10 minut, a záznam dávek ukáže počty a graf. Názvy léků se při psaní nabízejí z veřejných registrů a od Androidu 14 je lék také ve vašich zdravotních záznamech.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Vyhodnocení přímo v telefonu',
         text: 'Skóre spánku, tělesná energie a denní připravenost se počítají přímo v zařízení ve srovnání s vašimi vlastními základními hodnotami. Tělesná energie nehodnotí jen délku spánku, ale i to, jak dobře jste spali: efektivitu, dobu bdění, hluboký spánek a REM. Žádný cloud nečte vaše data, aby vám řekl, jak jste spali.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Místní kopie Health Connect',
+        text: 'OpenVitals uchovává kopii záznamů Health Connect, které smí číst, a obrazovky čtou tuto kopii místo čekání na Health Connect, takže se otevírají rychle a limit požadavků je už nevyprázdní. Co uložíte nebo importujete, se hned zapíše do kopie a do Health Connect dorazí tak rychle, jak to Health Connect dovolí, takže i velký export z Apple Health doběhne do konce. Kopie zůstává ve vašem telefonu.',
+        accent: '#52606d'
       }
     ]
   },

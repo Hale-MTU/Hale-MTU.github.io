@@ -233,7 +233,7 @@ const et: Messages = {
     cards: [
       {
         title: 'Kõik näitajad ühes kohas',
-        text: 'Aktiivsus, uni, süda, keha, vedelikutarbimine, toitumine ja tsükkel ühes päevakokkuvõttes. Trendid, statistika ja üksikasjalikud vaated on ühe puudutuse kaugusel, kui tahad teada, mis muutus. Iga paani suurust saab muuta väikesest suureni ning sammud, joogid ja uni joonistavad graafiku, kui ruumi on.',
+        text: 'Aktiivsus, uni, süda, keha, vedelikutarbimine, toitumine, tsükkel ja ravimid ühes päevakokkuvõttes. Trendid, statistika ja üksikasjalikud vaated on ühe puudutuse kaugusel, kui tahad teada, mis muutus. Iga paani suurust saab muuta väikesest suureni ning sammud, joogid ja uni joonistavad graafiku, kui ruumi on.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const et: Messages = {
       },
       {
         title: 'Tervisearuanne, mille saad arstile ulatada',
-        text: 'Vali näitajad ja ajavahemik ning rakendus koostab sinu telefonis PDF-i: graafikud, statistika ja kliinilised osad vererõhu, veresuhkru, treeningute, une ja tsükli jälgimise kohta. Iga toitaine, mida sa logid, kiudainetest seleenini, võib saada oma graafiku. Jaga või salvesta see. Midagi ei laadita üles.',
+        text: 'Vali näitajad ja ajavahemik ning rakendus koostab sinu telefonis PDF-i: graafikud, statistika ja kliinilised osad vererõhu, veresuhkru, treeningute, une, tsükli jälgimise ja ravimite kohta. Iga toitaine, mida sa logid, kiudainetest seleenini, võib saada oma graafiku. Jaga või salvesta see. Midagi ei laadita üles.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const et: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Ravimid sinu ajakava järgi',
+        text: 'Ajakava võib olla iga päev, kindlatel nädalapäevadel, iga paari päeva tagant või vajaduse korral. Iga annuse meeldetuletus laseb annuse võetuks märkida, vahele jätta või 10 minuti pärast uuesti meelde tuletada ning annuste logi näitab arve ja graafikut. Ravimite nimesid pakutakse kirjutamise ajal avalikest registritest ning Android 14 või uuemaga on ravim ka sinu meditsiinilistes andmetes.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Ülevaated, mis sünnivad sinu telefonis',
         text: 'Unehinded, kehaenergia ja igapäevane valmisolek arvutatakse seadmes sinu enda lähtetasemete põhjal. Kehaenergia arvestab, kui hästi sa magasid (efektiivsus, ärkvel oldud aeg, sügav uni ja REM-uni), mitte ainult seda, kui kaua. Ükski pilv ei loe sinu andmeid, et öelda, kuidas sa magasid.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Health Connecti kohalik koopia',
+        text: 'OpenVitals hoiab koopiat Health Connecti kirjetest, mida tal on lubatud lugeda, ja ekraanid loevad seda koopiat Health Connecti ootamata, nii et need avanevad kiiresti ja piirmäär ei jäta neid enam tühjaks. Mida salvestad või impordid, jõuab kohe koopiasse ja sealt Health Connecti nii kiiresti, kui see vastu võtab, nii et ka suur Apple Healthi eksport jõuab lõpuni. Koopia jääb sinu telefoni.',
+        accent: '#52606d'
       }
     ]
   },

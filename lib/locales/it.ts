@@ -233,7 +233,7 @@ const it: Messages = {
     cards: [
       {
         title: 'Tutte le metriche in un unico posto',
-        text: "Attività, sonno, cuore, corpo, idratazione, nutrizione e ciclo in un'unica dashboard giornaliera. Tendenze, statistiche e schermate di dettaglio sono a un tocco di distanza quando vuoi capire cosa è cambiato. Ogni riquadro va da piccolo a grande, e passi, bevande e sonno disegnano un grafico quando hanno spazio.",
+        text: "Attività, sonno, cuore, corpo, idratazione, nutrizione, ciclo e farmaci in un'unica dashboard giornaliera. Tendenze, statistiche e schermate di dettaglio sono a un tocco di distanza quando vuoi capire cosa è cambiato. Ogni riquadro va da piccolo a grande, e passi, bevande e sonno disegnano un grafico quando hanno spazio.",
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const it: Messages = {
       },
       {
         title: 'Un report che il tuo medico può tenere in mano',
-        text: "Scegli le metriche e un intervallo di tempo, e l'app crea un PDF sul tuo telefono: grafici, statistiche e sezioni cliniche per pressione sanguigna, glucosio nel sangue, allenamenti, sonno e tracciamento del ciclo. Ogni nutriente che registri, dalle fibre al selenio, può avere un suo grafico. Condividilo o salvalo: non viene caricato nulla.",
+        text: "Scegli le metriche e un intervallo di tempo, e l'app crea un PDF sul tuo telefono: grafici, statistiche e sezioni cliniche per pressione sanguigna, glucosio nel sangue, allenamenti, sonno, tracciamento del ciclo e farmaci. Ogni nutriente che registri, dalle fibre al selenio, può avere un suo grafico. Condividilo o salvalo: non viene caricato nulla.",
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const it: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Farmaci secondo il tuo programma',
+        text: 'Programmi per ogni giorno, alcuni giorni della settimana, ogni tot giorni o al bisogno. Con il promemoria di ogni dose la segni come assunta, la salti o te la fai ricordare tra 10 minuti, e il registro delle dosi mostra conteggi e un grafico. Mentre scrivi, i nomi dei farmaci vengono proposti da registri pubblici e, da Android 14, un farmaco è anche nella tua cartella clinica.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Indicatori calcolati sul tuo telefono',
         text: 'Punteggi del sonno, Energia corporea e Prontezza giornaliera vengono calcolati sul dispositivo rispetto alla tua linea di base personale. Energia corporea guarda a come hai dormito (efficienza, tempo di veglia, sonno profondo e REM), non solo a quanto. Nessun cloud legge i tuoi dati per dirti come hai dormito.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Una copia locale di Health Connect',
+        text: 'OpenVitals conserva una copia dei dati di Health Connect che può leggere, e le schermate leggono quella copia invece di aspettare Health Connect: così si aprono in fretta e il limite di richieste non le svuota più. Quello che salvi o importi entra subito nella copia e arriva a Health Connect alla velocità con cui lo accetta, così anche una grande esportazione di Apple Health arriva in fondo. La copia resta sul tuo telefono.',
+        accent: '#52606d'
       }
     ]
   },

@@ -233,7 +233,7 @@ const pt: Messages = {
     cards: [
       {
         title: 'Todas as métricas num só lugar',
-        text: 'Atividade, sono, coração, corpo, hidratação, nutrição e ciclo num painel diário. As tendências, as estatísticas e os ecrãs de detalhe estão a um toque de distância quando quiser saber o que mudou. Cada mosaico pode ir de pequeno a grande, e os passos, as bebidas e o sono desenham um gráfico quando têm espaço.',
+        text: 'Atividade, sono, coração, corpo, hidratação, nutrição, ciclo e medicamentos num painel diário. As tendências, as estatísticas e os ecrãs de detalhe estão a um toque de distância quando quiser saber o que mudou. Cada mosaico pode ir de pequeno a grande, e os passos, as bebidas e o sono desenham um gráfico quando têm espaço.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const pt: Messages = {
       },
       {
         title: 'Um relatório que o seu médico pode ter na mão',
-        text: 'Escolha as métricas e um intervalo de tempo, e a aplicação cria um PDF no seu telemóvel: gráficos, estatísticas e secções clínicas de tensão arterial, glicemia, treinos, sono e registo do ciclo. Cada nutriente que regista, da fibra ao selénio, pode ter o seu próprio gráfico. Partilhe-o ou guarde-o; nada é enviado para a internet.',
+        text: 'Escolha as métricas e um intervalo de tempo, e a aplicação cria um PDF no seu telemóvel: gráficos, estatísticas e secções clínicas de tensão arterial, glicemia, treinos, sono, registo do ciclo e medicamentos. Cada nutriente que regista, da fibra ao selénio, pode ter o seu próprio gráfico. Partilhe-o ou guarde-o; nada é enviado para a internet.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const pt: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Medicamentos segundo o seu esquema',
+        text: 'Esquemas para todos os dias, certos dias da semana, de tantos em tantos dias ou quando necessário. Com o lembrete de cada toma, marca-a como tomada, ignora-a ou pede novo lembrete daqui a 10 minutos, e o registo de tomas mostra contagens e um gráfico. Os nomes dos medicamentos são sugeridos a partir de registos públicos enquanto escreve e, a partir do Android 14, o medicamento fica também nos seus registos médicos.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Indicadores calculados no seu telemóvel',
         text: 'As pontuações do sono, a Energia corporal e a Prontidão diária são calculadas no dispositivo com base nas suas próprias linhas de base. A Energia corporal avalia a qualidade do seu sono (eficiência, tempo acordado, sono profundo e REM) e não apenas a duração. Nenhuma nuvem lê os seus dados para lhe dizer como dormiu.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Uma cópia local do Health Connect',
+        text: 'O OpenVitals guarda uma cópia dos registos do Health Connect que pode ler, e os ecrãs leem essa cópia em vez de esperar pelo Health Connect, por isso abrem depressa e o limite de pedidos já não os deixa vazios. O que guarda ou importa entra logo na cópia e chega ao Health Connect tão depressa quanto ele aceita, por isso uma exportação grande do Apple Health chega ao fim. A cópia fica no seu telemóvel.',
+        accent: '#52606d'
       }
     ]
   },

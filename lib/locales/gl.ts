@@ -233,7 +233,7 @@ const gl: Messages = {
     cards: [
       {
         title: 'Todas as métricas nun só lugar',
-        text: 'Actividade, sono, corazón, corpo, hidratación, nutrición e ciclo nun panel diario. As tendencias, as estatísticas e as pantallas de detalle están a un toque cando queres saber que cambiou. Cada tarxeta pode ir de pequena a grande, e os pasos, as bebidas e o sono debuxan un gráfico cando teñen espazo.',
+        text: 'Actividade, sono, corazón, corpo, hidratación, nutrición, ciclo e medicamentos nun panel diario. As tendencias, as estatísticas e as pantallas de detalle están a un toque cando queres saber que cambiou. Cada tarxeta pode ir de pequena a grande, e os pasos, as bebidas e o sono debuxan un gráfico cando teñen espazo.',
         accent: '#0f766e'
       },
       {
@@ -258,7 +258,7 @@ const gl: Messages = {
       },
       {
         title: 'Un informe que o teu médico pode ter na man',
-        text: 'Escolle métricas e un intervalo de tempo, e a app crea un PDF no teu teléfono: gráficos, estatísticas e seccións clínicas de presión arterial, glicosa en sangue, adestramentos, sono e seguimento do ciclo. Cada nutriente que rexistras, da fibra ao selenio, pode ter o seu propio gráfico. Compárteo ou gárdao; non se sobe nada.',
+        text: 'Escolle métricas e un intervalo de tempo, e a app crea un PDF no teu teléfono: gráficos, estatísticas e seccións clínicas de presión arterial, glicosa en sangue, adestramentos, sono, seguimento do ciclo e medicamentos. Cada nutriente que rexistras, da fibra ao selenio, pode ter o seu propio gráfico. Compárteo ou gárdao; non se sobe nada.',
         accent: '#4f5d9e'
       },
       {
@@ -267,9 +267,19 @@ const gl: Messages = {
         accent: '#b03a5b'
       },
       {
+        title: 'Medicamentos segundo a túa pauta',
+        text: 'Pautas para todos os días, certos días da semana, cada varios días ou cando sexa necesario. Co recordatorio de cada toma márcala como tomada, omítela ou pides que te avise outra vez en 10 minutos, e o rexistro de tomas mostra recontos e un gráfico. Os nomes de medicamentos saen de rexistros públicos mentres escribes e, desde Android 14, o medicamento tamén queda no teu historial médico.',
+        accent: '#a3459a'
+      },
+      {
         title: 'Indicadores calculados no teu teléfono',
         text: 'A puntuación do sono, a Enerxía corporal e a Preparación diaria calcúlanse no dispositivo comparando coas túas propias liñas base. A Enerxía corporal mira que tal durmiches (eficiencia, tempo esperto, sono profundo e REM), non só canto. Ningunha nube le os teus datos para dicirche como durmiches.',
         accent: '#6b5dd3'
+      },
+      {
+        title: 'Unha copia local de Health Connect',
+        text: 'OpenVitals garda unha copia dos rexistros de Health Connect que pode ler, e as súas pantallas len esa copia en vez de agardar por Health Connect, así que se abren axiña e o límite de peticións xa non as deixa baleiras. O que gardas ou importas entra na copia ao momento e chega a Health Connect tan rápido como o acepta, así que unha exportación grande de Apple Health chega ata o final. A copia queda no teu teléfono.',
+        accent: '#52606d'
       }
     ]
   },
