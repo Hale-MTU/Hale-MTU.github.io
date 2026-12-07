@@ -21,7 +21,7 @@ const organizationSchema = {
     '@type': 'Person',
     name: 'Manuel Marcatili',
     jobTitle: 'Founder',
-    email: 'manuel@mmarca.tech',
+    email: 'manuel@hale.ngo',
     sameAs: ['https://www.linkedin.com/in/manuel-marcatili/']
   },
   member: {
