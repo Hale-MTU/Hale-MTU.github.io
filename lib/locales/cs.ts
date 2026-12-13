@@ -40,7 +40,7 @@ const cs: Messages = {
     devicesTitle: 'Podporovaná zařízení',
     devices: [
       { title: 'Hodinky Garmin', text: 'Aktivity, spánek a wellness synchronizované vlastním protokolem Garmin přes Bluetooth, k tomu oznámení, ovládání hudby, počasí, kalendář, budíky a hledání hodinek.' },
-      { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, tepovými zónami a měřením zotavení tepu, plavání v bazénu se zámkem vody a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Z pohybových senzorů vypočítá dynamiku běhu a u plavání délky a záběry. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
+      { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, cílem, tepovými zónami a měřením zotavení tepu, plavání v bazénu se zámkem vody a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Z pohybových senzorů vypočítá dynamiku běhu, u plavání délky a záběry a u silového tréninku série a opakování. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
       { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const cs: Messages = {
       },
       {
         title: 'Zaznamenávejte aktivity a tréninky',
-        text: 'Trasy GPS na offline mapách, které se otáčejí a sledují vaši polohu, navigace CoMaps v reálném čase s pokyny k odbočení a plánovanou trasou na mapě, senzory tepu, kadence a výkonu přes BLE, hlasová hlášení, kola a počítání opakování. Tréninkové plány vytvoříte jednou a pak je spouštíte jako řízené tréninky: série, váha a odpočinek u každého cviku, opakování počítá telefon a odpočinek se sám odpočítává. Importovaným i zaznamenaným trasám se opraví nadmořská výška podle výškových dlaždic uložených v telefonu. Každý trénink lze exportovat bez trasy jako TCX, FIT nebo CSV. Do Health Connect se zapíše, až když ho uložíte.',
+        text: 'Trasy GPS na offline mapách, které se otáčejí a sledují vaši polohu, navigace CoMaps v reálném čase s pokyny k odbočení a plánovanou trasou na mapě, senzory tepu, kadence a výkonu přes BLE, hlasová hlášení, kola a počítání opakování. Záznam může mít cíl: čas, vzdálenost, tempo, intervaly, tepovou zónu nebo energii. Tréninkové plány vytvoříte jednou a pak je spouštíte jako řízené tréninky: série, váha a odpočinek u každého cviku, opakování počítá telefon a odpočinek se sám odpočítává. Importovaným i zaznamenaným trasám se opraví nadmořská výška podle výškových dlaždic uložených v telefonu. Každý trénink lze exportovat bez trasy jako TCX, FIT nebo CSV. Do Health Connect se zapíše, až když ho uložíte.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const cs: Messages = {
       },
       {
         title: 'Zapisujte hodnoty, které znáte jen vy',
-        text: 'Celé vážení na analytické váze, od hmotnosti a tělesného tuku po tělesnou vodu, výška, krevní tlak s okolnostmi měření a kategoriemi podle doporučení, které si vyberete (ACC/AHA, ESH, ESC nebo ISH), HRV, glykémie, VO2 max, jídla, nápoje, potraviny, které jednou zadáte i s živinami a pak zapisujete po porcích, denní součty libovolné živiny zadané přímo a minuty všímavosti. Rychlé ruční zadávání s připomínkami a widgety na domovské obrazovce.',
+        text: 'Celé vážení na analytické váze, od hmotnosti a tělesného tuku po tělesnou vodu, výška, krevní tlak s okolnostmi měření, porovnáním rána s večerem a kategoriemi podle doporučení, které si vyberete (ACC/AHA, ESH, ESC nebo ISH), HRV, glykémie, VO2 max, jídla, nápoje, potraviny, které jednou zadáte i s živinami a pak zapisujete po porcích, denní součty libovolné živiny zadané přímo a minuty všímavosti. Rychlé ruční zadávání s připomínkami a widgety na domovské obrazovce.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const cs: Messages = {
       },
       {
         title: 'Léky podle vašeho rozvrhu',
-        text: 'Rozvrh na každý den, na vybrané dny v týdnu, jednou za několik dní nebo podle potřeby. U připomenutí každé dávky ji označíte jako užitou, vynecháte, nebo odložíte o 10 minut, a záznam dávek ukáže počty a graf. Názvy léků se při psaní nabízejí z veřejných registrů a od Androidu 14 je lék také ve vašich zdravotních záznamech.',
+        text: 'Rozvrh na každý den, na vybrané dny v týdnu, jednou za několik dní nebo podle potřeby. U připomenutí každé dávky ji označíte jako užitou, vynecháte, nebo odložíte o 10 minut, a záznam dávek ukáže počty a graf. U vitaminu nebo doplňku stravy můžete uvést, co obsahuje jedna tableta, a každá užitá dávka to přičte do vaší výživy. Názvy léků se při psaní nabízejí z veřejných registrů a od Androidu 14 je lék také ve vašich zdravotních záznamech.',
         accent: '#a3459a'
       },
       {

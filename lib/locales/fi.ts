@@ -40,7 +40,7 @@ const fi: Messages = {
     devicesTitle: 'Tuetut laitteet',
     devices: [
       { title: 'Garmin-kellot', text: 'Aktiviteetit, uni ja hyvinvointi synkronoidaan Garminin omalla Bluetooth-protokollalla, lisäksi ilmoitukset, musiikin ohjaus, sää, kalenteri, herätykset ja kellon etsiminen.' },
-      { title: 'Wear OS -kellot', text: 'OpenWatchin kellosovellus tallentaa sykkeen, askeleet ja kerrokset, GPS-treenit sykealueineen ja palautumismittauksineen, allasuinnit vesilukko päällä sekä yöllä sykevälivaihtelun ja Samsung-kellossa myös SpO2:n ja ihon lämpötilan. Liikeantureista se laskee juoksun dynamiikan sekä uinnin altaanmitat ja vedot. Kirjaa kellossa vesi, paino tai verenpaine, mittaa syke tai HRV kertamittauksena ja synkronoi kaikki napautuksella tai aikataulun mukaan, joka yöltä arvio unesta.' },
+      { title: 'Wear OS -kellot', text: 'OpenWatchin kellosovellus tallentaa sykkeen, askeleet ja kerrokset, GPS-treenit tavoitteineen, sykealueineen ja palautumismittauksineen, allasuinnit vesilukko päällä sekä yöllä sykevälivaihtelun ja Samsung-kellossa myös SpO2:n ja ihon lämpötilan. Liikeantureista se laskee juoksun dynamiikan, uinnin altaanmitat ja vedot sekä voimaharjoittelun sarjat ja toistot. Kirjaa kellossa vesi, paino tai verenpaine, mittaa syke tai HRV kertamittauksena ja synkronoi kaikki napautuksella tai aikataulun mukaan, joka yöltä arvio unesta.' },
       { title: 'Xiaomi S400 -vaaka', text: 'Jokainen punnitus tallentuu heti Health Connectiin, oli sovellus auki tai kiinni. Kehon rasvan, rasvattoman massan ja kehon veden arvioi puhelin.' },
       { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const fi: Messages = {
       },
       {
         title: 'Tallenna aktiviteetteja ja treenejä',
-        text: 'GPS-reitit offline-kartoilla, jotka kääntyvät ja seuraavat sinua, CoMapsin reaaliaikainen käännöskohtainen opastus ja suunniteltu reitti kartalla, BLE-syke-, kadenssi- ja tehoanturit, ääni-ilmoitukset, kierrokset ja toistojen laskenta. Treenisuunnitelman teet kerran ja käyt sen läpi ohjattuna treeninä: jokaiselle harjoitukselle omat sarjat, paino ja lepoaika, puhelin laskee toistot ja lepoaika laskee alaspäin. Tuotujen ja tallennettujen reittien korkeustiedot korjataan puhelimeen tallennettujen korkeusruutujen avulla. Minkä tahansa treenin voi viedä ilman reittiä TCX-, FIT- tai CSV-tiedostona. Health Connectiin kirjoitetaan vasta, kun tallennat.',
+        text: 'GPS-reitit offline-kartoilla, jotka kääntyvät ja seuraavat sinua, CoMapsin reaaliaikainen käännöskohtainen opastus ja suunniteltu reitti kartalla, BLE-syke-, kadenssi- ja tehoanturit, ääni-ilmoitukset, kierrokset ja toistojen laskenta. Tallennukselle voi asettaa tavoitteen: ajan, matkan, tahdin, intervallit, sykealueen tai energiankulutuksen. Treenisuunnitelman teet kerran ja käyt sen läpi ohjattuna treeninä: jokaiselle harjoitukselle omat sarjat, paino ja lepoaika, puhelin laskee toistot ja lepoaika laskee alaspäin. Tuotujen ja tallennettujen reittien korkeustiedot korjataan puhelimeen tallennettujen korkeusruutujen avulla. Minkä tahansa treenin voi viedä ilman reittiä TCX-, FIT- tai CSV-tiedostona. Health Connectiin kirjoitetaan vasta, kun tallennat.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const fi: Messages = {
       },
       {
         title: 'Kirjaa luvut, jotka vain sinä tiedät',
-        text: 'Koko kehonkoostumusmittaus painosta ja rasvasta kehon nesteeseen, pituus, verenpaine mittaustilanteineen ja luokiteltuna valitsemasi ohjeiston mukaan (ACC/AHA, ESH, ESC tai ISH), HRV, verensokeri, VO2 max, ateriat, juomat, ruoat, joiden ravintoaineet määrität kerran ja jotka kirjaat annoksittain, minkä tahansa ravintoaineen päiväsummat suoraan syötettyinä sekä mindfulness-minuutit. Nopea käsin kirjaus, muistutukset ja aloitusnäytön widgetit.',
+        text: 'Koko kehonkoostumusmittaus painosta ja rasvasta kehon nesteeseen, pituus, verenpaine mittaustilanteineen, aamujen ja iltojen vertailuineen ja luokiteltuna valitsemasi ohjeiston mukaan (ACC/AHA, ESH, ESC tai ISH), HRV, verensokeri, VO2 max, ateriat, juomat, ruoat, joiden ravintoaineet määrität kerran ja jotka kirjaat annoksittain, minkä tahansa ravintoaineen päiväsummat suoraan syötettyinä sekä mindfulness-minuutit. Nopea käsin kirjaus, muistutukset ja aloitusnäytön widgetit.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const fi: Messages = {
       },
       {
         title: 'Lääkkeet omalla aikataulullasi',
-        text: 'Aikataulu voi olla joka päivä, tiettyinä viikonpäivinä, muutaman päivän välein tai tarvittaessa. Jokaisen annoksen muistutuksesta merkitset annoksen otetuksi, ohitat sen tai pyydät muistutuksen uudelleen 10 minuutin päästä, ja annosloki näyttää määrät ja kaavion. Lääkkeiden nimiä ehdotetaan kirjoittaessasi julkisista rekistereistä, ja Android 14:ssä ja uudemmissa lääke on myös terveystiedoissasi.',
+        text: 'Aikataulu voi olla joka päivä, tiettyinä viikonpäivinä, muutaman päivän välein tai tarvittaessa. Jokaisen annoksen muistutuksesta merkitset annoksen otetuksi, ohitat sen tai pyydät muistutuksen uudelleen 10 minuutin päästä, ja annosloki näyttää määrät ja kaavion. Vitamiinille tai ravintolisälle voi merkitä, mitä yksi tabletti sisältää, ja jokainen otettu annos lisää sen ravintoosi. Lääkkeiden nimiä ehdotetaan kirjoittaessasi julkisista rekistereistä, ja Android 14:ssä ja uudemmissa lääke on myös terveystiedoissasi.',
         accent: '#a3459a'
       },
       {

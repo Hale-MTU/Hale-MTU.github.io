@@ -40,7 +40,7 @@ const et: Messages = {
     devicesTitle: 'Toetatud seadmed',
     devices: [
       { title: 'Garmini kellad', text: 'Tegevused, uni ja heaolu sünkroonitakse Garmini enda Bluetoothi-protokolliga, lisaks teavitused, muusika juhtimine, ilm, kalender, äratused ja kella otsimine.' },
-      { title: 'Wear OS-i kellad', text: 'OpenWatchi kellarakendus salvestab pulsi, sammud ja korrused, GPS-iga treeningud koos pulsitsoonide ja pulsi taastumise mõõtmisega, basseiniujumised veelukuga ning öösel pulsi varieeruvuse ja Samsungi kellal ka SpO2 ja naha temperatuuri. Liikumisandurite abil arvutab see jooksu dünaamika ning ujumise basseinipikkused ja tõmbed. Logi randmel vett, kaalu või vererõhku, mõõda kohe pulssi või HRV-d ja sünkrooni kõik puudutusega või ajakava järgi, iga öö kohta une hinnanguga.' },
+      { title: 'Wear OS-i kellad', text: 'OpenWatchi kellarakendus salvestab pulsi, sammud ja korrused, GPS-iga treeningud koos eesmärgi, pulsitsoonide ja pulsi taastumise mõõtmisega, basseiniujumised veelukuga ning öösel pulsi varieeruvuse ja Samsungi kellal ka SpO2 ja naha temperatuuri. Liikumisandurite abil arvutab see jooksu dünaamika, ujumise basseinipikkused ja tõmbed ning jõutreeningu seeriad ja kordused. Logi randmel vett, kaalu või vererõhku, mõõda kohe pulssi või HRV-d ja sünkrooni kõik puudutusega või ajakava järgi, iga öö kohta une hinnanguga.' },
       { title: 'Xiaomi S400 kaal', text: 'Iga kaalumine salvestub kohe Health Connecti, olgu rakendus avatud või suletud. Keharasva, rasvavaba massi ja kehavett hindab telefon.' },
       { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Uus OpenWatchi versioonis 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const et: Messages = {
       },
       {
         title: 'Salvesta tegevusi ja treeninguid',
-        text: 'GPS-marsruudid võrguühenduseta kaartidel, mis pöörlevad ja järgivad sind, CoMapsi reaalajas pöördejuhised koos kavandatud marsruudiga kaardil, BLE-pulsi-, sagedus- ja võimsusandurid, häälteated, ringid ja korduste lugemine. Treeningplaani koostad ühe korra ja läbid seda juhendatud treeninguna: igal harjutusel on oma seeriad, raskus ja puhkeaeg, telefon loeb kordusi ja puhkeajal jookseb pöördloendus. Imporditud ja salvestatud marsruutide kõrgust korrigeeritakse telefoni salvestatud kõrguspaanide abil. Iga treeningu saab ilma marsruudita eksportida TCX-, FIT- või CSV-failina. Health Connecti kirjutatakse alles siis, kui salvestad.',
+        text: 'GPS-marsruudid võrguühenduseta kaartidel, mis pöörlevad ja järgivad sind, CoMapsi reaalajas pöördejuhised koos kavandatud marsruudiga kaardil, BLE-pulsi-, sagedus- ja võimsusandurid, häälteated, ringid ja korduste lugemine. Salvestusel võib olla eesmärk: aeg, vahemaa, tempo, intervallid, pulsitsoon või energia. Treeningplaani koostad ühe korra ja läbid seda juhendatud treeninguna: igal harjutusel on oma seeriad, raskus ja puhkeaeg, telefon loeb kordusi ja puhkeajal jookseb pöördloendus. Imporditud ja salvestatud marsruutide kõrgust korrigeeritakse telefoni salvestatud kõrguspaanide abil. Iga treeningu saab ilma marsruudita eksportida TCX-, FIT- või CSV-failina. Health Connecti kirjutatakse alles siis, kui salvestad.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const et: Messages = {
       },
       {
         title: 'Logi numbrid, mida tead ainult sina',
-        text: 'Kehaanalüüsi kaalu kogu mõõtmine, kaalust ja keharasvast kehaveeni, pikkus, vererõhk koos mõõtmisolukorra ja sinu valitud juhise järgi määratud kategooriaga (ACC/AHA, ESH, ESC või ISH), HRV, veresuhkur, VO2 max, toidukorrad, joogid, toidud, mille toitained määrad ühe korra ja mida logid portsjonite kaupa, otse sisestatud mis tahes toitaine päevased kogused ning teadveloleku minutid. Kiire käsitsi sisestus koos meeldetuletuste ja avakuva vidinatega.',
+        text: 'Kehaanalüüsi kaalu kogu mõõtmine, kaalust ja keharasvast kehaveeni, pikkus, vererõhk koos mõõtmisolukorra, hommikute ja õhtute võrdluse ning sinu valitud juhise järgi määratud kategooriaga (ACC/AHA, ESH, ESC või ISH), HRV, veresuhkur, VO2 max, toidukorrad, joogid, toidud, mille toitained määrad ühe korra ja mida logid portsjonite kaupa, otse sisestatud mis tahes toitaine päevased kogused ning teadveloleku minutid. Kiire käsitsi sisestus koos meeldetuletuste ja avakuva vidinatega.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const et: Messages = {
       },
       {
         title: 'Ravimid sinu ajakava järgi',
-        text: 'Ajakava võib olla iga päev, kindlatel nädalapäevadel, iga paari päeva tagant või vajaduse korral. Iga annuse meeldetuletus laseb annuse võetuks märkida, vahele jätta või 10 minuti pärast uuesti meelde tuletada ning annuste logi näitab arve ja graafikut. Ravimite nimesid pakutakse kirjutamise ajal avalikest registritest ning Android 14 või uuemaga on ravim ka sinu meditsiinilistes andmetes.',
+        text: 'Ajakava võib olla iga päev, kindlatel nädalapäevadel, iga paari päeva tagant või vajaduse korral. Iga annuse meeldetuletus laseb annuse võetuks märkida, vahele jätta või 10 minuti pärast uuesti meelde tuletada ning annuste logi näitab arve ja graafikut. Vitamiinile või toidulisandile saab märkida, mida üks tablett sisaldab, ja iga võetud annus lisab selle sinu toitumisse. Ravimite nimesid pakutakse kirjutamise ajal avalikest registritest ning Android 14 või uuemaga on ravim ka sinu meditsiinilistes andmetes.',
         accent: '#a3459a'
       },
       {

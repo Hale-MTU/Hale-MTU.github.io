@@ -40,7 +40,7 @@ const en: Messages = {
     devicesTitle: 'The devices it works with',
     devices: [
       { title: 'Garmin watches', text: 'Activities, sleep and wellness synced over Garmin\'s own Bluetooth protocol, plus notifications, music controls, weather, calendar, alarms and find my watch.' },
-      { title: 'Wear OS watches', text: 'The OpenWatch watch app records heart rate, steps and floors, workouts with GPS, heart rate zones and a recovery measurement, pool swims behind a water lock, and at night heart rate variability and, on a Samsung watch, SpO2 and skin temperature. It works out a run\'s dynamics and a swim\'s lengths and strokes from its motion sensors. Log water, weight or blood pressure on the wrist, measure heart rate or HRV on the spot, and sync it all on a tap or a schedule, with an estimated sleep session each night.' },
+      { title: 'Wear OS watches', text: 'The OpenWatch watch app records heart rate, steps and floors, workouts with GPS, a goal, heart rate zones and a recovery measurement, pool swims behind a water lock, and at night heart rate variability and, on a Samsung watch, SpO2 and skin temperature. It works out a run\'s dynamics, a swim\'s lengths and strokes, and a strength workout\'s sets and repetitions from its motion sensors. Log water, weight or blood pressure on the wrist, measure heart rate or HRV on the spot, and sync it all on a tap or a schedule, with an estimated sleep session each night.' },
       { title: 'Xiaomi S400 scale', text: 'Every weigh-in saved to Health Connect as it happens, with the app open or closed. Body fat, lean mass and body water are estimated on the phone.' },
       { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. New in OpenWatch 0.5.0.' }
     ],
@@ -273,7 +273,7 @@ const en: Messages = {
       },
       {
         title: 'Record activities and workouts',
-        text: 'GPS routes drawn on offline maps that rotate and follow you, live CoMaps turn-by-turn guidance with the planned route on the map, BLE heart-rate, cadence, and power sensors, voice announcements, laps, and rep counting. Workout plans built once and run as guided sessions, with sets, weight and rest per exercise, reps counted by the phone and rests that count down. Imported and recorded routes get their altitude corrected from elevation tiles stored on the phone. Any workout exports without its route as TCX, FIT, or CSV. Written to Health Connect only when you save.',
+        text: 'GPS routes drawn on offline maps that rotate and follow you, live CoMaps turn-by-turn guidance with the planned route on the map, BLE heart-rate, cadence, and power sensors, voice announcements, laps, and rep counting. A recording can run toward a goal: a time, a distance, a pace, intervals, a heart rate zone or energy. Workout plans built once and run as guided sessions, with sets, weight and rest per exercise, reps counted by the phone and rests that count down. Imported and recorded routes get their altitude corrected from elevation tiles stored on the phone. Any workout exports without its route as TCX, FIT, or CSV. Written to Health Connect only when you save.',
         accent: '#d95c3f'
       },
       {
@@ -283,7 +283,7 @@ const en: Messages = {
       },
       {
         title: 'Log the numbers only you know',
-        text: 'A body analysis scale\'s whole weigh-in, from weight and body fat to body water, height, blood pressure with its measurement context and categories from the guideline you choose (ACC/AHA, ESH, ESC, or ISH), HRV, glucose, VO2 max, meals, drinks, foods you define once with their nutrients and log by portion, daily totals of any nutrient typed in directly, and mindfulness minutes. Quick manual entry, with reminders and home-screen widgets.',
+        text: 'A body analysis scale\'s whole weigh-in, from weight and body fat to body water, height, blood pressure with its measurement context, mornings compared against evenings, and categories from the guideline you choose (ACC/AHA, ESH, ESC, or ISH), HRV, glucose, VO2 max, meals, drinks, foods you define once with their nutrients and log by portion, daily totals of any nutrient typed in directly, and mindfulness minutes. Quick manual entry, with reminders and home-screen widgets.',
         accent: '#1f9d55'
       },
       {
@@ -298,7 +298,7 @@ const en: Messages = {
       },
       {
         title: 'Medications on your schedule',
-        text: 'Schedules for every day, chosen weekdays, every few days, or as needed. A reminder at each dose lets you mark it taken, skip it, or be reminded in 10 minutes, and the dose log shows counts and a chart. Medicine names come from public registers as you type, and on Android 14 and later a medication is kept in medical records too.',
+        text: 'Schedules for every day, chosen weekdays, every few days, or as needed. A reminder at each dose lets you mark it taken, skip it, or be reminded in 10 minutes, and the dose log shows counts and a chart. A vitamin or supplement can say what one tablet holds, and each dose taken adds it to your nutrition. Medicine names come from public registers as you type, and on Android 14 and later a medication is kept in medical records too.',
         accent: '#a3459a'
       },
       {

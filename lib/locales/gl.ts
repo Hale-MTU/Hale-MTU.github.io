@@ -40,7 +40,7 @@ const gl: Messages = {
     devicesTitle: 'Os dispositivos compatibles',
     devices: [
       { title: 'Reloxos Garmin', text: 'Actividades, sono e benestar sincronizados co propio protocolo Bluetooth de Garmin, ademais de notificacións, control da música, tempo, calendario, alarmas e buscar o reloxo.' },
-      { title: 'Reloxos Wear OS', text: 'A app de OpenWatch para o reloxo rexistra o pulso, os pasos e os pisos, adestramentos con GPS, zonas de frecuencia cardíaca e unha medición da recuperación cardíaca, natación en piscina con bloqueo de auga e, pola noite, a variabilidade da frecuencia cardíaca e, nun reloxo Samsung, SpO2 e temperatura da pel. Cos seus sensores de movemento calcula a dinámica dunha carreira e os largos e as brazadas dunha sesión de natación. Rexistra auga, peso ou presión arterial no propio reloxo, mide ao momento o pulso ou a VFC e sincronízao todo cun toque ou de forma programada, cunha estimación do sono cada noite.' },
+      { title: 'Reloxos Wear OS', text: 'A app de OpenWatch para o reloxo rexistra o pulso, os pasos e os pisos, adestramentos con GPS, un obxectivo, zonas de frecuencia cardíaca e unha medición da recuperación cardíaca, natación en piscina con bloqueo de auga e, pola noite, a variabilidade da frecuencia cardíaca e, nun reloxo Samsung, SpO2 e temperatura da pel. Cos seus sensores de movemento calcula a dinámica dunha carreira, os largos e as brazadas dunha sesión de natación, e as series e repeticións dun adestramento de forza. Rexistra auga, peso ou presión arterial no propio reloxo, mide ao momento o pulso ou a VFC e sincronízao todo cun toque ou de forma programada, cunha estimación do sono cada noite.' },
       { title: 'Báscula Xiaomi S400', text: 'Cada pesaxe gárdase en Health Connect ao momento, coa app aberta ou pechada. A graxa corporal, a masa magra e a auga corporal estímanse no teléfono.' },
       { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardíaca, básculas, tensiómetros e glucómetros compatibles cos perfís de saúde estándar de Bluetooth: as súas lecturas van a Health Connect. Novidade en OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const gl: Messages = {
       },
       {
         title: 'Grava actividades e adestramentos',
-        text: 'Rutas GPS sobre mapas sen conexión que xiran e te seguen, guía xiro a xiro de CoMaps en directo coa ruta planificada no mapa, sensores BLE de frecuencia cardíaca, cadencia e potencia, avisos de voz, voltas e reconto de repeticións. Plans de adestramento que creas unha vez e segues como sesións guiadas, con series, peso e descanso por exercicio, repeticións contadas polo teléfono e descansos con conta atrás. As rutas importadas e gravadas corrixen a súa altitude coas teselas de elevación gardadas no teléfono. Calquera adestramento pódese exportar sen a súa ruta como TCX, FIT ou CSV. Só se escribe en Health Connect cando gardas.',
+        text: 'Rutas GPS sobre mapas sen conexión que xiran e te seguen, guía xiro a xiro de CoMaps en directo coa ruta planificada no mapa, sensores BLE de frecuencia cardíaca, cadencia e potencia, avisos de voz, voltas e reconto de repeticións. Unha gravación pode ter un obxectivo: un tempo, unha distancia, un ritmo, intervalos, unha zona de frecuencia cardíaca ou enerxía. Plans de adestramento que creas unha vez e segues como sesións guiadas, con series, peso e descanso por exercicio, repeticións contadas polo teléfono e descansos con conta atrás. As rutas importadas e gravadas corrixen a súa altitude coas teselas de elevación gardadas no teléfono. Calquera adestramento pódese exportar sen a súa ruta como TCX, FIT ou CSV. Só se escribe en Health Connect cando gardas.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const gl: Messages = {
       },
       {
         title: 'Rexistra os números que só ti coñeces',
-        text: 'Toda a pesaxe dunha báscula de composición corporal, do peso e a graxa á auga corporal, altura, presión arterial co seu contexto de medición e categorías segundo a guía que escollas (ACC/AHA, ESH, ESC ou ISH), VFC, glicosa en sangue, VO2 máx, comidas, bebidas, alimentos que defines unha vez cos seus nutrientes e rexistras por porción, totais diarios de calquera nutriente escritos directamente, e minutos de atención plena. Entrada manual rápida, con recordatorios e widgets na pantalla de inicio.',
+        text: 'Toda a pesaxe dunha báscula de composición corporal, do peso e a graxa á auga corporal, altura, presión arterial co seu contexto de medición, as mañás comparadas coas noites e categorías segundo a guía que escollas (ACC/AHA, ESH, ESC ou ISH), VFC, glicosa en sangue, VO2 máx, comidas, bebidas, alimentos que defines unha vez cos seus nutrientes e rexistras por porción, totais diarios de calquera nutriente escritos directamente, e minutos de atención plena. Entrada manual rápida, con recordatorios e widgets na pantalla de inicio.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const gl: Messages = {
       },
       {
         title: 'Medicamentos segundo a túa pauta',
-        text: 'Pautas para todos os días, certos días da semana, cada varios días ou cando sexa necesario. Co recordatorio de cada toma márcala como tomada, omítela ou pides que te avise outra vez en 10 minutos, e o rexistro de tomas mostra recontos e un gráfico. Os nomes de medicamentos saen de rexistros públicos mentres escribes e, desde Android 14, o medicamento tamén queda no teu historial médico.',
+        text: 'Pautas para todos os días, certos días da semana, cada varios días ou cando sexa necesario. Co recordatorio de cada toma márcala como tomada, omítela ou pides que te avise outra vez en 10 minutos, e o rexistro de tomas mostra recontos e un gráfico. Unha vitamina ou un suplemento pode indicar o que contén un comprimido, e cada toma que marques como tomada súmao á túa nutrición. Os nomes de medicamentos saen de rexistros públicos mentres escribes e, desde Android 14, o medicamento tamén queda no teu historial médico.',
         accent: '#a3459a'
       },
       {

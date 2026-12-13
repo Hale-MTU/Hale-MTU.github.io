@@ -40,7 +40,7 @@ const pl: Messages = {
     devicesTitle: 'Obsługiwane urządzenia',
     devices: [
       { title: 'Zegarki Garmin', text: 'Aktywności, sen i samopoczucie synchronizowane własnym protokołem Bluetooth Garmina, a do tego powiadomienia, sterowanie muzyką, pogoda, kalendarz, alarmy i znajdowanie zegarka.' },
-      { title: 'Zegarki Wear OS', text: 'Aplikacja OpenWatch na zegarek zapisuje tętno, kroki i piętra, treningi z GPS, strefami tętna i pomiarem regeneracji tętna, pływanie w basenie z blokadą wody, a w nocy zmienność rytmu serca, na zegarku Samsung także SpO2 i temperaturę skóry. Z czujników ruchu wylicza dynamikę biegu oraz długości i ruchy podczas pływania. Zapisuj na nadgarstku wodę, wagę lub ciśnienie krwi, mierz doraźnie tętno lub HRV i synchronizuj wszystko jednym dotknięciem lub według harmonogramu, co noc z szacunkiem snu.' },
+      { title: 'Zegarki Wear OS', text: 'Aplikacja OpenWatch na zegarek zapisuje tętno, kroki i piętra, treningi z GPS, celem, strefami tętna i pomiarem regeneracji tętna, pływanie w basenie z blokadą wody, a w nocy zmienność rytmu serca, na zegarku Samsung także SpO2 i temperaturę skóry. Z czujników ruchu wylicza dynamikę biegu, długości i ruchy podczas pływania oraz serie i powtórzenia w treningu siłowym. Zapisuj na nadgarstku wodę, wagę lub ciśnienie krwi, mierz doraźnie tętno lub HRV i synchronizuj wszystko jednym dotknięciem lub według harmonogramu, co noc z szacunkiem snu.' },
       { title: 'Waga Xiaomi S400', text: 'Każde ważenie trafia od razu do Health Connect, przy otwartej lub zamkniętej aplikacji. Tkankę tłuszczową, beztłuszczową masę ciała i wodę szacuje telefon.' },
       { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Nowość w OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const pl: Messages = {
       },
       {
         title: 'Rejestruj aktywności i treningi',
-        text: 'Trasy GPS na mapach offline, które obracają się i podążają za Tobą, nawigacja CoMaps na żywo ze wskazówkami zakręt po zakręcie i zaplanowaną trasą na mapie, czujniki BLE tętna, kadencji i mocy, komunikaty głosowe, okrążenia i liczenie powtórzeń. Plany treningowe tworzysz raz i uruchamiasz jako sesje prowadzone krok po kroku: serie, ciężar i przerwa dla każdego ćwiczenia, powtórzenia liczone przez telefon i przerwy z odliczaniem. Zaimportowane i nagrane trasy mają poprawianą wysokość na podstawie kafelków wysokościowych zapisanych w telefonie. Każdy trening możesz wyeksportować bez trasy jako TCX, FIT lub CSV. Do Health Connect trafia dopiero wtedy, gdy go zapiszesz.',
+        text: 'Trasy GPS na mapach offline, które obracają się i podążają za Tobą, nawigacja CoMaps na żywo ze wskazówkami zakręt po zakręcie i zaplanowaną trasą na mapie, czujniki BLE tętna, kadencji i mocy, komunikaty głosowe, okrążenia i liczenie powtórzeń. Nagranie może mieć cel: czas, dystans, tempo, interwały, strefę tętna lub energię. Plany treningowe tworzysz raz i uruchamiasz jako sesje prowadzone krok po kroku: serie, ciężar i przerwa dla każdego ćwiczenia, powtórzenia liczone przez telefon i przerwy z odliczaniem. Zaimportowane i nagrane trasy mają poprawianą wysokość na podstawie kafelków wysokościowych zapisanych w telefonie. Każdy trening możesz wyeksportować bez trasy jako TCX, FIT lub CSV. Do Health Connect trafia dopiero wtedy, gdy go zapiszesz.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const pl: Messages = {
       },
       {
         title: 'Zapisuj liczby, które znasz tylko Ty',
-        text: 'Cały pomiar z wagi analitycznej, od wagi i tłuszczu po wodę w organizmie, wzrost, ciśnienie krwi z okolicznościami pomiaru i kategoriami według wybranych wytycznych (ACC/AHA, ESH, ESC lub ISH), HRV, glukoza, VO2 max, posiłki, napoje, produkty, które raz definiujesz razem ze składnikami odżywczymi i zapisujesz porcjami, dzienne sumy dowolnych składników odżywczych wpisywane bezpośrednio, oraz minuty mindfulness. Szybkie ręczne wpisy z przypomnieniami i widżetami na ekranie głównym.',
+        text: 'Cały pomiar z wagi analitycznej, od wagi i tłuszczu po wodę w organizmie, wzrost, ciśnienie krwi z okolicznościami pomiaru, porównaniem poranków z wieczorami i kategoriami według wybranych wytycznych (ACC/AHA, ESH, ESC lub ISH), HRV, glukoza, VO2 max, posiłki, napoje, produkty, które raz definiujesz razem ze składnikami odżywczymi i zapisujesz porcjami, dzienne sumy dowolnych składników odżywczych wpisywane bezpośrednio, oraz minuty mindfulness. Szybkie ręczne wpisy z przypomnieniami i widżetami na ekranie głównym.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const pl: Messages = {
       },
       {
         title: 'Leki według Twojego harmonogramu',
-        text: 'Harmonogram może być codzienny, w wybrane dni tygodnia, co kilka dni albo w razie potrzeby. Przypomnienie o każdej dawce pozwala oznaczyć ją jako przyjętą, pominąć ją albo odłożyć przypomnienie o 10 minut, a dziennik dawek pokazuje liczby i wykres. Nazwy leków są podpowiadane z publicznych rejestrów podczas pisania, a od Androida 14 lek jest też w Twojej dokumentacji medycznej.',
+        text: 'Harmonogram może być codzienny, w wybrane dni tygodnia, co kilka dni albo w razie potrzeby. Przypomnienie o każdej dawce pozwala oznaczyć ją jako przyjętą, pominąć ją albo odłożyć przypomnienie o 10 minut, a dziennik dawek pokazuje liczby i wykres. Przy witaminie lub suplemencie możesz podać, co zawiera jedna tabletka, a każda przyjęta dawka dodaje to do Twojego odżywiania. Nazwy leków są podpowiadane z publicznych rejestrów podczas pisania, a od Androida 14 lek jest też w Twojej dokumentacji medycznej.',
         accent: '#a3459a'
       },
       {

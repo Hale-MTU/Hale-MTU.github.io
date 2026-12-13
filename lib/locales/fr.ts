@@ -40,7 +40,7 @@ const fr: Messages = {
     devicesTitle: 'Les appareils pris en charge',
     devices: [
       { title: 'Montres Garmin', text: 'Activités, sommeil et bien-être synchronisés avec le protocole Bluetooth de Garmin, plus les notifications, le contrôle de la musique, la météo, l\'agenda, les alarmes et la recherche de la montre.' },
-      { title: 'Montres Wear OS', text: 'L\'appli OpenWatch pour la montre enregistre la fréquence cardiaque, les pas et les étages, les entraînements avec GPS, zones de fréquence cardiaque et mesure de la récupération cardiaque, la natation en piscine avec verrouillage eau et, la nuit, la variabilité de la fréquence cardiaque et, sur une montre Samsung, la SpO2 et la température cutanée. À partir de ses capteurs de mouvement, elle calcule la dynamique d\'une course ainsi que les longueurs et les mouvements de bras d\'une séance de natation. Saisissez au poignet l\'eau bue, le poids ou la tension artérielle, mesurez ponctuellement le pouls ou la VFC et synchronisez le tout d\'une touche ou selon un horaire, avec chaque nuit une estimation du sommeil.' },
+      { title: 'Montres Wear OS', text: 'L\'appli OpenWatch pour la montre enregistre la fréquence cardiaque, les pas et les étages, les entraînements avec GPS, objectif, zones de fréquence cardiaque et mesure de la récupération cardiaque, la natation en piscine avec verrouillage eau et, la nuit, la variabilité de la fréquence cardiaque et, sur une montre Samsung, la SpO2 et la température cutanée. À partir de ses capteurs de mouvement, elle calcule la dynamique d\'une course, les longueurs et les mouvements de bras d\'une séance de natation, ainsi que les séries et les répétitions d\'une séance de musculation. Saisissez au poignet l\'eau bue, le poids ou la tension artérielle, mesurez ponctuellement le pouls ou la VFC et synchronisez le tout d\'une touche ou selon un horaire, avec chaque nuit une estimation du sommeil.' },
       { title: 'Balance Xiaomi S400', text: 'Chaque pesée est enregistrée dans Health Connect aussitôt, appli ouverte ou fermée. La masse grasse, la masse maigre et l\'eau corporelle sont estimées sur le téléphone.' },
       { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const fr: Messages = {
       },
       {
         title: 'Enregistrez activités et entraînements',
-        text: "Itinéraires GPS tracés sur des cartes hors ligne qui pivotent et vous suivent, guidage CoMaps étape par étape en direct avec l'itinéraire prévu sur la carte, capteurs BLE de fréquence cardiaque, de cadence et de puissance, annonces vocales, tours et comptage des répétitions. Des plans d'entraînement créés une fois puis suivis en séances guidées, avec séries, charge et repos pour chaque exercice, répétitions comptées par le téléphone et temps de repos avec compte à rebours. Les itinéraires importés et enregistrés voient leur altitude corrigée grâce aux tuiles d'altitude stockées sur le téléphone. Tout entraînement s'exporte sans son itinéraire en TCX, FIT ou CSV. Rien n'est écrit dans Santé Connect tant que vous n'avez pas sauvegardé.",
+        text: "Itinéraires GPS tracés sur des cartes hors ligne qui pivotent et vous suivent, guidage CoMaps étape par étape en direct avec l'itinéraire prévu sur la carte, capteurs BLE de fréquence cardiaque, de cadence et de puissance, annonces vocales, tours et comptage des répétitions. Un enregistrement peut viser un objectif : une durée, une distance, une allure, des intervalles, une zone de fréquence cardiaque ou une dépense d'énergie. Des plans d'entraînement créés une fois puis suivis en séances guidées, avec séries, charge et repos pour chaque exercice, répétitions comptées par le téléphone et temps de repos avec compte à rebours. Les itinéraires importés et enregistrés voient leur altitude corrigée grâce aux tuiles d'altitude stockées sur le téléphone. Tout entraînement s'exporte sans son itinéraire en TCX, FIT ou CSV. Rien n'est écrit dans Santé Connect tant que vous n'avez pas sauvegardé.",
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const fr: Messages = {
       },
       {
         title: "Notez les chiffres que personne d'autre ne connaît",
-        text: "La pesée complète d'une balance impédancemètre, du poids et de la masse grasse à l'eau corporelle, taille, tension artérielle avec son contexte de mesure et ses catégories selon les recommandations de votre choix (ACC/AHA, ESH, ESC ou ISH), VFC, glycémie, VO2 max, repas, boissons, aliments définis une fois avec leurs nutriments puis notés par portion, totaux quotidiens de n'importe quel nutriment saisis directement, et minutes de pleine conscience. Saisie manuelle rapide, avec rappels et widgets pour l'écran d'accueil.",
+        text: "La pesée complète d'une balance impédancemètre, du poids et de la masse grasse à l'eau corporelle, taille, tension artérielle avec son contexte de mesure, les matins comparés aux soirs et ses catégories selon les recommandations de votre choix (ACC/AHA, ESH, ESC ou ISH), VFC, glycémie, VO2 max, repas, boissons, aliments définis une fois avec leurs nutriments puis notés par portion, totaux quotidiens de n'importe quel nutriment saisis directement, et minutes de pleine conscience. Saisie manuelle rapide, avec rappels et widgets pour l'écran d'accueil.",
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const fr: Messages = {
       },
       {
         title: 'Vos médicaments, selon votre calendrier',
-        text: "Un calendrier quotidien, certains jours de la semaine, tous les quelques jours ou si besoin. Le rappel de chaque prise vous permet de noter la dose comme prise, de l'ignorer ou de la repousser de 10 minutes, et le journal des prises affiche des totaux et un graphique. Les noms de médicaments sont proposés à partir de registres publics pendant la saisie et, à partir d'Android 14, un médicament figure aussi dans vos dossiers médicaux.",
+        text: "Un calendrier quotidien, certains jours de la semaine, tous les quelques jours ou si besoin. Le rappel de chaque prise vous permet de noter la dose comme prise, de l'ignorer ou de la repousser de 10 minutes, et le journal des prises affiche des totaux et un graphique. Pour une vitamine ou un complément alimentaire, vous pouvez indiquer ce que contient un comprimé, et chaque prise l'ajoute à votre nutrition. Les noms de médicaments sont proposés à partir de registres publics pendant la saisie et, à partir d'Android 14, un médicament figure aussi dans vos dossiers médicaux.",
         accent: '#a3459a'
       },
       {

@@ -40,7 +40,7 @@ const pt: Messages = {
     devicesTitle: 'Os dispositivos compatíveis',
     devices: [
       { title: 'Relógios Garmin', text: 'Atividades, sono e bem-estar sincronizados com o próprio protocolo Bluetooth da Garmin, além de notificações, controlo de música, meteorologia, calendário, alarmes e encontrar o relógio.' },
-      { title: 'Relógios Wear OS', text: 'A app OpenWatch para o relógio regista a frequência cardíaca, os passos e os pisos, treinos com GPS, zonas de frequência cardíaca e uma medição da recuperação cardíaca, natação em piscina com bloqueio de água e, à noite, a variabilidade da frequência cardíaca e, num relógio Samsung, SpO2 e temperatura da pele. Com os sensores de movimento calcula a dinâmica de uma corrida e os comprimentos e as braçadas de uma sessão de natação. Registe no pulso água, peso ou tensão arterial, meça na hora a frequência cardíaca ou a VFC e sincronize tudo com um toque ou de forma agendada, com uma estimativa do sono todas as noites.' },
+      { title: 'Relógios Wear OS', text: 'A app OpenWatch para o relógio regista a frequência cardíaca, os passos e os pisos, treinos com GPS, um objetivo, zonas de frequência cardíaca e uma medição da recuperação cardíaca, natação em piscina com bloqueio de água e, à noite, a variabilidade da frequência cardíaca e, num relógio Samsung, SpO2 e temperatura da pele. Com os sensores de movimento calcula a dinâmica de uma corrida, os comprimentos e as braçadas de uma sessão de natação, e as séries e repetições de um treino de força. Registe no pulso água, peso ou tensão arterial, meça na hora a frequência cardíaca ou a VFC e sincronize tudo com um toque ou de forma agendada, com uma estimativa do sono todas as noites.' },
       { title: 'Balança Xiaomi S400', text: 'Cada pesagem é guardada no Health Connect de imediato, com a app aberta ou fechada. A gordura corporal, a massa magra e a água corporal são estimadas no telemóvel.' },
       { title: 'Dispositivos Bluetooth padrão', text: 'Cintas de frequência cardíaca, balanças, medidores de tensão arterial e glucómetros compatíveis com os perfis de saúde padrão do Bluetooth: as suas leituras vão para o Health Connect. Novidade no OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const pt: Messages = {
       },
       {
         title: 'Grave atividades e treinos',
-        text: 'Rotas GPS em mapas offline que rodam e acompanham o seu movimento, indicações curva a curva do CoMaps em tempo real com a rota planeada no mapa, sensores BLE de frequência cardíaca, cadência e potência, anúncios de voz, voltas e contagem de repetições. Planos de treino criados uma vez e feitos como sessões guiadas, com séries, peso e descanso por exercício, repetições contadas pelo telemóvel e descansos em contagem decrescente. As rotas importadas e gravadas têm a altitude corrigida com mosaicos de elevação guardados no telemóvel. Qualquer treino pode ser exportado sem a rota em TCX, FIT ou CSV. Só é escrito no Health Connect quando guarda.',
+        text: 'Rotas GPS em mapas offline que rodam e acompanham o seu movimento, indicações curva a curva do CoMaps em tempo real com a rota planeada no mapa, sensores BLE de frequência cardíaca, cadência e potência, anúncios de voz, voltas e contagem de repetições. Uma gravação pode ter um objetivo: um tempo, uma distância, um ritmo, intervalos, uma zona de frequência cardíaca ou energia. Planos de treino criados uma vez e feitos como sessões guiadas, com séries, peso e descanso por exercício, repetições contadas pelo telemóvel e descansos em contagem decrescente. As rotas importadas e gravadas têm a altitude corrigida com mosaicos de elevação guardados no telemóvel. Qualquer treino pode ser exportado sem a rota em TCX, FIT ou CSV. Só é escrito no Health Connect quando guarda.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const pt: Messages = {
       },
       {
         title: 'Registe os números que mais ninguém conhece',
-        text: 'A pesagem completa de uma balança de composição corporal, do peso e gordura à água corporal, altura, tensão arterial com o contexto da medição e categorias segundo a diretriz que escolher (ACC/AHA, ESH, ESC ou ISH), VFC, glicemia, VO2 máx., refeições, bebidas, alimentos que define uma vez com os respetivos nutrientes e regista por porção, totais diários de qualquer nutriente escritos diretamente, e minutos de atenção plena. Registo manual rápido, com lembretes e widgets no ecrã inicial.',
+        text: 'A pesagem completa de uma balança de composição corporal, do peso e gordura à água corporal, altura, tensão arterial com o contexto da medição, as manhãs comparadas com as noites e categorias segundo a diretriz que escolher (ACC/AHA, ESH, ESC ou ISH), VFC, glicemia, VO2 máx., refeições, bebidas, alimentos que define uma vez com os respetivos nutrientes e regista por porção, totais diários de qualquer nutriente escritos diretamente, e minutos de atenção plena. Registo manual rápido, com lembretes e widgets no ecrã inicial.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const pt: Messages = {
       },
       {
         title: 'Medicamentos segundo o seu esquema',
-        text: 'Esquemas para todos os dias, certos dias da semana, de tantos em tantos dias ou quando necessário. Com o lembrete de cada toma, marca-a como tomada, ignora-a ou pede novo lembrete daqui a 10 minutos, e o registo de tomas mostra contagens e um gráfico. Os nomes dos medicamentos são sugeridos a partir de registos públicos enquanto escreve e, a partir do Android 14, o medicamento fica também nos seus registos médicos.',
+        text: 'Esquemas para todos os dias, certos dias da semana, de tantos em tantos dias ou quando necessário. Com o lembrete de cada toma, marca-a como tomada, ignora-a ou pede novo lembrete daqui a 10 minutos, e o registo de tomas mostra contagens e um gráfico. Uma vitamina ou um suplemento pode indicar o que contém um comprimido, e cada toma marcada como tomada soma-o à sua nutrição. Os nomes dos medicamentos são sugeridos a partir de registos públicos enquanto escreve e, a partir do Android 14, o medicamento fica também nos seus registos médicos.',
         accent: '#a3459a'
       },
       {

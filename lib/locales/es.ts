@@ -40,7 +40,7 @@ const es: Messages = {
     devicesTitle: 'Los dispositivos compatibles',
     devices: [
       { title: 'Relojes Garmin', text: 'Actividades, sueño y bienestar sincronizados con el propio protocolo Bluetooth de Garmin, además de notificaciones, control de música, tiempo, calendario, alarmas y buscar el reloj.' },
-      { title: 'Relojes Wear OS', text: 'La app de OpenWatch para el reloj registra el pulso, los pasos y los pisos, entrenamientos con GPS, zonas de frecuencia cardiaca y una medición de la recuperación cardiaca, natación en piscina con bloqueo de agua y, por la noche, la variabilidad de la frecuencia cardiaca y, en un reloj Samsung, SpO2 y temperatura de la piel. Con sus sensores de movimiento calcula la dinámica de una carrera y los largos y las brazadas de una sesión de natación. Registra agua, peso o presión arterial desde la muñeca, mide al momento el pulso o la VFC y sincronízalo todo con un toque o de forma programada, con una estimación del sueño cada noche.' },
+      { title: 'Relojes Wear OS', text: 'La app de OpenWatch para el reloj registra el pulso, los pasos y los pisos, entrenamientos con GPS, un objetivo, zonas de frecuencia cardiaca y una medición de la recuperación cardiaca, natación en piscina con bloqueo de agua y, por la noche, la variabilidad de la frecuencia cardiaca y, en un reloj Samsung, SpO2 y temperatura de la piel. Con sus sensores de movimiento calcula la dinámica de una carrera, los largos y las brazadas de una sesión de natación, y las series y repeticiones de un entrenamiento de fuerza. Registra agua, peso o presión arterial desde la muñeca, mide al momento el pulso o la VFC y sincronízalo todo con un toque o de forma programada, con una estimación del sueño cada noche.' },
       { title: 'Báscula Xiaomi S400', text: 'Cada pesaje se guarda en Health Connect al momento, con la app abierta o cerrada. La grasa corporal, la masa magra y el agua corporal se estiman en el teléfono.' },
       { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardiaca, básculas, tensiómetros y glucómetros compatibles con los perfiles de salud estándar de Bluetooth: sus lecturas van a Health Connect. Novedad en OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const es: Messages = {
       },
       {
         title: 'Graba actividades y entrenamientos',
-        text: 'Rutas GPS sobre mapas offline que giran y te siguen, guía turn-by-turn de CoMaps en vivo con la ruta planificada en el mapa, sensores BLE de frecuencia cardiaca, cadencia y potencia, anuncios de voz, vueltas y conteo de repeticiones. Planes de entrenamiento que creas una vez y ejecutas como sesiones guiadas, con series, peso y descanso por ejercicio, repeticiones contadas por el teléfono y descansos con cuenta atrás. Las rutas importadas y grabadas corrigen su altitud con teselas de elevación guardadas en el teléfono. Cualquier entrenamiento se exporta sin su ruta como TCX, FIT o CSV. Se escribe en Health Connect solo cuando guardas.',
+        text: 'Rutas GPS sobre mapas offline que giran y te siguen, guía turn-by-turn de CoMaps en vivo con la ruta planificada en el mapa, sensores BLE de frecuencia cardiaca, cadencia y potencia, anuncios de voz, vueltas y conteo de repeticiones. Una grabación puede tener un objetivo: un tiempo, una distancia, un ritmo, intervalos, una zona de frecuencia cardiaca o energía. Planes de entrenamiento que creas una vez y ejecutas como sesiones guiadas, con series, peso y descanso por ejercicio, repeticiones contadas por el teléfono y descansos con cuenta atrás. Las rutas importadas y grabadas corrigen su altitud con teselas de elevación guardadas en el teléfono. Cualquier entrenamiento se exporta sin su ruta como TCX, FIT o CSV. Se escribe en Health Connect solo cuando guardas.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const es: Messages = {
       },
       {
         title: 'Registra los números que solo tú conoces',
-        text: 'Todo el pesaje de una báscula de composición corporal, del peso y la grasa al agua corporal, altura, presión arterial con su contexto de medición y categorías según la guía que elijas (ACC/AHA, ESH, ESC o ISH), VFC, glucosa, VO2 máx, comidas, bebidas, alimentos que defines una vez con sus nutrientes y registras por porción, totales diarios de cualquier nutriente escritos directamente, y minutos de mindfulness. Entrada manual rápida, con recordatorios y widgets en la pantalla de inicio.',
+        text: 'Todo el pesaje de una báscula de composición corporal, del peso y la grasa al agua corporal, altura, presión arterial con su contexto de medición, las mañanas comparadas con las noches y categorías según la guía que elijas (ACC/AHA, ESH, ESC o ISH), VFC, glucosa, VO2 máx, comidas, bebidas, alimentos que defines una vez con sus nutrientes y registras por porción, totales diarios de cualquier nutriente escritos directamente, y minutos de mindfulness. Entrada manual rápida, con recordatorios y widgets en la pantalla de inicio.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const es: Messages = {
       },
       {
         title: 'Medicamentos según tu pauta',
-        text: 'Pautas para todos los días, ciertos días de la semana, cada varios días o cuando sea necesario. Con el recordatorio de cada toma la marcas como tomada, la omites o pides que te lo recuerde en 10 minutos, y el registro de tomas muestra recuentos y un gráfico. Los nombres de medicamentos salen de registros públicos mientras escribes, y desde Android 14 el medicamento también queda en tu historial médico.',
+        text: 'Pautas para todos los días, ciertos días de la semana, cada varios días o cuando sea necesario. Con el recordatorio de cada toma la marcas como tomada, la omites o pides que te lo recuerde en 10 minutos, y el registro de tomas muestra recuentos y un gráfico. Una vitamina o un suplemento puede indicar lo que contiene un comprimido, y cada toma que marcas como tomada lo suma a tu nutrición. Los nombres de medicamentos salen de registros públicos mientras escribes, y desde Android 14 el medicamento también queda en tu historial médico.',
         accent: '#a3459a'
       },
       {

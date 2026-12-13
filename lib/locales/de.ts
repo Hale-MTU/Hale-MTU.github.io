@@ -40,7 +40,7 @@ const de: Messages = {
     devicesTitle: 'Die unterstützten Geräte',
     devices: [
       { title: 'Garmin-Uhren', text: 'Aktivitäten, Schlaf und Wellness über Garmins eigenes Bluetooth-Protokoll synchronisiert, dazu Benachrichtigungen, Musiksteuerung, Wetter, Kalender, Wecker und Uhr finden.' },
-      { title: 'Wear-OS-Uhren', text: 'Die OpenWatch-Uhren-App zeichnet Herzfrequenz, Schritte und Etagen auf, Trainings mit GPS, Herzfrequenzzonen und einer Messung des Erholungspulses, Schwimmen im Becken mit Wassersperre und nachts die Herzfrequenzvariabilität, auf einer Samsung-Uhr auch SpO2 und Hauttemperatur. Aus den Bewegungssensoren berechnet sie die Laufdynamik und beim Schwimmen Bahnen und Züge. Trag Wasser, Gewicht oder Blutdruck am Handgelenk ein, miss Herzfrequenz oder HRV als Einzelmessung und synchronisiere alles per Tipp oder nach Zeitplan, mit geschätztem Schlaf jede Nacht.' },
+      { title: 'Wear-OS-Uhren', text: 'Die OpenWatch-Uhren-App zeichnet Herzfrequenz, Schritte und Etagen auf, Trainings mit GPS, einem Ziel, Herzfrequenzzonen und einer Messung des Erholungspulses, Schwimmen im Becken mit Wassersperre und nachts die Herzfrequenzvariabilität, auf einer Samsung-Uhr auch SpO2 und Hauttemperatur. Aus den Bewegungssensoren berechnet sie die Laufdynamik, beim Schwimmen Bahnen und Züge und beim Krafttraining Sätze und Wiederholungen. Trag Wasser, Gewicht oder Blutdruck am Handgelenk ein, miss Herzfrequenz oder HRV als Einzelmessung und synchronisiere alles per Tipp oder nach Zeitplan, mit geschätztem Schlaf jede Nacht.' },
       { title: 'Xiaomi-Waage S400', text: 'Jede Wägung landet sofort in Health Connect, ob die App offen ist oder nicht. Körperfett, Magermasse und Körperwasser schätzt das Telefon.' },
       { title: 'Standard-Bluetooth-Geräte', text: 'Herzfrequenzgurte, Waagen, Blutdruck- und Blutzuckermessgeräte, die die Standard-Gesundheitsprofile von Bluetooth beherrschen: ihre Messwerte landen in Health Connect. Neu in OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const de: Messages = {
       },
       {
         title: 'Aktivitäten und Trainings aufzeichnen',
-        text: 'GPS-Routen auf Offline-Karten, die sich mitdrehen und dir folgen, Live-Abbiegehinweise von CoMaps mit der geplanten Route auf der Karte, BLE-Sensoren für Herzfrequenz, Trittfrequenz und Leistung, Sprachansagen, Runden und Wiederholungszählung. Trainingspläne legst du einmal an und absolvierst sie als geführte Einheiten: Sätze, Gewicht und Pause pro Übung, das Telefon zählt die Wiederholungen, und Pausen laufen als Countdown. Importierte und aufgezeichnete Routen erhalten korrigierte Höhenwerte aus Höhenkacheln, die auf dem Telefon gespeichert sind. Jedes Training lässt sich ohne Route als TCX, FIT oder CSV exportieren. In Health Connect wird erst geschrieben, wenn du speicherst.',
+        text: 'GPS-Routen auf Offline-Karten, die sich mitdrehen und dir folgen, Live-Abbiegehinweise von CoMaps mit der geplanten Route auf der Karte, BLE-Sensoren für Herzfrequenz, Trittfrequenz und Leistung, Sprachansagen, Runden und Wiederholungszählung. Eine Aufzeichnung kann ein Ziel haben: eine Zeit, eine Strecke, ein Tempo, Intervalle, eine Herzfrequenzzone oder Energie. Trainingspläne legst du einmal an und absolvierst sie als geführte Einheiten: Sätze, Gewicht und Pause pro Übung, das Telefon zählt die Wiederholungen, und Pausen laufen als Countdown. Importierte und aufgezeichnete Routen erhalten korrigierte Höhenwerte aus Höhenkacheln, die auf dem Telefon gespeichert sind. Jedes Training lässt sich ohne Route als TCX, FIT oder CSV exportieren. In Health Connect wird erst geschrieben, wenn du speicherst.',
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const de: Messages = {
       },
       {
         title: 'Trag die Werte ein, die nur du kennst',
-        text: 'Die ganze Messung einer Körperanalysewaage, von Gewicht und Körperfett bis Körperwasser, Größe, Blutdruck mit Messumständen und Kategorien nach der Leitlinie deiner Wahl (ACC/AHA, ESH, ESC oder ISH), HRV, Blutzucker, VO2 max, Mahlzeiten, Getränke, Lebensmittel, die du einmal mit ihren Nährstoffen anlegst und dann portionsweise einträgst, Tagessummen beliebiger Nährstoffe direkt eingegeben, und Achtsamkeitsminuten. Schnell von Hand eingetragen, mit Erinnerungen und Widgets für den Startbildschirm.',
+        text: 'Die ganze Messung einer Körperanalysewaage, von Gewicht und Körperfett bis Körperwasser, Größe, Blutdruck mit Messumständen, einem Vergleich von morgens und abends und Kategorien nach der Leitlinie deiner Wahl (ACC/AHA, ESH, ESC oder ISH), HRV, Blutzucker, VO2 max, Mahlzeiten, Getränke, Lebensmittel, die du einmal mit ihren Nährstoffen anlegst und dann portionsweise einträgst, Tagessummen beliebiger Nährstoffe direkt eingegeben, und Achtsamkeitsminuten. Schnell von Hand eingetragen, mit Erinnerungen und Widgets für den Startbildschirm.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const de: Messages = {
       },
       {
         title: 'Medikamente nach deinem Zeitplan',
-        text: 'Zeitpläne für jeden Tag, bestimmte Wochentage, alle paar Tage oder bei Bedarf. Bei der Erinnerung zu jeder Dosis markierst du sie als genommen, lässt sie aus oder wirst in 10 Minuten erneut erinnert, und das Dosisprotokoll zeigt Zahlen und ein Diagramm. Medikamentennamen kommen beim Tippen aus öffentlichen Registern, und ab Android 14 steht ein Medikament auch in deinen medizinischen Unterlagen.',
+        text: 'Zeitpläne für jeden Tag, bestimmte Wochentage, alle paar Tage oder bei Bedarf. Bei der Erinnerung zu jeder Dosis markierst du sie als genommen, lässt sie aus oder wirst in 10 Minuten erneut erinnert, und das Dosisprotokoll zeigt Zahlen und ein Diagramm. Bei einem Vitamin oder Nahrungsergänzungsmittel kannst du angeben, was eine Tablette enthält, und jede genommene Dosis fügt es deiner Ernährung hinzu. Medikamentennamen kommen beim Tippen aus öffentlichen Registern, und ab Android 14 steht ein Medikament auch in deinen medizinischen Unterlagen.',
         accent: '#a3459a'
       },
       {

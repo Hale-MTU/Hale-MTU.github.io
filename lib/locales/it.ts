@@ -40,7 +40,7 @@ const it: Messages = {
     devicesTitle: 'I dispositivi supportati',
     devices: [
       { title: 'Orologi Garmin', text: 'Attività, sonno e benessere sincronizzati con il protocollo Bluetooth di Garmin, oltre a notifiche, controllo della musica, meteo, calendario, sveglie e trova orologio.' },
-      { title: 'Orologi Wear OS', text: 'L\'app OpenWatch per l\'orologio registra battito, passi e piani, allenamenti con GPS, zone di frequenza cardiaca e una misurazione del recupero cardiaco, nuotate in piscina con il blocco acqua e, di notte, la variabilità della frequenza cardiaca e, su un orologio Samsung, SpO2 e temperatura cutanea. Dai sensori di movimento calcola la dinamica di una corsa e le vasche e le bracciate di una nuotata. Registra dal polso acqua, peso o pressione sanguigna, misura all\'istante battito o HRV e sincronizza tutto con un tocco o secondo una pianificazione, con una stima del sonno ogni notte.' },
+      { title: 'Orologi Wear OS', text: 'L\'app OpenWatch per l\'orologio registra battito, passi e piani, allenamenti con GPS, un obiettivo, zone di frequenza cardiaca e una misurazione del recupero cardiaco, nuotate in piscina con il blocco acqua e, di notte, la variabilità della frequenza cardiaca e, su un orologio Samsung, SpO2 e temperatura cutanea. Dai sensori di movimento calcola la dinamica di una corsa, le vasche e le bracciate di una nuotata, e le serie e le ripetizioni di un allenamento di forza. Registra dal polso acqua, peso o pressione sanguigna, misura all\'istante battito o HRV e sincronizza tutto con un tocco o secondo una pianificazione, con una stima del sonno ogni notte.' },
       { title: 'Bilancia Xiaomi S400', text: 'Ogni pesata viene salvata subito in Health Connect, con l\'app aperta o chiusa. Massa grassa, massa magra e acqua corporea sono stimate sul telefono.' },
       { title: 'Dispositivi Bluetooth standard', text: 'Fasce cardio, bilance, misuratori di pressione e glucometri compatibili con i profili standard Bluetooth per la salute: le loro letture vanno in Health Connect. Novità di OpenWatch 0.5.0.' }
     ],
@@ -243,7 +243,7 @@ const it: Messages = {
       },
       {
         title: 'Registra attività e allenamenti',
-        text: "Percorsi GPS su mappe offline che ruotano e ti seguono, indicazioni svolta per svolta di CoMaps in tempo reale con il percorso pianificato sulla mappa, sensori BLE di frequenza cardiaca, cadenza e potenza, annunci vocali, giri e conteggio delle ripetizioni. Piani di allenamento creati una volta e seguiti come sessioni guidate, con serie, peso e riposo per ogni esercizio, ripetizioni contate dal telefono e conto alla rovescia dei riposi. I percorsi importati e registrati ricevono l'altitudine corretta dai riquadri di elevazione salvati sul telefono. Qualsiasi allenamento si può esportare, senza il percorso, in TCX, FIT o CSV. Viene scritto in Health Connect solo quando salvi.",
+        text: "Percorsi GPS su mappe offline che ruotano e ti seguono, indicazioni svolta per svolta di CoMaps in tempo reale con il percorso pianificato sulla mappa, sensori BLE di frequenza cardiaca, cadenza e potenza, annunci vocali, giri e conteggio delle ripetizioni. Una registrazione può avere un obiettivo: un tempo, una distanza, un ritmo, intervalli, una zona di frequenza cardiaca o un consumo di energia. Piani di allenamento creati una volta e seguiti come sessioni guidate, con serie, peso e riposo per ogni esercizio, ripetizioni contate dal telefono e conto alla rovescia dei riposi. I percorsi importati e registrati ricevono l'altitudine corretta dai riquadri di elevazione salvati sul telefono. Qualsiasi allenamento si può esportare, senza il percorso, in TCX, FIT o CSV. Viene scritto in Health Connect solo quando salvi.",
         accent: '#d95c3f'
       },
       {
@@ -253,7 +253,7 @@ const it: Messages = {
       },
       {
         title: 'Annota i valori che conosci solo tu',
-        text: 'L\'intera pesata di una bilancia impedenziometrica, dal peso e grasso corporeo all\'acqua corporea, altezza, pressione sanguigna con il contesto della misurazione e le categorie della linea guida che scegli (ACC/AHA, ESH, ESC o ISH), HRV, glucosio nel sangue, VO2 max, pasti, bevande, alimenti che definisci una volta con i loro nutrienti e registri per porzione, totali giornalieri di qualsiasi nutriente inseriti direttamente, e minuti di consapevolezza. Inserimento manuale rapido, con promemoria e widget per la schermata Home.',
+        text: 'L\'intera pesata di una bilancia impedenziometrica, dal peso e grasso corporeo all\'acqua corporea, altezza, pressione sanguigna con il contesto della misurazione, le mattine confrontate con le sere e le categorie della linea guida che scegli (ACC/AHA, ESH, ESC o ISH), HRV, glucosio nel sangue, VO2 max, pasti, bevande, alimenti che definisci una volta con i loro nutrienti e registri per porzione, totali giornalieri di qualsiasi nutriente inseriti direttamente, e minuti di consapevolezza. Inserimento manuale rapido, con promemoria e widget per la schermata Home.',
         accent: '#1f9d55'
       },
       {
@@ -268,7 +268,7 @@ const it: Messages = {
       },
       {
         title: 'Farmaci secondo il tuo programma',
-        text: 'Programmi per ogni giorno, alcuni giorni della settimana, ogni tot giorni o al bisogno. Con il promemoria di ogni dose la segni come assunta, la salti o te la fai ricordare tra 10 minuti, e il registro delle dosi mostra conteggi e un grafico. Mentre scrivi, i nomi dei farmaci vengono proposti da registri pubblici e, da Android 14, un farmaco è anche nella tua cartella clinica.',
+        text: 'Programmi per ogni giorno, alcuni giorni della settimana, ogni tot giorni o al bisogno. Con il promemoria di ogni dose la segni come assunta, la salti o te la fai ricordare tra 10 minuti, e il registro delle dosi mostra conteggi e un grafico. Per una vitamina o un integratore puoi indicare cosa contiene una compressa, e ogni dose assunta lo aggiunge alla tua nutrizione. Mentre scrivi, i nomi dei farmaci vengono proposti da registri pubblici e, da Android 14, un farmaco è anche nella tua cartella clinica.',
         accent: '#a3459a'
       },
       {
