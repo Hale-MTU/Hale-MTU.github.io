@@ -42,6 +42,7 @@ const cs: Messages = {
       { title: 'Hodinky Garmin', text: 'Aktivity, spánek a wellness synchronizované vlastním protokolem Garmin přes Bluetooth, k tomu oznámení, ovládání hudby, počasí, kalendář, budíky a hledání hodinek.' },
       { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, cílem, tepovými zónami a měřením zotavení tepu, plavání v bazénu se zámkem vody a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Z pohybových senzorů vypočítá dynamiku běhu, u plavání délky a záběry a u silového tréninku série a opakování. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
+      { title: 'Tlakoměry Omron', text: 'X2+ Connect a M2+ Connect, čtené vlastním protokolem Omronu. Každé měření se i s pulzem uloží do Health Connect krátce po pořízení, ať je aplikace otevřená, nebo zavřená. Novinka v OpenWatch 0.9.0.' },
       { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' }
     ],
     privacyTitle: 'Kam jdou vaše data',
