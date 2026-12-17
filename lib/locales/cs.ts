@@ -239,7 +239,7 @@ const cs: Messages = {
       },
       {
         title: 'Importujte, co už máte',
-        text: 'Přeneste si exporty z Apple Health a soubory FIT, GPX, KML/KMZ, TCX a CSV, po jednom nebo celé složky. CSV může obsahovat vážení z váhy, noci ze spánkové aplikace, deník krevního tlaku, tabulku jídel nebo exportované tréninky. Historie, kterou jste nasbírali jinde, jde s vámi.',
+        text: 'Přeneste si exporty z Apple Health a soubory FIT, GPX, KML/KMZ, TCX a CSV, po jednom nebo celé složky. CSV může obsahovat vážení z váhy, noci ze spánkové aplikace, deník krevního tlaku, tabulku jídel, seznam potravin nebo exportované tréninky. Historie, kterou jste nasbírali jinde, jde s vámi.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const cs: Messages = {
       },
       {
         title: 'Zapisujte hodnoty, které znáte jen vy',
-        text: 'Celé vážení na analytické váze, od hmotnosti a tělesného tuku po tělesnou vodu, výška, krevní tlak s okolnostmi měření, porovnáním rána s večerem a kategoriemi podle doporučení, které si vyberete (ACC/AHA, ESH, ESC nebo ISH), HRV, glykémie, VO2 max, jídla, nápoje, potraviny, které jednou zadáte i s živinami a pak zapisujete po porcích, denní součty libovolné živiny zadané přímo a minuty všímavosti. Rychlé ruční zadávání s připomínkami a widgety na domovské obrazovce.',
+        text: 'Celé vážení na analytické váze, od hmotnosti a tělesného tuku po tělesnou vodu, výška, krevní tlak s okolnostmi měření, porovnáním rána s večerem a kategoriemi podle doporučení, které si vyberete (ACC/AHA, ESH, ESC nebo ISH), HRV, glykémie, VO2 max, jídla, nápoje, potraviny, které jednou zadáte i s živinami a pak zapisujete po porcích, denní součty libovolné živiny zadané přímo, noc spánku nebo zdřímnutí a minuty všímavosti. Rychlé ruční zadávání s připomínkami a widgety na domovské obrazovce.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const cs: Messages = {
       },
       {
         title: 'Léky podle vašeho rozvrhu',
-        text: 'Rozvrh na každý den, na vybrané dny v týdnu, jednou za několik dní nebo podle potřeby. U připomenutí každé dávky ji označíte jako užitou, vynecháte, nebo odložíte o 10 minut, a záznam dávek ukáže počty a graf. U vitaminu nebo doplňku stravy můžete uvést, co obsahuje jedna tableta, a každá užitá dávka to přičte do vaší výživy. Názvy léků se při psaní nabízejí z veřejných registrů a od Androidu 14 je lék také ve vašich zdravotních záznamech.',
+        text: 'Rozvrh na každý den, na vybrané dny v týdnu, jednou za několik dní nebo podle potřeby. U připomenutí každé dávky ji označíte jako užitou, vynecháte, nebo odložíte o 10 minut, a záznam dávek ukáže počty a graf. Aplikace umí počítat, kolik vám doma zbývá, a připomínka řekne, kdy je čas dokoupit. U vitaminu nebo doplňku stravy můžete uvést, co obsahuje jedna tableta, a každá užitá dávka to přičte do vaší výživy. Názvy léků se při psaní nabízejí z veřejných registrů a od Androidu 14 je lék také ve vašich zdravotních záznamech.',
         accent: '#a3459a'
       },
       {

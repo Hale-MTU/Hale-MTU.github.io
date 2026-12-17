@@ -239,7 +239,7 @@ const pl: Messages = {
       },
       {
         title: 'Zaimportuj to, co już masz',
-        text: 'Wczytaj eksporty z Apple Health oraz pliki FIT, GPX, KML/KMZ, TCX i CSV, pojedynczo albo całymi folderami. Plik CSV może zawierać pomiary z wagi, noce z aplikacji do snu, dziennik ciśnienia krwi, arkusz posiłków albo wyeksportowane treningi. Historia zebrana gdzie indziej przechodzi razem z Tobą.',
+        text: 'Wczytaj eksporty z Apple Health oraz pliki FIT, GPX, KML/KMZ, TCX i CSV, pojedynczo albo całymi folderami. Plik CSV może zawierać pomiary z wagi, noce z aplikacji do snu, dziennik ciśnienia krwi, arkusz posiłków, listę produktów albo wyeksportowane treningi. Historia zebrana gdzie indziej przechodzi razem z Tobą.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const pl: Messages = {
       },
       {
         title: 'Zapisuj liczby, które znasz tylko Ty',
-        text: 'Cały pomiar z wagi analitycznej, od wagi i tłuszczu po wodę w organizmie, wzrost, ciśnienie krwi z okolicznościami pomiaru, porównaniem poranków z wieczorami i kategoriami według wybranych wytycznych (ACC/AHA, ESH, ESC lub ISH), HRV, glukoza, VO2 max, posiłki, napoje, produkty, które raz definiujesz razem ze składnikami odżywczymi i zapisujesz porcjami, dzienne sumy dowolnych składników odżywczych wpisywane bezpośrednio, oraz minuty mindfulness. Szybkie ręczne wpisy z przypomnieniami i widżetami na ekranie głównym.',
+        text: 'Cały pomiar z wagi analitycznej, od wagi i tłuszczu po wodę w organizmie, wzrost, ciśnienie krwi z okolicznościami pomiaru, porównaniem poranków z wieczorami i kategoriami według wybranych wytycznych (ACC/AHA, ESH, ESC lub ISH), HRV, glukoza, VO2 max, posiłki, napoje, produkty, które raz definiujesz razem ze składnikami odżywczymi i zapisujesz porcjami, dzienne sumy dowolnych składników odżywczych wpisywane bezpośrednio, noc snu lub drzemka oraz minuty mindfulness. Szybkie ręczne wpisy z przypomnieniami i widżetami na ekranie głównym.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const pl: Messages = {
       },
       {
         title: 'Leki według Twojego harmonogramu',
-        text: 'Harmonogram może być codzienny, w wybrane dni tygodnia, co kilka dni albo w razie potrzeby. Przypomnienie o każdej dawce pozwala oznaczyć ją jako przyjętą, pominąć ją albo odłożyć przypomnienie o 10 minut, a dziennik dawek pokazuje liczby i wykres. Przy witaminie lub suplemencie możesz podać, co zawiera jedna tabletka, a każda przyjęta dawka dodaje to do Twojego odżywiania. Nazwy leków są podpowiadane z publicznych rejestrów podczas pisania, a od Androida 14 lek jest też w Twojej dokumentacji medycznej.',
+        text: 'Harmonogram może być codzienny, w wybrane dni tygodnia, co kilka dni albo w razie potrzeby. Przypomnienie o każdej dawce pozwala oznaczyć ją jako przyjętą, pominąć ją albo odłożyć przypomnienie o 10 minut, a dziennik dawek pokazuje liczby i wykres. Aplikacja może liczyć, ile zostało Ci w domu, a przypomnienie powie, kiedy dokupić. Przy witaminie lub suplemencie możesz podać, co zawiera jedna tabletka, a każda przyjęta dawka dodaje to do Twojego odżywiania. Nazwy leków są podpowiadane z publicznych rejestrów podczas pisania, a od Androida 14 lek jest też w Twojej dokumentacji medycznej.',
         accent: '#a3459a'
       },
       {

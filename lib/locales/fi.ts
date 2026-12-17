@@ -239,7 +239,7 @@ const fi: Messages = {
       },
       {
         title: 'Tuo se, mitä sinulla jo on',
-        text: 'Tuo Apple Health -viennit sekä FIT-, GPX-, KML/KMZ-, TCX- ja CSV-tiedostot yksitellen tai kokonaisina kansioina. CSV-tiedostossa voi olla vaa\'an punnitukset, unisovelluksen yöt, verenpaineloki, aterioiden taulukko tai viedyt harjoitukset. Muualla kertynyt historiasi tulee mukanasi.',
+        text: 'Tuo Apple Health -viennit sekä FIT-, GPX-, KML/KMZ-, TCX- ja CSV-tiedostot yksitellen tai kokonaisina kansioina. CSV-tiedostossa voi olla vaa\'an punnitukset, unisovelluksen yöt, verenpaineloki, aterioiden taulukko, ruokaluettelo tai viedyt harjoitukset. Muualla kertynyt historiasi tulee mukanasi.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const fi: Messages = {
       },
       {
         title: 'Kirjaa luvut, jotka vain sinä tiedät',
-        text: 'Koko kehonkoostumusmittaus painosta ja rasvasta kehon nesteeseen, pituus, verenpaine mittaustilanteineen, aamujen ja iltojen vertailuineen ja luokiteltuna valitsemasi ohjeiston mukaan (ACC/AHA, ESH, ESC tai ISH), HRV, verensokeri, VO2 max, ateriat, juomat, ruoat, joiden ravintoaineet määrität kerran ja jotka kirjaat annoksittain, minkä tahansa ravintoaineen päiväsummat suoraan syötettyinä sekä mindfulness-minuutit. Nopea käsin kirjaus, muistutukset ja aloitusnäytön widgetit.',
+        text: 'Koko kehonkoostumusmittaus painosta ja rasvasta kehon nesteeseen, pituus, verenpaine mittaustilanteineen, aamujen ja iltojen vertailuineen ja luokiteltuna valitsemasi ohjeiston mukaan (ACC/AHA, ESH, ESC tai ISH), HRV, verensokeri, VO2 max, ateriat, juomat, ruoat, joiden ravintoaineet määrität kerran ja jotka kirjaat annoksittain, minkä tahansa ravintoaineen päiväsummat suoraan syötettyinä, yön uni tai päiväunet sekä mindfulness-minuutit. Nopea käsin kirjaus, muistutukset ja aloitusnäytön widgetit.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const fi: Messages = {
       },
       {
         title: 'Lääkkeet omalla aikataulullasi',
-        text: 'Aikataulu voi olla joka päivä, tiettyinä viikonpäivinä, muutaman päivän välein tai tarvittaessa. Jokaisen annoksen muistutuksesta merkitset annoksen otetuksi, ohitat sen tai pyydät muistutuksen uudelleen 10 minuutin päästä, ja annosloki näyttää määrät ja kaavion. Vitamiinille tai ravintolisälle voi merkitä, mitä yksi tabletti sisältää, ja jokainen otettu annos lisää sen ravintoosi. Lääkkeiden nimiä ehdotetaan kirjoittaessasi julkisista rekistereistä, ja Android 14:ssä ja uudemmissa lääke on myös terveystiedoissasi.',
+        text: 'Aikataulu voi olla joka päivä, tiettyinä viikonpäivinä, muutaman päivän välein tai tarvittaessa. Jokaisen annoksen muistutuksesta merkitset annoksen otetuksi, ohitat sen tai pyydät muistutuksen uudelleen 10 minuutin päästä, ja annosloki näyttää määrät ja kaavion. Sovellus voi laskea, paljonko kotona on jäljellä, ja muistutus kertoo, milloin on aika ostaa lisää. Vitamiinille tai ravintolisälle voi merkitä, mitä yksi tabletti sisältää, ja jokainen otettu annos lisää sen ravintoosi. Lääkkeiden nimiä ehdotetaan kirjoittaessasi julkisista rekistereistä, ja Android 14:ssä ja uudemmissa lääke on myös terveystiedoissasi.',
         accent: '#a3459a'
       },
       {

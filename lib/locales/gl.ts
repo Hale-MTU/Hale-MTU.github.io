@@ -239,7 +239,7 @@ const gl: Messages = {
       },
       {
         title: 'Importa o que xa tes',
-        text: 'Trae exportacións de Apple Health e ficheiros FIT, GPX, KML/KMZ, TCX e CSV, dun en un ou por cartafoles enteiros. Un CSV pode traer as pesaxes dunha báscula, as noites dunha app de sono, un rexistro de presión arterial, unha folla de comidas ou os adestramentos que exportaches. O historial que fixeches noutro sitio vén contigo.',
+        text: 'Trae exportacións de Apple Health e ficheiros FIT, GPX, KML/KMZ, TCX e CSV, dun en un ou por cartafoles enteiros. Un CSV pode traer as pesaxes dunha báscula, as noites dunha app de sono, un rexistro de presión arterial, unha folla de comidas, unha lista de alimentos ou os adestramentos que exportaches. O historial que fixeches noutro sitio vén contigo.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const gl: Messages = {
       },
       {
         title: 'Rexistra os números que só ti coñeces',
-        text: 'Toda a pesaxe dunha báscula de composición corporal, do peso e a graxa á auga corporal, altura, presión arterial co seu contexto de medición, as mañás comparadas coas noites e categorías segundo a guía que escollas (ACC/AHA, ESH, ESC ou ISH), VFC, glicosa en sangue, VO2 máx, comidas, bebidas, alimentos que defines unha vez cos seus nutrientes e rexistras por porción, totais diarios de calquera nutriente escritos directamente, e minutos de atención plena. Entrada manual rápida, con recordatorios e widgets na pantalla de inicio.',
+        text: 'Toda a pesaxe dunha báscula de composición corporal, do peso e a graxa á auga corporal, altura, presión arterial co seu contexto de medición, as mañás comparadas coas noites e categorías segundo a guía que escollas (ACC/AHA, ESH, ESC ou ISH), VFC, glicosa en sangue, VO2 máx, comidas, bebidas, alimentos que defines unha vez cos seus nutrientes e rexistras por porción, totais diarios de calquera nutriente escritos directamente, unha noite de sono ou unha sesta, e minutos de atención plena. Entrada manual rápida, con recordatorios e widgets na pantalla de inicio.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const gl: Messages = {
       },
       {
         title: 'Medicamentos segundo a túa pauta',
-        text: 'Pautas para todos os días, certos días da semana, cada varios días ou cando sexa necesario. Co recordatorio de cada toma márcala como tomada, omítela ou pides que te avise outra vez en 10 minutos, e o rexistro de tomas mostra recontos e un gráfico. Unha vitamina ou un suplemento pode indicar o que contén un comprimido, e cada toma que marques como tomada súmao á túa nutrición. Os nomes de medicamentos saen de rexistros públicos mentres escribes e, desde Android 14, o medicamento tamén queda no teu historial médico.',
+        text: 'Pautas para todos os días, certos días da semana, cada varios días ou cando sexa necesario. Co recordatorio de cada toma márcala como tomada, omítela ou pides que te avise outra vez en 10 minutos, e o rexistro de tomas mostra recontos e un gráfico. Pode contar o que che queda na casa, e o recordatorio avisa cando toca mercar máis. Unha vitamina ou un suplemento pode indicar o que contén un comprimido, e cada toma que marques como tomada súmao á túa nutrición. Os nomes de medicamentos saen de rexistros públicos mentres escribes e, desde Android 14, o medicamento tamén queda no teu historial médico.',
         accent: '#a3459a'
       },
       {

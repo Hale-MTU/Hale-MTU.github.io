@@ -269,7 +269,7 @@ const en: Messages = {
       },
       {
         title: 'Import what you already have',
-        text: 'Bring in Apple Health exports, FIT, GPX, KML/KMZ, TCX, and CSV files, one at a time or whole folders. A CSV can hold a scale\'s weigh-ins, a sleep app\'s nights, a blood pressure log, a spreadsheet of meals or the workouts you exported. The history you built elsewhere comes with you.',
+        text: 'Bring in Apple Health exports, FIT, GPX, KML/KMZ, TCX, and CSV files, one at a time or whole folders. A CSV can hold a scale\'s weigh-ins, a sleep app\'s nights, a blood pressure log, a spreadsheet of meals, a list of foods or the workouts you exported. The history you built elsewhere comes with you.',
         accent: '#2f6f9f'
       },
       {
@@ -284,7 +284,7 @@ const en: Messages = {
       },
       {
         title: 'Log the numbers only you know',
-        text: 'A body analysis scale\'s whole weigh-in, from weight and body fat to body water, height, blood pressure with its measurement context, mornings compared against evenings, and categories from the guideline you choose (ACC/AHA, ESH, ESC, or ISH), HRV, glucose, VO2 max, meals, drinks, foods you define once with their nutrients and log by portion, daily totals of any nutrient typed in directly, and mindfulness minutes. Quick manual entry, with reminders and home-screen widgets.',
+        text: 'A body analysis scale\'s whole weigh-in, from weight and body fat to body water, height, blood pressure with its measurement context, mornings compared against evenings, and categories from the guideline you choose (ACC/AHA, ESH, ESC, or ISH), HRV, glucose, VO2 max, meals, drinks, foods you define once with their nutrients and log by portion, daily totals of any nutrient typed in directly, a night of sleep or a nap, and mindfulness minutes. Quick manual entry, with reminders and home-screen widgets.',
         accent: '#1f9d55'
       },
       {
@@ -299,7 +299,7 @@ const en: Messages = {
       },
       {
         title: 'Medications on your schedule',
-        text: 'Schedules for every day, chosen weekdays, every few days, or as needed. A reminder at each dose lets you mark it taken, skip it, or be reminded in 10 minutes, and the dose log shows counts and a chart. A vitamin or supplement can say what one tablet holds, and each dose taken adds it to your nutrition. Medicine names come from public registers as you type, and on Android 14 and later a medication is kept in medical records too.',
+        text: 'Schedules for every day, chosen weekdays, every few days, or as needed. A reminder at each dose lets you mark it taken, skip it, or be reminded in 10 minutes, and the dose log shows counts and a chart. It can count what you have left at home, and the reminder says when to buy more. A vitamin or supplement can say what one tablet holds, and each dose taken adds it to your nutrition. Medicine names come from public registers as you type, and on Android 14 and later a medication is kept in medical records too.',
         accent: '#a3459a'
       },
       {

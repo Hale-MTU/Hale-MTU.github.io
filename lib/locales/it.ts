@@ -239,7 +239,7 @@ const it: Messages = {
       },
       {
         title: 'Importa quello che hai già',
-        text: 'Aggiungi le esportazioni di Apple Health e i file FIT, GPX, KML/KMZ, TCX e CSV, uno alla volta o per cartelle intere. Un CSV può contenere le pesate di una bilancia, le notti di un\'app per il sonno, un diario della pressione, un foglio con i tuoi pasti o gli allenamenti che hai esportato. Lo storico che hai costruito altrove ti segue.',
+        text: 'Aggiungi le esportazioni di Apple Health e i file FIT, GPX, KML/KMZ, TCX e CSV, uno alla volta o per cartelle intere. Un CSV può contenere le pesate di una bilancia, le notti di un\'app per il sonno, un diario della pressione, un foglio con i tuoi pasti, un elenco di alimenti o gli allenamenti che hai esportato. Lo storico che hai costruito altrove ti segue.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const it: Messages = {
       },
       {
         title: 'Annota i valori che conosci solo tu',
-        text: 'L\'intera pesata di una bilancia impedenziometrica, dal peso e grasso corporeo all\'acqua corporea, altezza, pressione sanguigna con il contesto della misurazione, le mattine confrontate con le sere e le categorie della linea guida che scegli (ACC/AHA, ESH, ESC o ISH), HRV, glucosio nel sangue, VO2 max, pasti, bevande, alimenti che definisci una volta con i loro nutrienti e registri per porzione, totali giornalieri di qualsiasi nutriente inseriti direttamente, e minuti di consapevolezza. Inserimento manuale rapido, con promemoria e widget per la schermata Home.',
+        text: 'L\'intera pesata di una bilancia impedenziometrica, dal peso e grasso corporeo all\'acqua corporea, altezza, pressione sanguigna con il contesto della misurazione, le mattine confrontate con le sere e le categorie della linea guida che scegli (ACC/AHA, ESH, ESC o ISH), HRV, glucosio nel sangue, VO2 max, pasti, bevande, alimenti che definisci una volta con i loro nutrienti e registri per porzione, totali giornalieri di qualsiasi nutriente inseriti direttamente, una notte di sonno o un pisolino, e minuti di consapevolezza. Inserimento manuale rapido, con promemoria e widget per la schermata Home.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const it: Messages = {
       },
       {
         title: 'Farmaci secondo il tuo programma',
-        text: 'Programmi per ogni giorno, alcuni giorni della settimana, ogni tot giorni o al bisogno. Con il promemoria di ogni dose la segni come assunta, la salti o te la fai ricordare tra 10 minuti, e il registro delle dosi mostra conteggi e un grafico. Per una vitamina o un integratore puoi indicare cosa contiene una compressa, e ogni dose assunta lo aggiunge alla tua nutrizione. Mentre scrivi, i nomi dei farmaci vengono proposti da registri pubblici e, da Android 14, un farmaco è anche nella tua cartella clinica.',
+        text: 'Programmi per ogni giorno, alcuni giorni della settimana, ogni tot giorni o al bisogno. Con il promemoria di ogni dose la segni come assunta, la salti o te la fai ricordare tra 10 minuti, e il registro delle dosi mostra conteggi e un grafico. L\'app può contare quanto ti resta in casa, e il promemoria dice quando è ora di ricomprare. Per una vitamina o un integratore puoi indicare cosa contiene una compressa, e ogni dose assunta lo aggiunge alla tua nutrizione. Mentre scrivi, i nomi dei farmaci vengono proposti da registri pubblici e, da Android 14, un farmaco è anche nella tua cartella clinica.',
         accent: '#a3459a'
       },
       {

@@ -239,7 +239,7 @@ const de: Messages = {
       },
       {
         title: 'Importiere, was du schon hast',
-        text: 'Übernimm Exporte aus Apple Health sowie FIT-, GPX-, KML/KMZ-, TCX- und CSV-Dateien, einzeln oder als ganze Ordner. Eine CSV-Datei kann die Messungen einer Waage, die Nächte einer Schlaf-App, ein Blutdruckprotokoll, eine Tabelle deiner Mahlzeiten oder exportierte Trainings enthalten. Was du anderswo gesammelt hast, kommt mit.',
+        text: 'Übernimm Exporte aus Apple Health sowie FIT-, GPX-, KML/KMZ-, TCX- und CSV-Dateien, einzeln oder als ganze Ordner. Eine CSV-Datei kann die Messungen einer Waage, die Nächte einer Schlaf-App, ein Blutdruckprotokoll, eine Tabelle deiner Mahlzeiten, eine Lebensmittelliste oder exportierte Trainings enthalten. Was du anderswo gesammelt hast, kommt mit.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const de: Messages = {
       },
       {
         title: 'Trag die Werte ein, die nur du kennst',
-        text: 'Die ganze Messung einer Körperanalysewaage, von Gewicht und Körperfett bis Körperwasser, Größe, Blutdruck mit Messumständen, einem Vergleich von morgens und abends und Kategorien nach der Leitlinie deiner Wahl (ACC/AHA, ESH, ESC oder ISH), HRV, Blutzucker, VO2 max, Mahlzeiten, Getränke, Lebensmittel, die du einmal mit ihren Nährstoffen anlegst und dann portionsweise einträgst, Tagessummen beliebiger Nährstoffe direkt eingegeben, und Achtsamkeitsminuten. Schnell von Hand eingetragen, mit Erinnerungen und Widgets für den Startbildschirm.',
+        text: 'Die ganze Messung einer Körperanalysewaage, von Gewicht und Körperfett bis Körperwasser, Größe, Blutdruck mit Messumständen, einem Vergleich von morgens und abends und Kategorien nach der Leitlinie deiner Wahl (ACC/AHA, ESH, ESC oder ISH), HRV, Blutzucker, VO2 max, Mahlzeiten, Getränke, Lebensmittel, die du einmal mit ihren Nährstoffen anlegst und dann portionsweise einträgst, Tagessummen beliebiger Nährstoffe direkt eingegeben, eine Nacht Schlaf oder ein Nickerchen, und Achtsamkeitsminuten. Schnell von Hand eingetragen, mit Erinnerungen und Widgets für den Startbildschirm.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const de: Messages = {
       },
       {
         title: 'Medikamente nach deinem Zeitplan',
-        text: 'Zeitpläne für jeden Tag, bestimmte Wochentage, alle paar Tage oder bei Bedarf. Bei der Erinnerung zu jeder Dosis markierst du sie als genommen, lässt sie aus oder wirst in 10 Minuten erneut erinnert, und das Dosisprotokoll zeigt Zahlen und ein Diagramm. Bei einem Vitamin oder Nahrungsergänzungsmittel kannst du angeben, was eine Tablette enthält, und jede genommene Dosis fügt es deiner Ernährung hinzu. Medikamentennamen kommen beim Tippen aus öffentlichen Registern, und ab Android 14 steht ein Medikament auch in deinen medizinischen Unterlagen.',
+        text: 'Zeitpläne für jeden Tag, bestimmte Wochentage, alle paar Tage oder bei Bedarf. Bei der Erinnerung zu jeder Dosis markierst du sie als genommen, lässt sie aus oder wirst in 10 Minuten erneut erinnert, und das Dosisprotokoll zeigt Zahlen und ein Diagramm. Auf Wunsch zählt die App, wie viel du noch zu Hause hast, und die Erinnerung sagt, wann es Zeit für Nachschub ist. Bei einem Vitamin oder Nahrungsergänzungsmittel kannst du angeben, was eine Tablette enthält, und jede genommene Dosis fügt es deiner Ernährung hinzu. Medikamentennamen kommen beim Tippen aus öffentlichen Registern, und ab Android 14 steht ein Medikament auch in deinen medizinischen Unterlagen.',
         accent: '#a3459a'
       },
       {

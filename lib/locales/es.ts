@@ -239,7 +239,7 @@ const es: Messages = {
       },
       {
         title: 'Importa lo que ya tienes',
-        text: 'Trae exportaciones de Apple Health, y archivos FIT, GPX, KML/KMZ, TCX y CSV, de uno en uno o por carpetas enteras. Un CSV puede traer los pesajes de una báscula, las noches de una app de sueño, un registro de presión arterial, una hoja de cálculo de comidas o los entrenamientos que exportaste. El historial que construiste en otro sitio te acompaña.',
+        text: 'Trae exportaciones de Apple Health, y archivos FIT, GPX, KML/KMZ, TCX y CSV, de uno en uno o por carpetas enteras. Un CSV puede traer los pesajes de una báscula, las noches de una app de sueño, un registro de presión arterial, una hoja de cálculo de comidas, una lista de alimentos o los entrenamientos que exportaste. El historial que construiste en otro sitio te acompaña.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const es: Messages = {
       },
       {
         title: 'Registra los números que solo tú conoces',
-        text: 'Todo el pesaje de una báscula de composición corporal, del peso y la grasa al agua corporal, altura, presión arterial con su contexto de medición, las mañanas comparadas con las noches y categorías según la guía que elijas (ACC/AHA, ESH, ESC o ISH), VFC, glucosa, VO2 máx, comidas, bebidas, alimentos que defines una vez con sus nutrientes y registras por porción, totales diarios de cualquier nutriente escritos directamente, y minutos de mindfulness. Entrada manual rápida, con recordatorios y widgets en la pantalla de inicio.',
+        text: 'Todo el pesaje de una báscula de composición corporal, del peso y la grasa al agua corporal, altura, presión arterial con su contexto de medición, las mañanas comparadas con las noches y categorías según la guía que elijas (ACC/AHA, ESH, ESC o ISH), VFC, glucosa, VO2 máx, comidas, bebidas, alimentos que defines una vez con sus nutrientes y registras por porción, totales diarios de cualquier nutriente escritos directamente, una noche de sueño o una siesta, y minutos de mindfulness. Entrada manual rápida, con recordatorios y widgets en la pantalla de inicio.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const es: Messages = {
       },
       {
         title: 'Medicamentos según tu pauta',
-        text: 'Pautas para todos los días, ciertos días de la semana, cada varios días o cuando sea necesario. Con el recordatorio de cada toma la marcas como tomada, la omites o pides que te lo recuerde en 10 minutos, y el registro de tomas muestra recuentos y un gráfico. Una vitamina o un suplemento puede indicar lo que contiene un comprimido, y cada toma que marcas como tomada lo suma a tu nutrición. Los nombres de medicamentos salen de registros públicos mientras escribes, y desde Android 14 el medicamento también queda en tu historial médico.',
+        text: 'Pautas para todos los días, ciertos días de la semana, cada varios días o cuando sea necesario. Con el recordatorio de cada toma la marcas como tomada, la omites o pides que te lo recuerde en 10 minutos, y el registro de tomas muestra recuentos y un gráfico. Puede contar lo que te queda en casa, y el recordatorio avisa cuando toca comprar más. Una vitamina o un suplemento puede indicar lo que contiene un comprimido, y cada toma que marcas como tomada lo suma a tu nutrición. Los nombres de medicamentos salen de registros públicos mientras escribes, y desde Android 14 el medicamento también queda en tu historial médico.',
         accent: '#a3459a'
       },
       {

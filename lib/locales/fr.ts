@@ -239,7 +239,7 @@ const fr: Messages = {
       },
       {
         title: 'Importez ce que vous avez déjà',
-        text: "Importez vos exports Apple Santé et vos fichiers FIT, GPX, KML/KMZ, TCX et CSV, un par un ou par dossiers entiers. Un CSV peut contenir les pesées d'une balance, les nuits d'une appli de sommeil, un relevé de tension, un tableau de vos repas ou les entraînements que vous avez exportés. L'historique que vous avez construit ailleurs vous suit.",
+        text: "Importez vos exports Apple Santé et vos fichiers FIT, GPX, KML/KMZ, TCX et CSV, un par un ou par dossiers entiers. Un CSV peut contenir les pesées d'une balance, les nuits d'une appli de sommeil, un relevé de tension, un tableau de vos repas, une liste d'aliments ou les entraînements que vous avez exportés. L'historique que vous avez construit ailleurs vous suit.",
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const fr: Messages = {
       },
       {
         title: "Notez les chiffres que personne d'autre ne connaît",
-        text: "La pesée complète d'une balance impédancemètre, du poids et de la masse grasse à l'eau corporelle, taille, tension artérielle avec son contexte de mesure, les matins comparés aux soirs et ses catégories selon les recommandations de votre choix (ACC/AHA, ESH, ESC ou ISH), VFC, glycémie, VO2 max, repas, boissons, aliments définis une fois avec leurs nutriments puis notés par portion, totaux quotidiens de n'importe quel nutriment saisis directement, et minutes de pleine conscience. Saisie manuelle rapide, avec rappels et widgets pour l'écran d'accueil.",
+        text: "La pesée complète d'une balance impédancemètre, du poids et de la masse grasse à l'eau corporelle, taille, tension artérielle avec son contexte de mesure, les matins comparés aux soirs et ses catégories selon les recommandations de votre choix (ACC/AHA, ESH, ESC ou ISH), VFC, glycémie, VO2 max, repas, boissons, aliments définis une fois avec leurs nutriments puis notés par portion, totaux quotidiens de n'importe quel nutriment saisis directement, une nuit de sommeil ou une sieste, et minutes de pleine conscience. Saisie manuelle rapide, avec rappels et widgets pour l'écran d'accueil.",
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const fr: Messages = {
       },
       {
         title: 'Vos médicaments, selon votre calendrier',
-        text: "Un calendrier quotidien, certains jours de la semaine, tous les quelques jours ou si besoin. Le rappel de chaque prise vous permet de noter la dose comme prise, de l'ignorer ou de la repousser de 10 minutes, et le journal des prises affiche des totaux et un graphique. Pour une vitamine ou un complément alimentaire, vous pouvez indiquer ce que contient un comprimé, et chaque prise l'ajoute à votre nutrition. Les noms de médicaments sont proposés à partir de registres publics pendant la saisie et, à partir d'Android 14, un médicament figure aussi dans vos dossiers médicaux.",
+        text: "Un calendrier quotidien, certains jours de la semaine, tous les quelques jours ou si besoin. Le rappel de chaque prise vous permet de noter la dose comme prise, de l'ignorer ou de la repousser de 10 minutes, et le journal des prises affiche des totaux et un graphique. L'appli peut compter ce qu'il vous reste à la maison, et le rappel vous dit quand en racheter. Pour une vitamine ou un complément alimentaire, vous pouvez indiquer ce que contient un comprimé, et chaque prise l'ajoute à votre nutrition. Les noms de médicaments sont proposés à partir de registres publics pendant la saisie et, à partir d'Android 14, un médicament figure aussi dans vos dossiers médicaux.",
         accent: '#a3459a'
       },
       {

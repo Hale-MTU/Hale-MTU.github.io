@@ -239,7 +239,7 @@ const et: Messages = {
       },
       {
         title: 'Too kaasa, mis sul juba olemas on',
-        text: 'Impordi Apple Healthi ekspordid ning FIT-, GPX-, KML/KMZ-, TCX- ja CSV-failid ükshaaval või terve kausta korraga. CSV-fail võib sisaldada kaalu mõõtmisi, unerakenduse öid, vererõhu logi, toidukordade tabelit või eksporditud treeninguid. Mujal kogunenud ajalugu tuleb sinuga kaasa.',
+        text: 'Impordi Apple Healthi ekspordid ning FIT-, GPX-, KML/KMZ-, TCX- ja CSV-failid ükshaaval või terve kausta korraga. CSV-fail võib sisaldada kaalu mõõtmisi, unerakenduse öid, vererõhu logi, toidukordade tabelit, toiduloendit või eksporditud treeninguid. Mujal kogunenud ajalugu tuleb sinuga kaasa.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const et: Messages = {
       },
       {
         title: 'Logi numbrid, mida tead ainult sina',
-        text: 'Kehaanalüüsi kaalu kogu mõõtmine, kaalust ja keharasvast kehaveeni, pikkus, vererõhk koos mõõtmisolukorra, hommikute ja õhtute võrdluse ning sinu valitud juhise järgi määratud kategooriaga (ACC/AHA, ESH, ESC või ISH), HRV, veresuhkur, VO2 max, toidukorrad, joogid, toidud, mille toitained määrad ühe korra ja mida logid portsjonite kaupa, otse sisestatud mis tahes toitaine päevased kogused ning teadveloleku minutid. Kiire käsitsi sisestus koos meeldetuletuste ja avakuva vidinatega.',
+        text: 'Kehaanalüüsi kaalu kogu mõõtmine, kaalust ja keharasvast kehaveeni, pikkus, vererõhk koos mõõtmisolukorra, hommikute ja õhtute võrdluse ning sinu valitud juhise järgi määratud kategooriaga (ACC/AHA, ESH, ESC või ISH), HRV, veresuhkur, VO2 max, toidukorrad, joogid, toidud, mille toitained määrad ühe korra ja mida logid portsjonite kaupa, otse sisestatud mis tahes toitaine päevased kogused, öö uni või uinak ning teadveloleku minutid. Kiire käsitsi sisestus koos meeldetuletuste ja avakuva vidinatega.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const et: Messages = {
       },
       {
         title: 'Ravimid sinu ajakava järgi',
-        text: 'Ajakava võib olla iga päev, kindlatel nädalapäevadel, iga paari päeva tagant või vajaduse korral. Iga annuse meeldetuletus laseb annuse võetuks märkida, vahele jätta või 10 minuti pärast uuesti meelde tuletada ning annuste logi näitab arve ja graafikut. Vitamiinile või toidulisandile saab märkida, mida üks tablett sisaldab, ja iga võetud annus lisab selle sinu toitumisse. Ravimite nimesid pakutakse kirjutamise ajal avalikest registritest ning Android 14 või uuemaga on ravim ka sinu meditsiinilistes andmetes.',
+        text: 'Ajakava võib olla iga päev, kindlatel nädalapäevadel, iga paari päeva tagant või vajaduse korral. Iga annuse meeldetuletus laseb annuse võetuks märkida, vahele jätta või 10 minuti pärast uuesti meelde tuletada ning annuste logi näitab arve ja graafikut. Rakendus oskab lugeda, kui palju sul kodus alles on, ja meeldetuletus ütleb, millal on aeg juurde osta. Vitamiinile või toidulisandile saab märkida, mida üks tablett sisaldab, ja iga võetud annus lisab selle sinu toitumisse. Ravimite nimesid pakutakse kirjutamise ajal avalikest registritest ning Android 14 või uuemaga on ravim ka sinu meditsiinilistes andmetes.',
         accent: '#a3459a'
       },
       {

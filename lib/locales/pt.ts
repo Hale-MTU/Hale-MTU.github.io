@@ -239,7 +239,7 @@ const pt: Messages = {
       },
       {
         title: 'Importe o que já tem',
-        text: 'Traga exportações do Apple Health e ficheiros FIT, GPX, KML/KMZ, TCX e CSV, um de cada vez ou pastas inteiras. Um CSV pode trazer as pesagens de uma balança, as noites de uma app de sono, um registo de pressão arterial, uma folha de refeições ou os treinos que exportou. O histórico que construiu noutro lado vem consigo.',
+        text: 'Traga exportações do Apple Health e ficheiros FIT, GPX, KML/KMZ, TCX e CSV, um de cada vez ou pastas inteiras. Um CSV pode trazer as pesagens de uma balança, as noites de uma app de sono, um registo de pressão arterial, uma folha de refeições, uma lista de alimentos ou os treinos que exportou. O histórico que construiu noutro lado vem consigo.',
         accent: '#2f6f9f'
       },
       {
@@ -254,7 +254,7 @@ const pt: Messages = {
       },
       {
         title: 'Registe os números que mais ninguém conhece',
-        text: 'A pesagem completa de uma balança de composição corporal, do peso e gordura à água corporal, altura, tensão arterial com o contexto da medição, as manhãs comparadas com as noites e categorias segundo a diretriz que escolher (ACC/AHA, ESH, ESC ou ISH), VFC, glicemia, VO2 máx., refeições, bebidas, alimentos que define uma vez com os respetivos nutrientes e regista por porção, totais diários de qualquer nutriente escritos diretamente, e minutos de atenção plena. Registo manual rápido, com lembretes e widgets no ecrã inicial.',
+        text: 'A pesagem completa de uma balança de composição corporal, do peso e gordura à água corporal, altura, tensão arterial com o contexto da medição, as manhãs comparadas com as noites e categorias segundo a diretriz que escolher (ACC/AHA, ESH, ESC ou ISH), VFC, glicemia, VO2 máx., refeições, bebidas, alimentos que define uma vez com os respetivos nutrientes e regista por porção, totais diários de qualquer nutriente escritos diretamente, uma noite de sono ou uma sesta, e minutos de atenção plena. Registo manual rápido, com lembretes e widgets no ecrã inicial.',
         accent: '#1f9d55'
       },
       {
@@ -269,7 +269,7 @@ const pt: Messages = {
       },
       {
         title: 'Medicamentos segundo o seu esquema',
-        text: 'Esquemas para todos os dias, certos dias da semana, de tantos em tantos dias ou quando necessário. Com o lembrete de cada toma, marca-a como tomada, ignora-a ou pede novo lembrete daqui a 10 minutos, e o registo de tomas mostra contagens e um gráfico. Uma vitamina ou um suplemento pode indicar o que contém um comprimido, e cada toma marcada como tomada soma-o à sua nutrição. Os nomes dos medicamentos são sugeridos a partir de registos públicos enquanto escreve e, a partir do Android 14, o medicamento fica também nos seus registos médicos.',
+        text: 'Esquemas para todos os dias, certos dias da semana, de tantos em tantos dias ou quando necessário. Com o lembrete de cada toma, marca-a como tomada, ignora-a ou pede novo lembrete daqui a 10 minutos, e o registo de tomas mostra contagens e um gráfico. Pode contar o que lhe resta em casa, e o lembrete diz quando está na altura de comprar mais. Uma vitamina ou um suplemento pode indicar o que contém um comprimido, e cada toma marcada como tomada soma-o à sua nutrição. Os nomes dos medicamentos são sugeridos a partir de registos públicos enquanto escreve e, a partir do Android 14, o medicamento fica também nos seus registos médicos.',
         accent: '#a3459a'
       },
       {
