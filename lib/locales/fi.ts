@@ -17,7 +17,7 @@ const fi: Messages = {
     appsLabel: 'Sovellukset',
     apps: {
       openvitals: { text: 'Kojelauta. Lukee Health Connect -tietueesi ja kokoaa niistä päivänäkymän; tuo, tallentaa ja kirjaa, kaikki puhelimessa.', link: 'Tietoa OpenVitalsista' },
-      openwatch: { text: 'Laitteet. Yhdistää Garmin- ja Wear OS -kellot, Xiaomi-vaa\'an sekä vakio-Bluetooth-profiileja käyttävät terveyslaitteet ja kopioi niiden tallenteet Health Connectiin.', link: 'Tietoa OpenWatchista' },
+      openwatch: { text: 'Laitteet. Yhdistää Garmin-, Wear OS- ja Huawei-kellot, Xiaomi-vaa\'an sekä vakio-Bluetooth-profiileja käyttävät terveyslaitteet ja kopioi niiden tallenteet Health Connectiin.', link: 'Tietoa OpenWatchista' },
       openbridge: { text: 'Ulospääsy. Valinnainen sovellus, joka välittää OpenVitalsin jakamat tiedot verkkopalveluihin. Varhaisessa vaiheessa.', link: 'Tietoa OpenBridgesta' }
     },
     metaTitle: 'Hale - Ilmaisia, verkottomia terveyssovelluksia Androidille',
@@ -34,13 +34,14 @@ const fi: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Kellot ja vaaka Health Connectiin',
-    metaDescription: 'OpenWatch yhdistää Garmin- ja Wear OS -kellot sekä Xiaomi-vaa\'an Bluetoothilla ja kopioi niiden tallenteet Health Connectiin. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
+    metaDescription: 'OpenWatch yhdistää Garmin-, Wear OS- ja Huawei-kellot sekä Xiaomi-vaa\'an Bluetoothilla ja kopioi niiden tallenteet Health Connectiin. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
     eyebrow: 'Kellot ja vaaka Health Connectiin',
     lede: 'OpenWatch yhdistää kellosi ja vaakasi Bluetoothilla, kopioi niiden tallenteet Health Connectiin ja hallitsee niitä. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
     devicesTitle: 'Tuetut laitteet',
     devices: [
       { title: 'Garmin-kellot', text: 'Aktiviteetit, uni ja hyvinvointi synkronoidaan Garminin omalla Bluetooth-protokollalla, lisäksi ilmoitukset, musiikin ohjaus, sää, kalenteri, herätykset ja kellon etsiminen.' },
       { title: 'Wear OS -kellot', text: 'OpenWatchin kellosovellus tallentaa sykkeen, askeleet ja kerrokset, GPS-treenit tavoitteineen, sykealueineen ja palautumismittauksineen, allasuinnit sekä yöllä sykevälivaihtelun ja Samsung-kellossa myös SpO2:n ja ihon lämpötilan. Liikeantureista se laskee juoksun dynamiikan, uinnin altaanmitat ja vedot sekä voimaharjoittelun sarjat ja toistot. Kirjaa kellossa vesi, paino tai verenpaine, mittaa syke tai HRV kertamittauksena ja synkronoi kaikki napautuksella tai aikataulun mukaan, joka yöltä arvio unesta.' },
+      { title: 'Huawein ja Honorin rannekkeet', text: 'Huawein omalla Bluetooth-protokollalla, ilman Huawein sovellusta tai tiliä: askeleet, syke, veren happipitoisuus, uni vaiheineen, sykevälivaihtelu ja treenit reitteineen synkronoidaan Health Connectiin, lisäksi puhelimen ilmoitukset ja puhelut, musiikin ohjaus, sää, kalenteri, herätykset, kellotaulut, kameran laukaisin ja puhelimen GPS treeneihin. Kokeiltu HUAWEI Band 11:llä. Uutta OpenWatch 0.10.0:ssa.' },
       { title: 'Xiaomi S400 -vaaka', text: 'Jokainen punnitus tallentuu heti Health Connectiin, oli sovellus auki tai kiinni. Kehon rasvan, rasvattoman massan ja kehon veden arvioi puhelin.' },
       { title: 'Omron-verenpainemittarit', text: 'X2+ Connect ja M2+ Connect, joita luetaan Omronin omalla protokollalla. Jokainen lukema tallentuu pulsseineen Health Connectiin pian mittauksen jälkeen, oli sovellus auki tai kiinni. Uutta OpenWatchin versiossa 0.9.0.' },
       { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' }
@@ -210,7 +211,7 @@ const fi: Messages = {
     eyebrow: 'Puettavat laitteet',
     title: 'Toimii kellosi kanssa.',
     text:
-      'Yhdistä Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka saman projektin OpenWatchiin, tai mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan virallisen sovelluksen kautta. Kaikki kulkee Health Connectiin ja OpenVitals kokoaa sen yhdeksi yksityiseksi yhteenvedoksi.',
+      'Yhdistä Garmin-, Wear OS- ja Huawei-kellot sekä Xiaomi-vaaka saman projektin OpenWatchiin, tai mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan virallisen sovelluksen kautta. Kaikki kulkee Health Connectiin ja OpenVitals kokoaa sen yhdeksi yksityiseksi yhteenvedoksi.',
     link: 'Näin synkronointi Health Connectin kanssa toimii',
     listLabel: 'Tuetut kellot ja anturit',
     points: [
@@ -249,7 +250,7 @@ const fi: Messages = {
       },
       {
         title: 'Toimii kellosi kanssa',
-        text: 'Garmin- ja Wear OS -kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili ja päivittäinen juomatavoite, yhteenveto näyttää kellon akun ja synkronointipainikkeen, tallennus voi käyttää kellon sykettä, ja Wear OS -kellolla tallennetulle juoksulle näytetään juoksun dynamiikka.',
+        text: 'Garmin-, Wear OS- ja Huawei-kellot sekä Xiaomi-vaaka synkronoituvat saman projektin OpenWatchin kautta, mikä tahansa muu puettava laite Gadgetbridgen tai valmistajan sovelluksen kautta. Kaikki päätyy Health Connectiin ja yhteen yhtenäiseen yhteenvetoon. Kun puhelimessa on OpenWatch, molemmilla sovelluksilla on yksi kehoprofiili ja päivittäinen juomatavoite, yhteenveto näyttää kellon akun ja synkronointipainikkeen, tallennus voi käyttää kellon sykettä, ja Wear OS -kellolla tallennetulle juoksulle näytetään juoksun dynamiikka.',
         accent: '#a07b00'
       },
       {

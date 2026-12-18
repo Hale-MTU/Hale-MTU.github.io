@@ -17,7 +17,7 @@ const en: Messages = {
     appsLabel: 'The apps',
     apps: {
       openvitals: { text: 'The dashboard. Reads your Health Connect records and turns them into a daily view; imports, records and logs, all on the phone.', link: 'About OpenVitals' },
-      openwatch: { text: 'The devices. Pairs Garmin and Wear OS watches, a Xiaomi scale and standard Bluetooth health devices and copies what they record into Health Connect.', link: 'About OpenWatch' },
+      openwatch: { text: 'The devices. Pairs Garmin, Wear OS and Huawei watches, a Xiaomi scale and standard Bluetooth health devices and copies what they record into Health Connect.', link: 'About OpenWatch' },
       openbridge: { text: 'The way out. An optional app that passes the data OpenVitals shares on to online services. Early stage.', link: 'About OpenBridge' }
     },
     metaTitle: 'Hale - Free, offline health apps for Android',
@@ -34,13 +34,14 @@ const en: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Watches and a scale for Health Connect',
-    metaDescription: 'OpenWatch pairs Garmin and Wear OS watches and a Xiaomi scale over Bluetooth and copies what they record into Health Connect. No account, no server, no internet permission.',
+    metaDescription: 'OpenWatch pairs Garmin, Wear OS and Huawei watches and a Xiaomi scale over Bluetooth and copies what they record into Health Connect. No account, no server, no internet permission.',
     eyebrow: 'Watches and a scale for Health Connect',
     lede: 'OpenWatch pairs your watch and your scale over Bluetooth, copies what they record into Health Connect, and manages them. No account, no server, no internet permission.',
     devicesTitle: 'The devices it works with',
     devices: [
       { title: 'Garmin watches', text: 'Activities, sleep and wellness synced over Garmin\'s own Bluetooth protocol, plus notifications, music controls, weather, calendar, alarms and find my watch.' },
       { title: 'Wear OS watches', text: 'The OpenWatch watch app records heart rate, steps and floors, workouts with GPS, a goal, heart rate zones and a recovery measurement, pool swims, and at night heart rate variability and, on a Samsung watch, SpO2 and skin temperature. It works out a run\'s dynamics, a swim\'s lengths and strokes, and a strength workout\'s sets and repetitions from its motion sensors. Log water, weight or blood pressure on the wrist, measure heart rate or HRV on the spot, and sync it all on a tap or a schedule, with an estimated sleep session each night.' },
+      { title: 'Huawei and Honor bands', text: 'Over Huawei\'s own Bluetooth protocol, with no Huawei app or account: steps, heart rate, blood oxygen, sleep with its stages, HRV and workouts with their route synced to Health Connect, plus the phone\'s notifications and calls, music controls, weather, calendar, alarms, watch faces, a camera shutter and the phone\'s GPS for workouts. Tried on a HUAWEI Band 11. New in OpenWatch 0.10.0.' },
       { title: 'Xiaomi S400 scale', text: 'Every weigh-in saved to Health Connect as it happens, with the app open or closed. Body fat, lean mass and body water are estimated on the phone.' },
       { title: 'Omron blood pressure monitors', text: 'The X2+ Connect and M2+ Connect, read over Omron\'s own protocol. Each reading is saved to Health Connect with its pulse soon after you take it, with the app open or closed. New in OpenWatch 0.9.0.' },
       { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. New in OpenWatch 0.5.0.' }
@@ -240,7 +241,7 @@ const en: Messages = {
     eyebrow: 'Wearables',
     title: 'Works with your watch.',
     text:
-      "Pair Garmin and Wear OS watches and the Xiaomi scale in OpenWatch, from the same project, or connect any other wearable through Gadgetbridge or your vendor's official app. Everything flows into Health Connect, and OpenVitals brings it all together into one private dashboard.",
+      "Pair Garmin, Wear OS and Huawei watches and the Xiaomi scale in OpenWatch, from the same project, or connect any other wearable through Gadgetbridge or your vendor's official app. Everything flows into Health Connect, and OpenVitals brings it all together into one private dashboard.",
     link: 'How Health Connect syncing works',
     listLabel: 'Watch and sensor support',
     points: [
@@ -279,7 +280,7 @@ const en: Messages = {
       },
       {
         title: 'Works with your watch',
-        text: "Garmin and Wear OS watches and the Xiaomi scale sync through OpenWatch, from the same project; any other wearable through Gadgetbridge or your vendor's app. Everything lands in Health Connect and in one unified dashboard. With OpenWatch on the phone, the two apps keep one body profile and the daily water goal, the dashboard shows your watch's battery with a sync button, a recording can use the watch's heart rate, and a run recorded on a Wear OS watch shows its running dynamics.",
+        text: "Garmin, Wear OS and Huawei watches and the Xiaomi scale sync through OpenWatch, from the same project; any other wearable through Gadgetbridge or your vendor's app. Everything lands in Health Connect and in one unified dashboard. With OpenWatch on the phone, the two apps keep one body profile and the daily water goal, the dashboard shows your watch's battery with a sync button, a recording can use the watch's heart rate, and a run recorded on a Wear OS watch shows its running dynamics.",
         accent: '#a07b00'
       },
       {

@@ -17,7 +17,7 @@ const fr: Messages = {
     appsLabel: 'Les applis',
     apps: {
       openvitals: { text: 'Le tableau de bord. Lit vos enregistrements Health Connect et en fait une vue quotidienne ; importe, enregistre et consigne, tout sur le téléphone.', link: 'À propos d\'OpenVitals' },
-      openwatch: { text: 'Les appareils. Appaire les montres Garmin et Wear OS, une balance Xiaomi et des appareils de santé Bluetooth standard et copie leurs enregistrements dans Santé Connect.', link: 'À propos d\'OpenWatch' },
+      openwatch: { text: 'Les appareils. Appaire les montres Garmin, Wear OS et Huawei, une balance Xiaomi et des appareils de santé Bluetooth standard et copie leurs enregistrements dans Santé Connect.', link: 'À propos d\'OpenWatch' },
       openbridge: { text: 'La sortie. Une appli facultative qui transmet les données partagées par OpenVitals à des services en ligne. À un stade précoce.', link: 'À propos d\'OpenBridge' }
     },
     metaTitle: 'Hale - Des applis santé gratuites et hors ligne pour Android',
@@ -34,13 +34,14 @@ const fr: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Des montres et une balance pour Health Connect',
-    metaDescription: 'OpenWatch appaire les montres Garmin et Wear OS et une balance Xiaomi en Bluetooth et copie leurs enregistrements dans Health Connect. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
+    metaDescription: 'OpenWatch appaire les montres Garmin, Wear OS et Huawei et une balance Xiaomi en Bluetooth et copie leurs enregistrements dans Health Connect. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
     eyebrow: 'Des montres et une balance pour Health Connect',
     lede: 'OpenWatch appaire votre montre et votre balance en Bluetooth, copie leurs enregistrements dans Health Connect et les gère. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
     devicesTitle: 'Les appareils pris en charge',
     devices: [
       { title: 'Montres Garmin', text: 'Activités, sommeil et bien-être synchronisés avec le protocole Bluetooth de Garmin, plus les notifications, le contrôle de la musique, la météo, l\'agenda, les alarmes et la recherche de la montre.' },
       { title: 'Montres Wear OS', text: 'L\'appli OpenWatch pour la montre enregistre la fréquence cardiaque, les pas et les étages, les entraînements avec GPS, objectif, zones de fréquence cardiaque et mesure de la récupération cardiaque, la natation en piscine et, la nuit, la variabilité de la fréquence cardiaque et, sur une montre Samsung, la SpO2 et la température cutanée. À partir de ses capteurs de mouvement, elle calcule la dynamique d\'une course, les longueurs et les mouvements de bras d\'une séance de natation, ainsi que les séries et les répétitions d\'une séance de musculation. Saisissez au poignet l\'eau bue, le poids ou la tension artérielle, mesurez ponctuellement le pouls ou la VFC et synchronisez le tout d\'une touche ou selon un horaire, avec chaque nuit une estimation du sommeil.' },
+      { title: 'Bracelets Huawei et Honor', text: 'Via le protocole Bluetooth propre à Huawei, sans app ni compte Huawei : pas, fréquence cardiaque, oxygène sanguin, sommeil avec ses phases, VFC et entraînements avec leur itinéraire synchronisés avec Santé Connect, ainsi que les notifications et appels du téléphone, les commandes musicales, la météo, l\'agenda, les alarmes, les cadrans, un déclencheur photo et le GPS du téléphone pour les entraînements. Testé avec un HUAWEI Band 11. Nouveau dans OpenWatch 0.10.0.' },
       { title: 'Balance Xiaomi S400', text: 'Chaque pesée est enregistrée dans Health Connect aussitôt, appli ouverte ou fermée. La masse grasse, la masse maigre et l\'eau corporelle sont estimées sur le téléphone.' },
       { title: 'Tensiomètres Omron', text: 'Le X2+ Connect et le M2+ Connect, lus par le protocole propre à Omron. Chaque mesure est enregistrée dans Santé Connect avec son pouls peu après la prise, appli ouverte ou fermée. Nouveau dans OpenWatch 0.9.0.' },
       { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' }
@@ -210,7 +211,7 @@ const fr: Messages = {
     eyebrow: 'Objets connectés',
     title: 'Fonctionne avec votre montre.',
     text:
-      "Associez les montres Garmin et Wear OS et la balance Xiaomi dans OpenWatch, du même projet, ou n'importe quel autre objet connecté via Gadgetbridge ou l'application officielle de son fabricant. Tout arrive dans Santé Connect, et OpenVitals rassemble le tout dans un seul tableau de bord privé.",
+      "Associez les montres Garmin, Wear OS et Huawei et la balance Xiaomi dans OpenWatch, du même projet, ou n'importe quel autre objet connecté via Gadgetbridge ou l'application officielle de son fabricant. Tout arrive dans Santé Connect, et OpenVitals rassemble le tout dans un seul tableau de bord privé.",
     link: 'Comment fonctionne la synchronisation avec Santé Connect',
     listLabel: 'Montres et capteurs compatibles',
     points: [

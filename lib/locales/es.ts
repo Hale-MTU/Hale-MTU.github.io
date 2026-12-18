@@ -17,7 +17,7 @@ const es: Messages = {
     appsLabel: 'Las apps',
     apps: {
       openvitals: { text: 'El panel. Lee tus registros de Health Connect y los convierte en una vista diaria; importa, registra y anota, todo en el teléfono.', link: 'Sobre OpenVitals' },
-      openwatch: { text: 'Los dispositivos. Empareja relojes Garmin y Wear OS, una báscula Xiaomi y dispositivos de salud con Bluetooth estándar y copia lo que registran en Health Connect.', link: 'Sobre OpenWatch' },
+      openwatch: { text: 'Los dispositivos. Empareja relojes Garmin, Wear OS y Huawei, una báscula Xiaomi y dispositivos de salud con Bluetooth estándar y copia lo que registran en Health Connect.', link: 'Sobre OpenWatch' },
       openbridge: { text: 'La salida. Una app opcional que pasa los datos que OpenVitals comparte a servicios en línea. En fase inicial.', link: 'Sobre OpenBridge' }
     },
     metaTitle: 'Hale - Apps de salud gratuitas y sin conexión para Android',
@@ -34,13 +34,14 @@ const es: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Relojes y una báscula para Health Connect',
-    metaDescription: 'OpenWatch empareja relojes Garmin y Wear OS y una báscula Xiaomi por Bluetooth y copia lo que registran en Health Connect. Sin cuenta, sin servidor, sin permiso de internet.',
+    metaDescription: 'OpenWatch empareja relojes Garmin, Wear OS y Huawei y una báscula Xiaomi por Bluetooth y copia lo que registran en Health Connect. Sin cuenta, sin servidor, sin permiso de internet.',
     eyebrow: 'Relojes y una báscula para Health Connect',
     lede: 'OpenWatch empareja tu reloj y tu báscula por Bluetooth, copia lo que registran en Health Connect y los gestiona. Sin cuenta, sin servidor, sin permiso de internet.',
     devicesTitle: 'Los dispositivos compatibles',
     devices: [
       { title: 'Relojes Garmin', text: 'Actividades, sueño y bienestar sincronizados con el propio protocolo Bluetooth de Garmin, además de notificaciones, control de música, tiempo, calendario, alarmas y buscar el reloj.' },
       { title: 'Relojes Wear OS', text: 'La app de OpenWatch para el reloj registra el pulso, los pasos y los pisos, entrenamientos con GPS, un objetivo, zonas de frecuencia cardiaca y una medición de la recuperación cardiaca, natación en piscina y, por la noche, la variabilidad de la frecuencia cardiaca y, en un reloj Samsung, SpO2 y temperatura de la piel. Con sus sensores de movimiento calcula la dinámica de una carrera, los largos y las brazadas de una sesión de natación, y las series y repeticiones de un entrenamiento de fuerza. Registra agua, peso o presión arterial desde la muñeca, mide al momento el pulso o la VFC y sincronízalo todo con un toque o de forma programada, con una estimación del sueño cada noche.' },
+      { title: 'Pulseras Huawei y Honor', text: 'Con el protocolo Bluetooth propio de Huawei, sin app ni cuenta de Huawei: pasos, frecuencia cardiaca, oxígeno en sangre, sueño con sus fases, VFC y entrenamientos con su ruta sincronizados con Health Connect, además de las notificaciones y llamadas del teléfono, controles de música, el tiempo, el calendario, alarmas, esferas, un disparador de cámara y el GPS del teléfono para los entrenamientos. Probado con una HUAWEI Band 11. Nuevo en OpenWatch 0.10.0.' },
       { title: 'Báscula Xiaomi S400', text: 'Cada pesaje se guarda en Health Connect al momento, con la app abierta o cerrada. La grasa corporal, la masa magra y el agua corporal se estiman en el teléfono.' },
       { title: 'Tensiómetros Omron', text: 'El X2+ Connect y el M2+ Connect, leídos con el protocolo propio de Omron. Cada lectura se guarda en Health Connect con su pulso poco después de tomarla, con la app abierta o cerrada. Novedad en OpenWatch 0.9.0.' },
       { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardiaca, básculas, tensiómetros y glucómetros compatibles con los perfiles de salud estándar de Bluetooth: sus lecturas van a Health Connect. Novedad en OpenWatch 0.5.0.' }
@@ -210,7 +211,7 @@ const es: Messages = {
     eyebrow: 'Wearables',
     title: 'Funciona con tu reloj.',
     text:
-      'Empareja relojes Garmin y Wear OS y la báscula Xiaomi en OpenWatch, del mismo proyecto, o conecta cualquier otro wearable a través de Gadgetbridge o la app oficial del fabricante. Todo fluye a Health Connect, y OpenVitals lo reúne en un solo panel privado.',
+      'Empareja relojes Garmin, Wear OS y Huawei y la báscula Xiaomi en OpenWatch, del mismo proyecto, o conecta cualquier otro wearable a través de Gadgetbridge o la app oficial del fabricante. Todo fluye a Health Connect, y OpenVitals lo reúne en un solo panel privado.',
     link: 'Cómo funciona la sincronización con Health Connect',
     listLabel: 'Compatibilidad con relojes y sensores',
     points: [
@@ -249,7 +250,7 @@ const es: Messages = {
       },
       {
         title: 'Funciona con tu reloj',
-        text: 'Los relojes Garmin y Wear OS y la báscula Xiaomi sincronizan a través de OpenWatch, del mismo proyecto; cualquier otro wearable, a través de Gadgetbridge o la app del fabricante. Todo llega a Health Connect y a un panel unificado. Con OpenWatch en el teléfono, las dos apps comparten un perfil corporal y el objetivo diario de agua, el panel muestra la batería de tu reloj con un botón para sincronizar, una grabación puede usar la frecuencia cardiaca del reloj y una carrera grabada en un reloj Wear OS muestra su dinámica de carrera.',
+        text: 'Los relojes Garmin, Wear OS y Huawei y la báscula Xiaomi sincronizan a través de OpenWatch, del mismo proyecto; cualquier otro wearable, a través de Gadgetbridge o la app del fabricante. Todo llega a Health Connect y a un panel unificado. Con OpenWatch en el teléfono, las dos apps comparten un perfil corporal y el objetivo diario de agua, el panel muestra la batería de tu reloj con un botón para sincronizar, una grabación puede usar la frecuencia cardiaca del reloj y una carrera grabada en un reloj Wear OS muestra su dinámica de carrera.',
         accent: '#a07b00'
       },
       {

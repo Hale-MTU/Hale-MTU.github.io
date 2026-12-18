@@ -17,7 +17,7 @@ const zh: Messages = {
     appsLabel: '应用',
     apps: {
       openvitals: { text: '仪表板。读取你的 Health Connect 记录并整理成每日视图；导入、记录和手动录入，全部在手机上完成。', link: '关于 OpenVitals' },
-      openwatch: { text: '设备。配对 Garmin 和 Wear OS 手表、小米体重秤以及标准蓝牙健康设备，并把它们的记录写入 Health Connect。', link: '关于 OpenWatch' },
+      openwatch: { text: '设备。配对 Garmin、Wear OS 和华为手表、小米体重秤以及标准蓝牙健康设备，并把它们的记录写入 Health Connect。', link: '关于 OpenWatch' },
       openbridge: { text: '对外的桥。一个可选应用，把 OpenVitals 共享的数据传给在线服务。尚处早期。', link: '关于 OpenBridge' }
     },
     metaTitle: 'Hale - 面向 Android 的免费离线健康应用',
@@ -34,13 +34,14 @@ const zh: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - 为 Health Connect 连接手表和体重秤',
-    metaDescription: 'OpenWatch 通过蓝牙配对 Garmin 和 Wear OS 手表以及小米体重秤，并把它们的记录写入 Health Connect。无需账户、无需服务器、没有联网权限。',
+    metaDescription: 'OpenWatch 通过蓝牙配对 Garmin、Wear OS 和华为手表以及小米体重秤，并把它们的记录写入 Health Connect。无需账户、无需服务器、没有联网权限。',
     eyebrow: '为 Health Connect 连接手表和体重秤',
     lede: 'OpenWatch 通过蓝牙配对你的手表和体重秤，把它们的记录写入 Health Connect，并管理这些设备。无需账户、无需服务器、没有联网权限。',
     devicesTitle: '支持的设备',
     devices: [
       { title: 'Garmin 手表', text: '通过 Garmin 自己的蓝牙协议同步活动、睡眠和健康数据，还支持通知、音乐控制、天气、日历、闹钟和查找手表。' },
       { title: 'Wear OS 手表', text: 'OpenWatch 手表应用记录心率、步数和爬楼层数，以及带 GPS、目标、心率区间和心率恢复测量的锻炼，还有泳池游泳，夜间记录心率变异性，在三星手表上还记录 SpO2 和皮肤温度。它通过运动传感器计算跑步动态、游泳的趟数和划水次数，以及力量训练的组数和每组次数。可在手腕上记录饮水、体重或血压，立即测量心率或 HRV，并一键或按计划同步所有数据，每晚估算睡眠。' },
+      { title: '华为和荣耀手环', text: '通过华为自己的蓝牙协议连接，无需华为应用或账号：步数、心率、血氧、含分期的睡眠、心率变异性以及带路线的锻炼同步到 Health Connect，另有手机通知和来电、音乐控制、天气、日历、闹钟、表盘、相机快门以及锻炼用的手机 GPS。已在 HUAWEI Band 11 上测试。OpenWatch 0.10.0 新增。' },
       { title: '小米 S400 体重秤', text: '每次称重都会立即写入 Health Connect，无论应用是否打开。体脂、去脂体重和身体水分由手机估算。' },
       { title: 'Omron 血压计', text: '支持 X2+ Connect 和 M2+ Connect，通过 Omron 自有协议读取。测量后不久，每次读数会连同脉搏写入 Health Connect，无论应用是否打开。OpenWatch 0.9.0 新增支持。' },
       { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。OpenWatch 0.5.0 新增支持。' }
@@ -210,7 +211,7 @@ const zh: Messages = {
     eyebrow: '可穿戴设备',
     title: '与你的手表配合使用。',
     text:
-      '在同一项目的 OpenWatch 中配对 Garmin 和 Wear OS 手表以及小米体重秤，或通过 Gadgetbridge 或厂商官方应用连接任何其他可穿戴设备。所有数据汇入 Health Connect，再由 OpenVitals 汇总到一个私密的概览中。',
+      '在同一项目的 OpenWatch 中配对 Garmin、Wear OS 和华为手表以及小米体重秤，或通过 Gadgetbridge 或厂商官方应用连接任何其他可穿戴设备。所有数据汇入 Health Connect，再由 OpenVitals 汇总到一个私密的概览中。',
     link: '了解 Health Connect 同步的原理',
     listLabel: '手表和传感器支持',
     points: [
@@ -249,7 +250,7 @@ const zh: Messages = {
       },
       {
         title: '与你的手表配合使用',
-        text: 'Garmin 和 Wear OS 手表以及小米体重秤通过同一项目的 OpenWatch 同步；其他可穿戴设备则通过 Gadgetbridge 或厂商应用同步。所有数据都汇入 Health Connect 和同一个概览。手机上装有 OpenWatch 时，两个应用共用一份身体档案和每日饮水目标，概览显示手表电量和同步按钮，记录时还能使用手表的心率，在 Wear OS 手表上记录的跑步还会显示跑步动态。',
+        text: 'Garmin、Wear OS 和华为手表以及小米体重秤通过同一项目的 OpenWatch 同步；其他可穿戴设备则通过 Gadgetbridge 或厂商应用同步。所有数据都汇入 Health Connect 和同一个概览。手机上装有 OpenWatch 时，两个应用共用一份身体档案和每日饮水目标，概览显示手表电量和同步按钮，记录时还能使用手表的心率，在 Wear OS 手表上记录的跑步还会显示跑步动态。',
         accent: '#a07b00'
       },
       {

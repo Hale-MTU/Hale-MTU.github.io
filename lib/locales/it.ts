@@ -17,7 +17,7 @@ const it: Messages = {
     appsLabel: 'Le app',
     apps: {
       openvitals: { text: 'Il cruscotto. Legge i tuoi record di Health Connect e li trasforma in una vista giornaliera; importa, registra e annota, tutto sul telefono.', link: 'Informazioni su OpenVitals' },
-      openwatch: { text: 'I dispositivi. Associa orologi Garmin e Wear OS, una bilancia Xiaomi e dispositivi per la salute con Bluetooth standard e copia ciò che registrano in Health Connect.', link: 'Informazioni su OpenWatch' },
+      openwatch: { text: 'I dispositivi. Associa orologi Garmin, Wear OS e Huawei, una bilancia Xiaomi e dispositivi per la salute con Bluetooth standard e copia ciò che registrano in Health Connect.', link: 'Informazioni su OpenWatch' },
       openbridge: { text: 'La via d\'uscita. Un\'app facoltativa che passa i dati condivisi da OpenVitals a servizi online. In fase iniziale.', link: 'Informazioni su OpenBridge' }
     },
     metaTitle: 'Hale - App per la salute gratuite e offline per Android',
@@ -34,13 +34,14 @@ const it: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Orologi e una bilancia per Health Connect',
-    metaDescription: 'OpenWatch associa orologi Garmin e Wear OS e una bilancia Xiaomi via Bluetooth e copia ciò che registrano in Health Connect. Senza account, senza server, senza permesso di accesso a internet.',
+    metaDescription: 'OpenWatch associa orologi Garmin, Wear OS e Huawei e una bilancia Xiaomi via Bluetooth e copia ciò che registrano in Health Connect. Senza account, senza server, senza permesso di accesso a internet.',
     eyebrow: 'Orologi e una bilancia per Health Connect',
     lede: 'OpenWatch associa il tuo orologio e la tua bilancia via Bluetooth, copia ciò che registrano in Health Connect e li gestisce. Senza account, senza server, senza permesso di accesso a internet.',
     devicesTitle: 'I dispositivi supportati',
     devices: [
       { title: 'Orologi Garmin', text: 'Attività, sonno e benessere sincronizzati con il protocollo Bluetooth di Garmin, oltre a notifiche, controllo della musica, meteo, calendario, sveglie e trova orologio.' },
       { title: 'Orologi Wear OS', text: 'L\'app OpenWatch per l\'orologio registra battito, passi e piani, allenamenti con GPS, un obiettivo, zone di frequenza cardiaca e una misurazione del recupero cardiaco, nuotate in piscina e, di notte, la variabilità della frequenza cardiaca e, su un orologio Samsung, SpO2 e temperatura cutanea. Dai sensori di movimento calcola la dinamica di una corsa, le vasche e le bracciate di una nuotata, e le serie e le ripetizioni di un allenamento di forza. Registra dal polso acqua, peso o pressione sanguigna, misura all\'istante battito o HRV e sincronizza tutto con un tocco o secondo una pianificazione, con una stima del sonno ogni notte.' },
+      { title: 'Braccialetti Huawei e Honor', text: 'Con il protocollo Bluetooth di Huawei, senza app né account Huawei: passi, frequenza cardiaca, ossigeno nel sangue, sonno con le fasi, HRV e allenamenti con il percorso sincronizzati con Health Connect, più notifiche e chiamate del telefono, controlli della musica, meteo, calendario, sveglie, quadranti, uno scatto remoto della fotocamera e il GPS del telefono per gli allenamenti. Provato con una HUAWEI Band 11. Novità di OpenWatch 0.10.0.' },
       { title: 'Bilancia Xiaomi S400', text: 'Ogni pesata viene salvata subito in Health Connect, con l\'app aperta o chiusa. Massa grassa, massa magra e acqua corporea sono stimate sul telefono.' },
       { title: 'Misuratori di pressione Omron', text: 'X2+ Connect e M2+ Connect, letti con il protocollo proprio di Omron. Ogni lettura viene salvata in Health Connect con il suo battito poco dopo la misurazione, con l\'app aperta o chiusa. Novità di OpenWatch 0.9.0.' },
       { title: 'Dispositivi Bluetooth standard', text: 'Fasce cardio, bilance, misuratori di pressione e glucometri compatibili con i profili standard Bluetooth per la salute: le loro letture vanno in Health Connect. Novità di OpenWatch 0.5.0.' }
@@ -210,7 +211,7 @@ const it: Messages = {
     eyebrow: 'Dispositivi indossabili',
     title: 'Funziona con il tuo orologio.',
     text:
-      "Abbina orologi Garmin e Wear OS e la bilancia Xiaomi in OpenWatch, dello stesso progetto, o collega qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app ufficiale del produttore. Tutto confluisce in Health Connect e OpenVitals lo riunisce in un'unica dashboard privata.",
+      "Abbina orologi Garmin, Wear OS e Huawei e la bilancia Xiaomi in OpenWatch, dello stesso progetto, o collega qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app ufficiale del produttore. Tutto confluisce in Health Connect e OpenVitals lo riunisce in un'unica dashboard privata.",
     link: 'Come funziona la sincronizzazione con Health Connect',
     listLabel: 'Orologi e sensori supportati',
     points: [
@@ -249,7 +250,7 @@ const it: Messages = {
       },
       {
         title: 'Funziona con il tuo orologio',
-        text: "Gli orologi Garmin e Wear OS e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo e l'obiettivo giornaliero d'acqua, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare, una registrazione può usare il battito dell'orologio e una corsa registrata su un orologio Wear OS mostra la sua dinamica di corsa.",
+        text: "Gli orologi Garmin, Wear OS e Huawei e la bilancia Xiaomi si sincronizzano tramite OpenWatch, dello stesso progetto; qualsiasi altro dispositivo indossabile tramite Gadgetbridge o l'app del produttore. Tutto arriva in Health Connect e in un'unica dashboard. Con OpenWatch sul telefono, le due app condividono un solo profilo corporeo e l'obiettivo giornaliero d'acqua, la dashboard mostra la batteria del tuo orologio con un pulsante per sincronizzare, una registrazione può usare il battito dell'orologio e una corsa registrata su un orologio Wear OS mostra la sua dinamica di corsa.",
         accent: '#a07b00'
       },
       {

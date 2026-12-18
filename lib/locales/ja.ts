@@ -17,7 +17,7 @@ const ja: Messages = {
     appsLabel: 'アプリ',
     apps: {
       openvitals: { text: 'ダッシュボード。Health Connectの記録を読み取って日々の表示にまとめ、インポート・記録・入力をすべてスマートフォン上で行います。', link: 'OpenVitalsについて' },
-      openwatch: { text: 'デバイス。GarminやWear OSの時計、Xiaomiの体重計、標準Bluetooth対応のヘルスケア機器とペアリングし、記録をHealth Connectに書き込みます。', link: 'OpenWatchについて' },
+      openwatch: { text: 'デバイス。Garmin、Wear OS、Huaweiの時計、Xiaomiの体重計、標準Bluetooth対応のヘルスケア機器とペアリングし、記録をHealth Connectに書き込みます。', link: 'OpenWatchについて' },
       openbridge: { text: '外への橋。OpenVitalsが共有したデータをオンラインサービスへ渡す任意のアプリです。開発初期段階です。', link: 'OpenBridgeについて' }
     },
     metaTitle: 'Hale - Android向けの無料・オフラインの健康アプリ',
@@ -34,13 +34,14 @@ const ja: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Health Connectのための時計と体重計',
-    metaDescription: 'OpenWatchはGarminやWear OSの時計、Xiaomiの体重計とBluetoothでペアリングし、記録をHealth Connectに書き込みます。アカウントもサーバーもインターネット権限も不要です。',
+    metaDescription: 'OpenWatchはGarmin、Wear OS、Huaweiの時計、Xiaomiの体重計とBluetoothでペアリングし、記録をHealth Connectに書き込みます。アカウントもサーバーもインターネット権限も不要です。',
     eyebrow: 'Health Connectのための時計と体重計',
     lede: 'OpenWatchは時計と体重計をBluetoothでペアリングし、記録をHealth Connectに書き込み、デバイスを管理します。アカウントもサーバーもインターネット権限も不要です。',
     devicesTitle: '対応デバイス',
     devices: [
       { title: 'Garminの時計', text: 'アクティビティ、睡眠、ウェルネスをGarmin独自のBluetoothプロトコルで同期。通知、音楽操作、天気、カレンダー、アラーム、時計を探す機能にも対応します。' },
       { title: 'Wear OSの時計', text: 'OpenWatchの時計アプリが心拍数、歩数、上った階数、GPS 付きのワークアウトとその目標、心拍ゾーン、心拍回復、プールスイムを記録し、夜間は心拍変動を、Samsung の時計では SpO2 と皮膚温度も測定します。モーションセンサーから、ランニングダイナミクス、スイムのレングス数とストローク数、筋力トレーニングのセット数と各セットの回数を算出します。手首で水分、体重、血圧を記録し、心拍数や HRV をスポット測定して、すべてをタップまたはスケジュールで同期できます。毎晩の睡眠も推定します。' },
+      { title: 'Huawei・Honorのバンド', text: 'Huawei独自のBluetoothプロトコルで接続し、Huaweiのアプリやアカウントは不要です。歩数、心拍数、血中酸素、ステージ付きの睡眠、HRV、ルート付きのワークアウトをHealth Connectに同期し、スマートフォンの通知と着信、音楽の操作、天気、カレンダー、アラーム、文字盤、カメラのシャッター、ワークアウト用のスマートフォンのGPSにも対応します。HUAWEI Band 11で確認済み。OpenWatch 0.10.0の新機能です。' },
       { title: 'Xiaomi S400体重計', text: '計測のたびにすぐHealth Connectへ保存され、アプリが開いていても閉じていても動きます。体脂肪、除脂肪量、体水分はスマートフォンで推定します。' },
       { title: 'Omron血圧計', text: 'X2+ ConnectとM2+ Connectに対応し、Omron独自のプロトコルで読み取ります。測定値は測定後まもなく脈拍とともにHealth Connectへ保存され、アプリが開いていても閉じていても動きます。OpenWatch 0.9.0の新機能です。' },
       { title: '標準Bluetoothデバイス', text: '標準のBluetoothヘルスケアプロファイルに対応した心拍ベルト、体重計、血圧計、血糖測定器。測定値はHealth Connectに送られます。OpenWatch 0.5.0の新機能です。' }

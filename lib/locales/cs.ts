@@ -17,7 +17,7 @@ const cs: Messages = {
     appsLabel: 'Aplikace',
     apps: {
       openvitals: { text: 'Přehled. Čte vaše záznamy z Health Connect a převádí je na denní přehled; importuje, zaznamenává a eviduje, vše v telefonu.', link: 'O aplikaci OpenVitals' },
-      openwatch: { text: 'Zařízení. Páruje hodinky Garmin a Wear OS, váhu Xiaomi a standardní zdravotní přístroje s Bluetooth a kopíruje, co zaznamenají, do Health Connect.', link: 'O aplikaci OpenWatch' },
+      openwatch: { text: 'Zařízení. Páruje hodinky Garmin, Wear OS a Huawei, váhu Xiaomi a standardní zdravotní přístroje s Bluetooth a kopíruje, co zaznamenají, do Health Connect.', link: 'O aplikaci OpenWatch' },
       openbridge: { text: 'Cesta ven. Volitelná aplikace, která předává data sdílená aplikací OpenVitals online službám. V rané fázi.', link: 'O aplikaci OpenBridge' }
     },
     metaTitle: 'Hale - Bezplatné offline zdravotní aplikace pro Android',
@@ -34,13 +34,14 @@ const cs: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Hodinky a váha pro Health Connect',
-    metaDescription: 'OpenWatch páruje hodinky Garmin a Wear OS a váhu Xiaomi přes Bluetooth a kopíruje, co zaznamenají, do Health Connect. Bez účtu, bez serveru, bez oprávnění k internetu.',
+    metaDescription: 'OpenWatch páruje hodinky Garmin, Wear OS a Huawei a váhu Xiaomi přes Bluetooth a kopíruje, co zaznamenají, do Health Connect. Bez účtu, bez serveru, bez oprávnění k internetu.',
     eyebrow: 'Hodinky a váha pro Health Connect',
     lede: 'OpenWatch páruje vaše hodinky a váhu přes Bluetooth, kopíruje jejich záznamy do Health Connect a spravuje je. Bez účtu, bez serveru, bez oprávnění k internetu.',
     devicesTitle: 'Podporovaná zařízení',
     devices: [
       { title: 'Hodinky Garmin', text: 'Aktivity, spánek a wellness synchronizované vlastním protokolem Garmin přes Bluetooth, k tomu oznámení, ovládání hudby, počasí, kalendář, budíky a hledání hodinek.' },
       { title: 'Hodinky Wear OS', text: 'Aplikace OpenWatch v hodinkách zaznamenává tep, kroky a patra, tréninky s GPS, cílem, tepovými zónami a měřením zotavení tepu, plavání v bazénu a v noci variabilitu srdeční frekvence a na hodinkách Samsung i SpO2 a teplotu kůže. Z pohybových senzorů vypočítá dynamiku běhu, u plavání délky a záběry a u silového tréninku série a opakování. Na zápěstí zapíšete vodu, hmotnost nebo krevní tlak, jednorázově změříte tep nebo HRV a vše synchronizujete klepnutím nebo podle plánu, každou noc s odhadem spánku.' },
+      { title: 'Náramky Huawei a Honor', text: 'Přes vlastní protokol Bluetooth od Huawei, bez aplikace a účtu Huawei: kroky, tep, okysličení krve, spánek s fázemi, HRV a tréninky s trasou se synchronizují do Health Connect, k tomu oznámení a hovory telefonu, ovládání hudby, počasí, kalendář, budíky, ciferníky, spoušť fotoaparátu a GPS telefonu pro tréninky. Vyzkoušeno s HUAWEI Band 11. Novinka v OpenWatch 0.10.0.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
       { title: 'Tlakoměry Omron', text: 'X2+ Connect a M2+ Connect, čtené vlastním protokolem Omronu. Každé měření se i s pulzem uloží do Health Connect krátce po pořízení, ať je aplikace otevřená, nebo zavřená. Novinka v OpenWatch 0.9.0.' },
       { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' }
@@ -210,7 +211,7 @@ const cs: Messages = {
     eyebrow: 'Nositelná zařízení',
     title: 'Funguje s vašimi hodinkami.',
     text:
-      'Spárujte hodinky Garmin a Wear OS a váhu Xiaomi v OpenWatch ze stejného projektu, nebo připojte jakékoli jiné nositelné zařízení přes Gadgetbridge či oficiální aplikaci výrobce. Vše putuje do Health Connect a OpenVitals to spojí do jednoho soukromého přehledu.',
+      'Spárujte hodinky Garmin, Wear OS a Huawei a váhu Xiaomi v OpenWatch ze stejného projektu, nebo připojte jakékoli jiné nositelné zařízení přes Gadgetbridge či oficiální aplikaci výrobce. Vše putuje do Health Connect a OpenVitals to spojí do jednoho soukromého přehledu.',
     link: 'Jak funguje synchronizace s Health Connect',
     listLabel: 'Podpora hodinek a senzorů',
     points: [
