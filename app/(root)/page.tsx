@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   icons: {
     icon: '/images/hale-mark.png',
     apple: '/images/hale-mark.png'
+  },
+  verification: {
+    google: '8kcOo8RYlkZmtLqoGMetkJ_gi9eoODlBOQv63HVMmvw'
   }
 }
 
