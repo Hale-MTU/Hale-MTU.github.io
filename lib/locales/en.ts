@@ -44,7 +44,8 @@ const en: Messages = {
       { title: 'Huawei and Honor bands', text: 'Over Huawei\'s own Bluetooth protocol, with no Huawei app or account: steps, heart rate, blood oxygen, sleep with its stages, HRV and workouts with their route synced to Health Connect, plus the phone\'s notifications and calls, music controls, weather, calendar, alarms, watch faces, a camera shutter and the phone\'s GPS for workouts. Tried on a HUAWEI Band 11. New in OpenWatch 0.10.0.' },
       { title: 'Xiaomi S400 scale', text: 'Every weigh-in saved to Health Connect as it happens, with the app open or closed. Body fat, lean mass and body water are estimated on the phone.' },
       { title: 'Omron blood pressure monitors', text: 'The X2+ Connect and M2+ Connect, read over Omron\'s own protocol. Each reading is saved to Health Connect with its pulse soon after you take it, with the app open or closed. New in OpenWatch 0.9.0.' },
-      { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. New in OpenWatch 0.5.0.' }
+      { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. New in OpenWatch 0.5.0.' },
+      { title: 'AirPods and Beats, through LibrePods', text: 'The heart rate AirPods Pro 3 measure, which LibrePods writes to Health Connect, read back as a live heart rate for a workout you record in OpenVitals. OpenWatch opens no link to the earbuds and writes nothing. New in OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Where your data goes',
     privacy: [

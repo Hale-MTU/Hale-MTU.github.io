@@ -44,7 +44,8 @@ const cs: Messages = {
       { title: 'Náramky Huawei a Honor', text: 'Přes vlastní protokol Bluetooth od Huawei, bez aplikace a účtu Huawei: kroky, tep, okysličení krve, spánek s fázemi, HRV a tréninky s trasou se synchronizují do Health Connect, k tomu oznámení a hovory telefonu, ovládání hudby, počasí, kalendář, budíky, ciferníky, spoušť fotoaparátu a GPS telefonu pro tréninky. Vyzkoušeno s HUAWEI Band 11. Novinka v OpenWatch 0.10.0.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
       { title: 'Tlakoměry Omron', text: 'X2+ Connect a M2+ Connect, čtené vlastním protokolem Omronu. Každé měření se i s pulzem uloží do Health Connect krátce po pořízení, ať je aplikace otevřená, nebo zavřená. Novinka v OpenWatch 0.9.0.' },
-      { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' }
+      { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' },
+      { title: 'AirPods a Beats přes LibrePods', text: 'Tep, který AirPods Pro 3 měří a LibrePods zapisuje do Health Connect, se čte zpět jako živý tep pro trénink zaznamenávaný v OpenVitals. OpenWatch se ke sluchátkům nepřipojuje a nic nezapisuje. Novinka v OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Kam jdou vaše data',
     privacy: [

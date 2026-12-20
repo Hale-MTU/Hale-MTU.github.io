@@ -44,7 +44,8 @@ const fi: Messages = {
       { title: 'Huawein ja Honorin rannekkeet', text: 'Huawein omalla Bluetooth-protokollalla, ilman Huawein sovellusta tai tiliä: askeleet, syke, veren happipitoisuus, uni vaiheineen, sykevälivaihtelu ja treenit reitteineen synkronoidaan Health Connectiin, lisäksi puhelimen ilmoitukset ja puhelut, musiikin ohjaus, sää, kalenteri, herätykset, kellotaulut, kameran laukaisin ja puhelimen GPS treeneihin. Kokeiltu HUAWEI Band 11:llä. Uutta OpenWatch 0.10.0:ssa.' },
       { title: 'Xiaomi S400 -vaaka', text: 'Jokainen punnitus tallentuu heti Health Connectiin, oli sovellus auki tai kiinni. Kehon rasvan, rasvattoman massan ja kehon veden arvioi puhelin.' },
       { title: 'Omron-verenpainemittarit', text: 'X2+ Connect ja M2+ Connect, joita luetaan Omronin omalla protokollalla. Jokainen lukema tallentuu pulsseineen Health Connectiin pian mittauksen jälkeen, oli sovellus auki tai kiinni. Uutta OpenWatchin versiossa 0.9.0.' },
-      { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' }
+      { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' },
+      { title: 'AirPods ja Beats LibrePodsin kautta', text: 'AirPods Pro 3:n mittaama syke, jonka LibrePods kirjoittaa Health Connectiin, luetaan takaisin reaaliaikaisena sykkeenä harjoitukselle, jonka tallennat OpenVitalsissa. OpenWatch ei yhdisty kuulokkeisiin eikä kirjoita mitään. Uutta OpenWatchin versiossa 0.11.0.' }
     ],
     privacyTitle: 'Minne tietosi menevät',
     privacy: [

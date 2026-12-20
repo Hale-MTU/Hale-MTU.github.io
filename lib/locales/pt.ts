@@ -44,7 +44,8 @@ const pt: Messages = {
       { title: 'Pulseiras Huawei e Honor', text: 'Com o protocolo Bluetooth próprio da Huawei, sem app nem conta Huawei: passos, frequência cardíaca, oxigénio no sangue, sono com as fases, VFC e treinos com a rota sincronizados com o Health Connect, além das notificações e chamadas do telemóvel, controlos de música, o tempo, o calendário, alarmes, mostradores, um disparador da câmara e o GPS do telemóvel para os treinos. Testado com uma HUAWEI Band 11. Novo no OpenWatch 0.10.0.' },
       { title: 'Balança Xiaomi S400', text: 'Cada pesagem é guardada no Health Connect de imediato, com a app aberta ou fechada. A gordura corporal, a massa magra e a água corporal são estimadas no telemóvel.' },
       { title: 'Medidores de tensão arterial Omron', text: 'O X2+ Connect e o M2+ Connect, lidos pelo protocolo próprio da Omron. Cada leitura é guardada no Health Connect com a pulsação pouco depois de a fazer, com a app aberta ou fechada. Novidade no OpenWatch 0.9.0.' },
-      { title: 'Dispositivos Bluetooth padrão', text: 'Cintas de frequência cardíaca, balanças, medidores de tensão arterial e glucómetros compatíveis com os perfis de saúde padrão do Bluetooth: as suas leituras vão para o Health Connect. Novidade no OpenWatch 0.5.0.' }
+      { title: 'Dispositivos Bluetooth padrão', text: 'Cintas de frequência cardíaca, balanças, medidores de tensão arterial e glucómetros compatíveis com os perfis de saúde padrão do Bluetooth: as suas leituras vão para o Health Connect. Novidade no OpenWatch 0.5.0.' },
+      { title: 'AirPods e Beats, através do LibrePods', text: 'A frequência cardíaca que uns AirPods Pro 3 medem e que o LibrePods escreve no Health Connect, lida de volta como frequência cardíaca em direto para um treino que grave no OpenVitals. O OpenWatch não se liga aos auriculares nem escreve nada. Novidade no OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Para onde vão os seus dados',
     privacy: [

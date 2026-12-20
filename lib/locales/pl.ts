@@ -44,7 +44,8 @@ const pl: Messages = {
       { title: 'Opaski Huawei i Honor', text: 'Przez własny protokół Bluetooth Huawei, bez aplikacji i konta Huawei: kroki, tętno, natlenienie krwi, sen z fazami, HRV i treningi z trasą synchronizowane z Health Connect, a do tego powiadomienia i połączenia telefonu, sterowanie muzyką, pogoda, kalendarz, alarmy, tarcze, spust aparatu i GPS telefonu dla treningów. Sprawdzone na HUAWEI Band 11. Nowość w OpenWatch 0.10.0.' },
       { title: 'Waga Xiaomi S400', text: 'Każde ważenie trafia od razu do Health Connect, przy otwartej lub zamkniętej aplikacji. Tkankę tłuszczową, beztłuszczową masę ciała i wodę szacuje telefon.' },
       { title: 'Ciśnieniomierze Omron', text: 'X2+ Connect i M2+ Connect, odczytywane własnym protokołem Omron. Każdy odczyt trafia do Health Connect razem z pulsem wkrótce po jego wykonaniu, przy otwartej lub zamkniętej aplikacji. Nowość w OpenWatch 0.9.0.' },
-      { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Nowość w OpenWatch 0.5.0.' }
+      { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Nowość w OpenWatch 0.5.0.' },
+      { title: 'AirPods i Beats przez LibrePods', text: 'Tętno mierzone przez AirPods Pro 3, które LibrePods zapisuje w Health Connect, odczytywane z powrotem jako tętno na żywo dla treningu nagrywanego w OpenVitals. OpenWatch nie łączy się ze słuchawkami i niczego nie zapisuje. Nowość w OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Dokąd trafiają Twoje dane',
     privacy: [

@@ -44,7 +44,8 @@ const et: Messages = {
       { title: 'Huawei ja Honori käevõrud', text: 'Huawei enda Bluetoothi protokolli kaudu, ilma Huawei rakenduse ja kontota: sammud, pulss, vere hapnikusisaldus, uni koos faasidega, pulsi varieeruvus ja treeningud koos marsruudiga sünkroonitakse Health Connecti, lisaks telefoni teavitused ja kõned, muusika juhtimine, ilm, kalender, äratused, sihverplaadid, kaamera päästik ja telefoni GPS treeningute jaoks. Proovitud HUAWEI Band 11-ga. Uus OpenWatch 0.10.0-s.' },
       { title: 'Xiaomi S400 kaal', text: 'Iga kaalumine salvestub kohe Health Connecti, olgu rakendus avatud või suletud. Keharasva, rasvavaba massi ja kehavett hindab telefon.' },
       { title: 'Omroni vererõhumõõtjad', text: 'X2+ Connect ja M2+ Connect, mida loetakse Omroni enda protokolli kaudu. Iga näit salvestub koos pulsiga Health Connecti varsti pärast mõõtmist, olgu rakendus avatud või suletud. Uus OpenWatchi versioonis 0.9.0.' },
-      { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Uus OpenWatchi versioonis 0.5.0.' }
+      { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Uus OpenWatchi versioonis 0.5.0.' },
+      { title: 'AirPods ja Beats LibrePodsi kaudu', text: 'Pulss, mida AirPods Pro 3 mõõdavad ja LibrePods Health Connecti kirjutab, loetakse tagasi reaalajas pulsina treeningule, mida OpenVitalsis salvestad. OpenWatch ei ühendu kõrvaklappidega ega kirjuta midagi. Uus OpenWatchi versioonis 0.11.0.' }
     ],
     privacyTitle: 'Kuhu sinu andmed lähevad',
     privacy: [

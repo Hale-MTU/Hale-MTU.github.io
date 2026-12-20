@@ -44,7 +44,8 @@ const fr: Messages = {
       { title: 'Bracelets Huawei et Honor', text: 'Via le protocole Bluetooth propre à Huawei, sans app ni compte Huawei : pas, fréquence cardiaque, oxygène sanguin, sommeil avec ses phases, VFC et entraînements avec leur itinéraire synchronisés avec Santé Connect, ainsi que les notifications et appels du téléphone, les commandes musicales, la météo, l\'agenda, les alarmes, les cadrans, un déclencheur photo et le GPS du téléphone pour les entraînements. Testé avec un HUAWEI Band 11. Nouveau dans OpenWatch 0.10.0.' },
       { title: 'Balance Xiaomi S400', text: 'Chaque pesée est enregistrée dans Health Connect aussitôt, appli ouverte ou fermée. La masse grasse, la masse maigre et l\'eau corporelle sont estimées sur le téléphone.' },
       { title: 'Tensiomètres Omron', text: 'Le X2+ Connect et le M2+ Connect, lus par le protocole propre à Omron. Chaque mesure est enregistrée dans Santé Connect avec son pouls peu après la prise, appli ouverte ou fermée. Nouveau dans OpenWatch 0.9.0.' },
-      { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' }
+      { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' },
+      { title: 'AirPods et Beats, via LibrePods', text: 'La fréquence cardiaque que mesurent des AirPods Pro 3 et que LibrePods écrit dans Santé Connect, relue comme fréquence cardiaque en direct pour un entraînement que vous enregistrez dans OpenVitals. OpenWatch ne se connecte pas aux écouteurs et n\'écrit rien. Nouveau dans OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Où vont vos données',
     privacy: [

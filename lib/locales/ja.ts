@@ -44,7 +44,8 @@ const ja: Messages = {
       { title: 'Huawei・Honorのバンド', text: 'Huawei独自のBluetoothプロトコルで接続し、Huaweiのアプリやアカウントは不要です。歩数、心拍数、血中酸素、ステージ付きの睡眠、HRV、ルート付きのワークアウトをHealth Connectに同期し、スマートフォンの通知と着信、音楽の操作、天気、カレンダー、アラーム、文字盤、カメラのシャッター、ワークアウト用のスマートフォンのGPSにも対応します。HUAWEI Band 11で確認済み。OpenWatch 0.10.0の新機能です。' },
       { title: 'Xiaomi S400体重計', text: '計測のたびにすぐHealth Connectへ保存され、アプリが開いていても閉じていても動きます。体脂肪、除脂肪量、体水分はスマートフォンで推定します。' },
       { title: 'Omron血圧計', text: 'X2+ ConnectとM2+ Connectに対応し、Omron独自のプロトコルで読み取ります。測定値は測定後まもなく脈拍とともにHealth Connectへ保存され、アプリが開いていても閉じていても動きます。OpenWatch 0.9.0の新機能です。' },
-      { title: '標準Bluetoothデバイス', text: '標準のBluetoothヘルスケアプロファイルに対応した心拍ベルト、体重計、血圧計、血糖測定器。測定値はHealth Connectに送られます。OpenWatch 0.5.0の新機能です。' }
+      { title: '標準Bluetoothデバイス', text: '標準のBluetoothヘルスケアプロファイルに対応した心拍ベルト、体重計、血圧計、血糖測定器。測定値はHealth Connectに送られます。OpenWatch 0.5.0の新機能です。' },
+      { title: 'LibrePods経由のAirPodsとBeats', text: 'AirPods Pro 3が測定し、LibrePodsがHealth Connectに書き込む心拍数を、OpenVitalsで記録するワークアウトのリアルタイム心拍数として読み戻します。OpenWatchはイヤホンに接続せず、何も書き込みません。OpenWatch 0.11.0の新機能です。' }
     ],
     privacyTitle: 'データの行き先',
     privacy: [

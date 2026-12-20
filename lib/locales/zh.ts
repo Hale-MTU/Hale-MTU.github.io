@@ -44,7 +44,8 @@ const zh: Messages = {
       { title: '华为和荣耀手环', text: '通过华为自己的蓝牙协议连接，无需华为应用或账号：步数、心率、血氧、含分期的睡眠、心率变异性以及带路线的锻炼同步到 Health Connect，另有手机通知和来电、音乐控制、天气、日历、闹钟、表盘、相机快门以及锻炼用的手机 GPS。已在 HUAWEI Band 11 上测试。OpenWatch 0.10.0 新增。' },
       { title: '小米 S400 体重秤', text: '每次称重都会立即写入 Health Connect，无论应用是否打开。体脂、去脂体重和身体水分由手机估算。' },
       { title: 'Omron 血压计', text: '支持 X2+ Connect 和 M2+ Connect，通过 Omron 自有协议读取。测量后不久，每次读数会连同脉搏写入 Health Connect，无论应用是否打开。OpenWatch 0.9.0 新增支持。' },
-      { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。OpenWatch 0.5.0 新增支持。' }
+      { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。OpenWatch 0.5.0 新增支持。' },
+      { title: '通过 LibrePods 连接 AirPods 和 Beats', text: 'AirPods Pro 3 测得、由 LibrePods 写入 Health Connect 的心率，会读回作为你在 OpenVitals 中记录锻炼时的实时心率。OpenWatch 不连接耳机，也不写入任何数据。OpenWatch 0.11.0 新增支持。' }
     ],
     privacyTitle: '你的数据去向',
     privacy: [

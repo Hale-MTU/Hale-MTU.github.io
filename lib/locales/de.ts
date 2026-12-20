@@ -44,7 +44,8 @@ const de: Messages = {
       { title: 'Huawei- und Honor-Armbänder', text: 'Über Huaweis eigenes Bluetooth-Protokoll, ohne Huawei-App oder -Konto: Schritte, Herzfrequenz, Blutsauerstoff, Schlaf mit Phasen, HRV und Trainings mit Route werden mit Health Connect synchronisiert, dazu Benachrichtigungen und Anrufe des Telefons, Musiksteuerung, Wetter, Kalender, Wecker, Zifferblätter, ein Kamera-Auslöser und das Telefon-GPS für Trainings. Getestet mit einem HUAWEI Band 11. Neu in OpenWatch 0.10.0.' },
       { title: 'Xiaomi-Waage S400', text: 'Jede Wägung landet sofort in Health Connect, ob die App offen ist oder nicht. Körperfett, Magermasse und Körperwasser schätzt das Telefon.' },
       { title: 'Omron-Blutdruckmessgeräte', text: 'X2+ Connect und M2+ Connect, über Omrons eigenes Protokoll gelesen. Jede Messung landet mit ihrem Puls kurz nach dem Messen in Health Connect, ob die App offen ist oder nicht. Neu in OpenWatch 0.9.0.' },
-      { title: 'Standard-Bluetooth-Geräte', text: 'Herzfrequenzgurte, Waagen, Blutdruck- und Blutzuckermessgeräte, die die Standard-Gesundheitsprofile von Bluetooth beherrschen: ihre Messwerte landen in Health Connect. Neu in OpenWatch 0.5.0.' }
+      { title: 'Standard-Bluetooth-Geräte', text: 'Herzfrequenzgurte, Waagen, Blutdruck- und Blutzuckermessgeräte, die die Standard-Gesundheitsprofile von Bluetooth beherrschen: ihre Messwerte landen in Health Connect. Neu in OpenWatch 0.5.0.' },
+      { title: 'AirPods und Beats über LibrePods', text: 'Die Herzfrequenz, die AirPods Pro 3 messen und LibrePods in Health Connect schreibt, wird als Live-Herzfrequenz für ein Training zurückgelesen, das du in OpenVitals aufzeichnest. OpenWatch verbindet sich nicht mit den Ohrhörern und schreibt nichts. Neu in OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Wohin deine Daten gehen',
     privacy: [
