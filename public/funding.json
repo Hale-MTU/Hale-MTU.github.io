@@ -1,0 +1,127 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "Hale MTÜ",
+    "email": "hello@hale.ngo",
+    "description": "Hale MTÜ is an Estonian non-profit association that publishes free, open-source health apps. The apps have no accounts, ads, analytics or cloud: health data stays on the user's device unless they choose to share it. The association's finances are published openly at github.com/Hale-MTU/finances.",
+    "webpageUrl": {
+      "url": "https://hale.ngo/en/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "openvitals",
+      "name": "OpenVitals",
+      "description": "A privacy-first health dashboard that reads Health Connect records and shows them locally, with no account or cloud; the Android app does not request the INTERNET permission. It covers activity, sleep, heart, vitals, body and nutrition, with manual logging, Apple Health and FIT/GPX imports, GPS activity recording, cycle tracking, PDF health reports and workout plans. Translated into 14 languages and distributed through Google Play, F-Droid and GitHub. On Google Play it is installed on over 1,600 devices (December 2026, up from 460 in September) with around 240 daily active users; F-Droid and GitHub installs are not tracked. Funding goes to maintenance and releases (dependency updates, Health Connect API changes, F-Droid builds), more automated tests on the import and recording paths, and an iOS version built on Apple HealthKit with the same local-first design. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
+      "webpageUrl": {
+        "url": "https://hale.ngo/en/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Hale-MTU/OpenVitals",
+        "wellKnown": "https://github.com/Hale-MTU/OpenVitals/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "health",
+        "privacy",
+        "android",
+        "ios",
+        "health-connect",
+        "healthkit",
+        "local-first",
+        "fitness"
+      ]
+    },
+    {
+      "guid": "openbridge",
+      "name": "OpenBridge",
+      "description": "An optional companion app that passes OpenVitals data to services the user chooses. Funding goes to opt-in sync with self-hosted fitness platforms (Endurain, FitTrackee, Wanderer), so people can share workouts without handing their data to a commercial cloud. Early stage. Funding also covers its maintenance, releases and automated tests.",
+      "webpageUrl": {
+        "url": "https://hale.ngo/en/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Hale-MTU/OpenBridge",
+        "wellKnown": "https://github.com/Hale-MTU/OpenBridge/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "health",
+        "privacy",
+        "android",
+        "self-hosted",
+        "interoperability",
+        "fitness"
+      ]
+    },
+    {
+      "guid": "openwatch",
+      "name": "OpenWatch",
+      "description": "Connects Garmin, Wear OS and Huawei watches, a Xiaomi scale and standard Bluetooth health devices, and copies their data into Health Connect, without the vendors' cloud accounts. Funding goes to maintenance and releases, keeping device support working as vendors change their protocols, and automated tests for device sync and data import. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
+      "webpageUrl": {
+        "url": "https://hale.ngo/en/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/Hale-MTU/OpenWatch",
+        "wellKnown": "https://github.com/Hale-MTU/OpenWatch/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "health",
+        "privacy",
+        "android",
+        "wear-os",
+        "bluetooth",
+        "wearables"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "description": "Bank transfer to Hale MTÜ (Estonia, EUR account). Details provided on request."
+      },
+      {
+        "guid": "liberapay",
+        "type": "payment-provider",
+        "address": "https://liberapay.com/hale.mtu/donate"
+      }
+    ],
+    "plans": [
+      {
+        "guid": "development-2027",
+        "status": "active",
+        "name": "Development 2027",
+        "description": "One year of part-time development across OpenVitals, OpenWatch and OpenBridge: OpenVitals for iOS, opt-in sync with self-hosted fitness platforms through OpenBridge, maintenance and releases for all three apps, and more test automation.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank-transfer"
+        ]
+      },
+      {
+        "guid": "donations",
+        "status": "active",
+        "name": "Donations",
+        "description": "Recurring or one-off donations of any amount.",
+        "amount": 0,
+        "currency": "EUR",
+        "frequency": "monthly",
+        "channels": [
+          "liberapay"
+        ]
+      }
+    ]
+  }
+}
