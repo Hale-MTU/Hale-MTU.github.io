@@ -17,8 +17,8 @@ const cs: Messages = {
     appsLabel: 'Aplikace',
     apps: {
       openvitals: { text: 'Přehled. Čte vaše záznamy z Health Connect a převádí je na denní přehled; importuje, zaznamenává a eviduje, vše v telefonu.', link: 'O aplikaci OpenVitals' },
-      openwatch: { text: 'Zařízení. Páruje hodinky Garmin, Wear OS a Huawei, váhu Xiaomi a standardní zdravotní přístroje s Bluetooth a kopíruje, co zaznamenají, do Health Connect.', link: 'O aplikaci OpenWatch' },
-      openbridge: { text: 'Cesta ven. Volitelná aplikace, která předává data sdílená aplikací OpenVitals online službám. V rané fázi.', link: 'O aplikaci OpenBridge' }
+      openwatch: { text: 'Zařízení. Páruje hodinky Garmin, Wear OS a Huawei, váhu Xiaomi, tlakoměry Omron a standardní zdravotní přístroje s Bluetooth a kopíruje, co zaznamenají, do Health Connect.', link: 'O aplikaci OpenWatch' },
+      openbridge: { text: 'Cesta ven. Volitelná aplikace, která předává data sdílená aplikací OpenVitals online službám. Stahuje také offline mapy pro OpenVitals. V rané fázi.', link: 'O aplikaci OpenBridge' }
     },
     metaTitle: 'Hale - Bezplatné offline zdravotní aplikace pro Android',
     metaDescription: 'Hale MTÜ je neziskový spolek, který stojí za aplikacemi OpenVitals, OpenWatch a OpenBridge: bezplatné zdravotní aplikace pro Android s otevřeným zdrojovým kódem, bez účtů, reklam a cloudu.',
@@ -34,7 +34,7 @@ const cs: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Hodinky a váha pro Health Connect',
-    metaDescription: 'OpenWatch páruje hodinky Garmin, Wear OS a Huawei a váhu Xiaomi přes Bluetooth a kopíruje, co zaznamenají, do Health Connect. Bez účtu, bez serveru, bez oprávnění k internetu.',
+    metaDescription: 'OpenWatch páruje hodinky Garmin, Wear OS a Huawei, váhu Xiaomi a tlakoměry Omron přes Bluetooth a kopíruje, co zaznamenají, do Health Connect. Bez účtu, bez serveru, bez oprávnění k internetu.',
     eyebrow: 'Hodinky a váha pro Health Connect',
     lede: 'OpenWatch páruje vaše hodinky a váhu přes Bluetooth, kopíruje jejich záznamy do Health Connect a spravuje je. Bez účtu, bez serveru, bez oprávnění k internetu.',
     devicesTitle: 'Podporovaná zařízení',
@@ -59,7 +59,7 @@ const cs: Messages = {
     metaTitle: 'OpenBridge - Předávání dat z OpenVitals online službám',
     metaDescription: 'OpenBridge je volitelná aplikace pro Android, která čte data sdílená aplikací OpenVitals a může je předávat online službám. V rané fázi.',
     eyebrow: 'Volitelná, v rané fázi',
-    lede: 'OpenVitals se k internetu nikdy nepřipojí. OpenBridge je samostatná aplikace, která to umí: čte jen to, co OpenVitals dovolíte sdílet, a může to předat online službám.',
+    lede: 'OpenVitals se k internetu nikdy nepřipojí. OpenBridge je samostatná aplikace, která to umí: čte jen to, co OpenVitals dovolíte sdílet, a může to předat online službám. Stahuje také offline mapy pro OpenVitals.',
     stepsTitle: 'Jak získává data',
     steps: [
       'V nastavení OpenVitals zapněte sdílení s jinými aplikacemi. Ve výchozím stavu je vypnuté.',
@@ -67,7 +67,7 @@ const cs: Messages = {
       'Načtěte jednu skupinu nebo všechny: denní souhrny za poslední týden, vzorky za poslední den, záznamy aktivit a trasy za poslední měsíc.'
     ],
     statusTitle: 'Kde to stojí',
-    statusText: 'Zatím není připojena žádná online služba a rozhraní pro sdílení je zatím jen v testovacích sestaveních OpenVitals. Vývoj můžete sledovat na GitHubu.'
+    statusText: 'Zatím není připojena žádná online služba. OpenBridge zatím zobrazuje data sdílená aplikací OpenVitals (od verze OpenVitals 2.18.0) a stahuje pro ni offline mapy a výškové dlaždice (od verze 2.22.3). Vývoj můžete sledovat na GitHubu.'
   },
   websitePrivacy: {
     metaDescription: 'Co hale.ngo shromažďuje při vaší návštěvě: statistiky bez cookies, cookie s jazykem a záznamy hostingu.',
@@ -392,6 +392,7 @@ const cs: Messages = {
     text: 'Vyberte si zdroj, který odpovídá tomu, jak aktualizujete aplikace v Androidu. OpenVitals je k dispozici i jako podepsaná vydání pro ty, kdo raději stahují přímo od projektu.',
     moreLabel: 'Další zdroje k instalaci',
     guide: 'Návod k instalaci',
+    haleFdroid: 'Repozitář F-Droid od Hale',
     cards: [
       {
         title: 'Google Play',

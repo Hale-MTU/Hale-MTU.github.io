@@ -17,8 +17,8 @@ const fr: Messages = {
     appsLabel: 'Les applis',
     apps: {
       openvitals: { text: 'Le tableau de bord. Lit vos enregistrements Health Connect et en fait une vue quotidienne ; importe, enregistre et consigne, tout sur le téléphone.', link: 'À propos d\'OpenVitals' },
-      openwatch: { text: 'Les appareils. Appaire les montres Garmin, Wear OS et Huawei, une balance Xiaomi et des appareils de santé Bluetooth standard et copie leurs enregistrements dans Santé Connect.', link: 'À propos d\'OpenWatch' },
-      openbridge: { text: 'La sortie. Une appli facultative qui transmet les données partagées par OpenVitals à des services en ligne. À un stade précoce.', link: 'À propos d\'OpenBridge' }
+      openwatch: { text: 'Les appareils. Appaire les montres Garmin, Wear OS et Huawei, une balance Xiaomi, des tensiomètres Omron et des appareils de santé Bluetooth standard et copie leurs enregistrements dans Santé Connect.', link: 'À propos d\'OpenWatch' },
+      openbridge: { text: 'La sortie. Une appli facultative qui transmet les données partagées par OpenVitals à des services en ligne. Elle télécharge aussi des cartes hors ligne pour OpenVitals. À un stade précoce.', link: 'À propos d\'OpenBridge' }
     },
     metaTitle: 'Hale - Des applis santé gratuites et hors ligne pour Android',
     metaDescription: 'Hale MTÜ est l\'association à but non lucratif derrière OpenVitals, OpenWatch et OpenBridge : des applis santé libres et gratuites pour Android, sans compte, sans publicité et sans cloud.',
@@ -34,7 +34,7 @@ const fr: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Des montres et une balance pour Health Connect',
-    metaDescription: 'OpenWatch appaire les montres Garmin, Wear OS et Huawei et une balance Xiaomi en Bluetooth et copie leurs enregistrements dans Health Connect. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
+    metaDescription: 'OpenWatch appaire les montres Garmin, Wear OS et Huawei, une balance Xiaomi et des tensiomètres Omron en Bluetooth et copie leurs enregistrements dans Health Connect. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
     eyebrow: 'Des montres et une balance pour Health Connect',
     lede: 'OpenWatch appaire votre montre et votre balance en Bluetooth, copie leurs enregistrements dans Health Connect et les gère. Sans compte, sans serveur, sans autorisation d\'accès à internet.',
     devicesTitle: 'Les appareils pris en charge',
@@ -59,7 +59,7 @@ const fr: Messages = {
     metaTitle: 'OpenBridge - Transmettre les données OpenVitals à des services en ligne',
     metaDescription: 'OpenBridge est une appli Android facultative qui lit les données partagées par OpenVitals et peut les transmettre à des services en ligne. À un stade précoce.',
     eyebrow: 'Facultative, à un stade précoce',
-    lede: 'OpenVitals ne se connecte jamais à internet. OpenBridge est l\'appli séparée qui le peut : elle ne lit que ce que vous laissez OpenVitals partager et peut le transmettre à des services en ligne.',
+    lede: 'OpenVitals ne se connecte jamais à internet. OpenBridge est l\'appli séparée qui le peut : elle ne lit que ce que vous laissez OpenVitals partager et peut le transmettre à des services en ligne. Elle télécharge aussi des cartes hors ligne pour OpenVitals.',
     stepsTitle: 'Comment elle obtient les données',
     steps: [
       'Dans les réglages d\'OpenVitals, activez le partage avec d\'autres applis. Il est désactivé au départ.',
@@ -67,7 +67,7 @@ const fr: Messages = {
       'Lisez un groupe ou tous : les totaux quotidiens de la dernière semaine, les mesures du dernier jour, les séances et parcours du dernier mois.'
     ],
     statusTitle: 'Où elle en est',
-    statusText: 'Aucun service en ligne n\'est encore connecté, et l\'API de partage n\'existe pour l\'instant que dans les versions de test d\'OpenVitals. Suivez le travail sur GitHub.'
+    statusText: 'Aucun service en ligne n\'est encore connecté. Pour l\'instant, OpenBridge affiche les données partagées par OpenVitals (à partir d\'OpenVitals 2.18.0) et télécharge des cartes hors ligne et des tuiles d\'altitude pour OpenVitals (à partir de la version 2.22.3). Suivez le travail sur GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Ce que hale.ngo collecte lors de votre visite : statistiques sans cookies, cookie de langue et journaux d\'hébergement.',
@@ -392,6 +392,7 @@ const fr: Messages = {
     text: "Choisissez la source Android qui correspond à votre façon de mettre à jour vos applications. OpenVitals est aussi proposé en versions signées pour qui préfère télécharger directement depuis le projet.",
     moreLabel: "Plus de ressources d'installation",
     guide: "Guide d'installation",
+    haleFdroid: 'Dépôt F-Droid de Hale',
     cards: [
       {
         title: 'Google Play',

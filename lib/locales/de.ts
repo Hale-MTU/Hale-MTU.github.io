@@ -17,8 +17,8 @@ const de: Messages = {
     appsLabel: 'Die Apps',
     apps: {
       openvitals: { text: 'Das Dashboard. Liest deine Health-Connect-Einträge und macht daraus eine Tagesansicht; importiert, zeichnet auf und protokolliert, alles auf dem Telefon.', link: 'Über OpenVitals' },
-      openwatch: { text: 'Die Geräte. Koppelt Garmin-, Wear-OS- und Huawei-Uhren, eine Xiaomi-Waage und Gesundheitsgeräte mit Standard-Bluetooth-Profil und kopiert ihre Aufzeichnungen nach Health Connect.', link: 'Über OpenWatch' },
-      openbridge: { text: 'Der Weg nach draußen. Eine optionale App, die von OpenVitals freigegebene Daten an Online-Dienste weitergibt. In früher Phase.', link: 'Über OpenBridge' }
+      openwatch: { text: 'Die Geräte. Koppelt Garmin-, Wear-OS- und Huawei-Uhren, eine Xiaomi-Waage, Omron-Blutdruckmessgeräte und Gesundheitsgeräte mit Standard-Bluetooth-Profil und kopiert ihre Aufzeichnungen nach Health Connect.', link: 'Über OpenWatch' },
+      openbridge: { text: 'Der Weg nach draußen. Eine optionale App, die von OpenVitals freigegebene Daten an Online-Dienste weitergibt. Sie lädt auch Offline-Karten für OpenVitals herunter. In früher Phase.', link: 'Über OpenBridge' }
     },
     metaTitle: 'Hale - Kostenlose Offline-Gesundheits-Apps für Android',
     metaDescription: 'Hale MTÜ ist der gemeinnützige Verein hinter OpenVitals, OpenWatch und OpenBridge: kostenlose Open-Source-Gesundheits-Apps für Android, ohne Konten, Werbung oder Cloud.',
@@ -34,7 +34,7 @@ const de: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Uhren und eine Waage für Health Connect',
-    metaDescription: 'OpenWatch koppelt Garmin-, Wear-OS- und Huawei-Uhren und eine Xiaomi-Waage per Bluetooth und kopiert ihre Aufzeichnungen nach Health Connect. Ohne Konto, ohne Server, ohne Internetberechtigung.',
+    metaDescription: 'OpenWatch koppelt Garmin-, Wear-OS- und Huawei-Uhren, eine Xiaomi-Waage und Omron-Blutdruckmessgeräte per Bluetooth und kopiert ihre Aufzeichnungen nach Health Connect. Ohne Konto, ohne Server, ohne Internetberechtigung.',
     eyebrow: 'Uhren und eine Waage für Health Connect',
     lede: 'OpenWatch koppelt deine Uhr und deine Waage per Bluetooth, kopiert ihre Aufzeichnungen nach Health Connect und verwaltet sie. Ohne Konto, ohne Server, ohne Internetberechtigung.',
     devicesTitle: 'Die unterstützten Geräte',
@@ -59,7 +59,7 @@ const de: Messages = {
     metaTitle: 'OpenBridge - OpenVitals-Daten an Online-Dienste weitergeben',
     metaDescription: 'OpenBridge ist eine optionale Android-App, die von OpenVitals freigegebene Daten liest und an Online-Dienste weitergeben kann. In früher Phase.',
     eyebrow: 'Optional, in früher Phase',
-    lede: 'OpenVitals geht nie ins Internet. OpenBridge ist die separate App, die es kann: Sie liest nur, was du OpenVitals freigeben lässt, und kann es an Online-Dienste weitergeben.',
+    lede: 'OpenVitals geht nie ins Internet. OpenBridge ist die separate App, die es kann: Sie liest nur, was du OpenVitals freigeben lässt, und kann es an Online-Dienste weitergeben. Sie lädt auch Offline-Karten für OpenVitals herunter.',
     stepsTitle: 'Wie sie an die Daten kommt',
     steps: [
       'Schalte in den Einstellungen von OpenVitals das Teilen mit anderen Apps ein. Es ist zunächst aus.',
@@ -67,7 +67,7 @@ const de: Messages = {
       'Lies eine Gruppe oder alle: Tageswerte der letzten Woche, Messpunkte des letzten Tages, Einheiten und Routen des letzten Monats.'
     ],
     statusTitle: 'Wo sie steht',
-    statusText: 'Noch ist kein Online-Dienst angebunden, und die Teilen-Schnittstelle gibt es vorerst nur in Testversionen von OpenVitals. Verfolge die Arbeit auf GitHub.'
+    statusText: 'Noch ist kein Online-Dienst angebunden. Derzeit zeigt OpenBridge die von OpenVitals freigegebenen Daten an (ab OpenVitals 2.18.0) und lädt Offline-Karten und Höhenkacheln für OpenVitals herunter (ab 2.22.3). Verfolge die Arbeit auf GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Was hale.ngo bei deinem Besuch erfasst: Statistiken ohne Cookies, ein Sprach-Cookie und Hosting-Protokolle.',
@@ -392,6 +392,7 @@ const de: Messages = {
     text: 'Wähle den Android-Kanal, der dazu passt, wie du Apps aktualisierst. OpenVitals gibt es auch als signierte Versionen für alle, die lieber direkt beim Projekt herunterladen.',
     moreLabel: 'Weitere Hilfen zur Installation',
     guide: 'Installationsanleitung',
+    haleFdroid: 'F-Droid-Repository von Hale',
     cards: [
       {
         title: 'Google Play',

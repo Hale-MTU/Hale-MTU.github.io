@@ -17,8 +17,8 @@ const ja: Messages = {
     appsLabel: 'アプリ',
     apps: {
       openvitals: { text: 'ダッシュボード。Health Connectの記録を読み取って日々の表示にまとめ、インポート・記録・入力をすべてスマートフォン上で行います。', link: 'OpenVitalsについて' },
-      openwatch: { text: 'デバイス。Garmin、Wear OS、Huaweiの時計、Xiaomiの体重計、標準Bluetooth対応のヘルスケア機器とペアリングし、記録をHealth Connectに書き込みます。', link: 'OpenWatchについて' },
-      openbridge: { text: '外への橋。OpenVitalsが共有したデータをオンラインサービスへ渡す任意のアプリです。開発初期段階です。', link: 'OpenBridgeについて' }
+      openwatch: { text: 'デバイス。Garmin、Wear OS、Huaweiの時計、Xiaomiの体重計、Omronの血圧計、標準Bluetooth対応のヘルスケア機器とペアリングし、記録をHealth Connectに書き込みます。', link: 'OpenWatchについて' },
+      openbridge: { text: '外への橋。OpenVitalsが共有したデータをオンラインサービスへ渡す任意のアプリです。OpenVitals用のオフライン地図もダウンロードします。開発初期段階です。', link: 'OpenBridgeについて' }
     },
     metaTitle: 'Hale - Android向けの無料・オフラインの健康アプリ',
     metaDescription: 'Hale MTÜはOpenVitals、OpenWatch、OpenBridgeを開発する非営利団体です。アカウントも広告もクラウドもない、Android向けの無料のオープンソース健康アプリです。',
@@ -34,7 +34,7 @@ const ja: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Health Connectのための時計と体重計',
-    metaDescription: 'OpenWatchはGarmin、Wear OS、Huaweiの時計、Xiaomiの体重計とBluetoothでペアリングし、記録をHealth Connectに書き込みます。アカウントもサーバーもインターネット権限も不要です。',
+    metaDescription: 'OpenWatchはGarmin、Wear OS、Huaweiの時計、Xiaomiの体重計、Omronの血圧計とBluetoothでペアリングし、記録をHealth Connectに書き込みます。アカウントもサーバーもインターネット権限も不要です。',
     eyebrow: 'Health Connectのための時計と体重計',
     lede: 'OpenWatchは時計と体重計をBluetoothでペアリングし、記録をHealth Connectに書き込み、デバイスを管理します。アカウントもサーバーもインターネット権限も不要です。',
     devicesTitle: '対応デバイス',
@@ -59,7 +59,7 @@ const ja: Messages = {
     metaTitle: 'OpenBridge - OpenVitalsのデータをオンラインサービスへ',
     metaDescription: 'OpenBridgeは、OpenVitalsが共有するデータを読み取り、オンラインサービスへ渡せる任意のAndroidアプリです。開発初期段階です。',
     eyebrow: '任意・開発初期段階',
-    lede: 'OpenVitalsはインターネットに接続しません。それができるのが別アプリのOpenBridgeです。OpenVitalsに共有を許可したデータだけを読み取り、オンラインサービスへ渡せます。',
+    lede: 'OpenVitalsはインターネットに接続しません。それができるのが別アプリのOpenBridgeです。OpenVitalsに共有を許可したデータだけを読み取り、オンラインサービスへ渡せます。OpenVitals用のオフライン地図もダウンロードします。',
     stepsTitle: 'データの受け取り方',
     steps: [
       'OpenVitalsの設定で、ほかのアプリとの共有をオンにします。初期状態はオフです。',
@@ -67,7 +67,7 @@ const ja: Messages = {
       '1つのグループまたはすべてを読み取ります。直近1週間の日別合計、直近1日のサンプル、直近1か月のセッションとルートです。'
     ],
     statusTitle: '現在の状況',
-    statusText: 'まだオンラインサービスには接続しておらず、共有APIは今のところOpenVitalsのテスト版にしかありません。進捗はGitHubで確認できます。'
+    statusText: 'まだオンラインサービスには接続していません。今のところOpenBridgeでできるのは、OpenVitalsが共有するデータの表示（OpenVitals 2.18.0以降）と、OpenVitals用のオフライン地図と標高タイルのダウンロード（2.22.3以降）です。進捗はGitHubで確認できます。'
   },
   websitePrivacy: {
     metaDescription: 'hale.ngoへのアクセス時に収集する情報について。Cookieを使わない統計、言語Cookie、ホスティングのログを説明します。',
@@ -392,6 +392,7 @@ const ja: Messages = {
     text: 'アプリの更新方法に合わせて、入手先を選んでください。プロジェクトから直接ダウンロードしたい方向けに、署名付きのリリースも用意しています。',
     moreLabel: 'インストールに関するその他の情報',
     guide: 'インストールガイド',
+    haleFdroid: 'HaleのF-Droidリポジトリ',
     cards: [
       {
         title: 'Google Play',

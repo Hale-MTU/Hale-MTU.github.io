@@ -17,8 +17,8 @@ const zh: Messages = {
     appsLabel: '应用',
     apps: {
       openvitals: { text: '仪表板。读取你的 Health Connect 记录并整理成每日视图；导入、记录和手动录入，全部在手机上完成。', link: '关于 OpenVitals' },
-      openwatch: { text: '设备。配对 Garmin、Wear OS 和华为手表、小米体重秤以及标准蓝牙健康设备，并把它们的记录写入 Health Connect。', link: '关于 OpenWatch' },
-      openbridge: { text: '对外的桥。一个可选应用，把 OpenVitals 共享的数据传给在线服务。尚处早期。', link: '关于 OpenBridge' }
+      openwatch: { text: '设备。配对 Garmin、Wear OS 和华为手表、小米体重秤、Omron 血压计以及标准蓝牙健康设备，并把它们的记录写入 Health Connect。', link: '关于 OpenWatch' },
+      openbridge: { text: '对外的桥。一个可选应用，把 OpenVitals 共享的数据传给在线服务。它还能为 OpenVitals 下载离线地图。尚处早期。', link: '关于 OpenBridge' }
     },
     metaTitle: 'Hale - 面向 Android 的免费离线健康应用',
     metaDescription: 'Hale MTÜ 是 OpenVitals、OpenWatch 和 OpenBridge 背后的非营利协会：免费开源的 Android 健康应用，没有账户、没有广告、没有云端。',
@@ -34,7 +34,7 @@ const zh: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - 为 Health Connect 连接手表和体重秤',
-    metaDescription: 'OpenWatch 通过蓝牙配对 Garmin、Wear OS 和华为手表以及小米体重秤，并把它们的记录写入 Health Connect。无需账户、无需服务器、没有联网权限。',
+    metaDescription: 'OpenWatch 通过蓝牙配对 Garmin、Wear OS 和华为手表、小米体重秤以及 Omron 血压计，并把它们的记录写入 Health Connect。无需账户、无需服务器、没有联网权限。',
     eyebrow: '为 Health Connect 连接手表和体重秤',
     lede: 'OpenWatch 通过蓝牙配对你的手表和体重秤，把它们的记录写入 Health Connect，并管理这些设备。无需账户、无需服务器、没有联网权限。',
     devicesTitle: '支持的设备',
@@ -59,7 +59,7 @@ const zh: Messages = {
     metaTitle: 'OpenBridge - 把 OpenVitals 的数据传给在线服务',
     metaDescription: 'OpenBridge 是一款可选的 Android 应用，读取 OpenVitals 共享的数据，并可以把它传给在线服务。尚处早期。',
     eyebrow: '可选，尚处早期',
-    lede: 'OpenVitals 从不联网。OpenBridge 是能够联网的独立应用：它只读取你允许 OpenVitals 共享的数据，并可以把它传给在线服务。',
+    lede: 'OpenVitals 从不联网。OpenBridge 是能够联网的独立应用：它只读取你允许 OpenVitals 共享的数据，并可以把它传给在线服务。它还能为 OpenVitals 下载离线地图。',
     stepsTitle: '它如何获取数据',
     steps: [
       '在 OpenVitals 的设置中开启与其他应用共享。默认是关闭的。',
@@ -67,7 +67,7 @@ const zh: Messages = {
       '读取一个或全部数据组：最近一周的每日汇总、最近一天的采样、最近一个月的运动和路线。'
     ],
     statusTitle: '目前进展',
-    statusText: '目前还没有连接任何在线服务，共享 API 暂时只在 OpenVitals 的测试版本中提供。可以在 GitHub 上关注进展。'
+    statusText: '目前还没有连接任何在线服务。现阶段，OpenBridge 可以显示 OpenVitals 共享的数据（需要 OpenVitals 2.18.0 或更高版本），并为它下载离线地图和海拔瓦片（需要 2.22.3 或更高版本）。可以在 GitHub 上关注进展。'
   },
   websitePrivacy: {
     metaDescription: '访问 hale.ngo 时会收集哪些信息：不使用 Cookie 的统计、语言 Cookie 和托管日志。',
@@ -392,6 +392,7 @@ const zh: Messages = {
     text: '按你更新应用的习惯，选择合适的 Android 渠道。喜欢直接从项目下载的用户，也可以使用已签名的发布版本。',
     moreLabel: '更多安装资源',
     guide: '安装指南',
+    haleFdroid: 'Hale 的 F-Droid 软件源',
     cards: [
       {
         title: 'Google Play',

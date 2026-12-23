@@ -17,8 +17,8 @@ const ru: Messages = {
     appsLabel: 'Приложения',
     apps: {
       openvitals: { text: 'Панель. Читает ваши записи Health Connect и превращает их в дневной обзор; импортирует, записывает и ведёт журнал, всё в телефоне.', link: 'Об OpenVitals' },
-      openwatch: { text: 'Устройства. Подключает часы Garmin, Wear OS и Huawei, весы Xiaomi и стандартные Bluetooth-устройства для контроля здоровья и копирует их записи в Health Connect.', link: 'Об OpenWatch' },
-      openbridge: { text: 'Мост наружу. Необязательное приложение, передающее данные, которыми делится OpenVitals, онлайн-сервисам. Ранняя стадия.', link: 'Об OpenBridge' }
+      openwatch: { text: 'Устройства. Подключает часы Garmin, Wear OS и Huawei, весы Xiaomi, тонометры Omron и стандартные Bluetooth-устройства для контроля здоровья и копирует их записи в Health Connect.', link: 'Об OpenWatch' },
+      openbridge: { text: 'Мост наружу. Необязательное приложение, передающее данные, которыми делится OpenVitals, онлайн-сервисам. Оно также скачивает офлайн-карты для OpenVitals. Ранняя стадия.', link: 'Об OpenBridge' }
     },
     metaTitle: 'Hale - Бесплатные офлайн-приложения для здоровья на Android',
     metaDescription: 'Hale MTÜ — некоммерческая организация, которая стоит за OpenVitals, OpenWatch и OpenBridge: бесплатные приложения для здоровья на Android с открытым кодом, без аккаунтов, рекламы и облака.',
@@ -34,7 +34,7 @@ const ru: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Часы и весы для Health Connect',
-    metaDescription: 'OpenWatch подключает часы Garmin, Wear OS и Huawei и весы Xiaomi по Bluetooth и копирует их записи в Health Connect. Без аккаунта, без сервера, без доступа к интернету.',
+    metaDescription: 'OpenWatch подключает часы Garmin, Wear OS и Huawei, весы Xiaomi и тонометры Omron по Bluetooth и копирует их записи в Health Connect. Без аккаунта, без сервера, без доступа к интернету.',
     eyebrow: 'Часы и весы для Health Connect',
     lede: 'OpenWatch подключает ваши часы и весы по Bluetooth, копирует их записи в Health Connect и управляет ими. Без аккаунта, без сервера, без доступа к интернету.',
     devicesTitle: 'Поддерживаемые устройства',
@@ -59,7 +59,7 @@ const ru: Messages = {
     metaTitle: 'OpenBridge - Передача данных OpenVitals онлайн-сервисам',
     metaDescription: 'OpenBridge — необязательное приложение для Android, которое читает данные, которыми делится OpenVitals, и может передавать их онлайн-сервисам. Ранняя стадия.',
     eyebrow: 'Необязательное, ранняя стадия',
-    lede: 'OpenVitals никогда не выходит в интернет. OpenBridge — отдельное приложение, которое это умеет: оно читает только то, чем вы разрешили делиться OpenVitals, и может передать это онлайн-сервисам.',
+    lede: 'OpenVitals никогда не выходит в интернет. OpenBridge — отдельное приложение, которое это умеет: оно читает только то, чем вы разрешили делиться OpenVitals, и может передать это онлайн-сервисам. Оно также скачивает офлайн-карты для OpenVitals.',
     stepsTitle: 'Как оно получает данные',
     steps: [
       'В настройках OpenVitals включите обмен с другими приложениями. По умолчанию он выключен.',
@@ -67,7 +67,7 @@ const ru: Messages = {
       'Прочитайте одну группу или все: дневные итоги за последнюю неделю, замеры за последний день, тренировки и маршруты за последний месяц.'
     ],
     statusTitle: 'На каком этапе',
-    statusText: 'Пока не подключён ни один онлайн-сервис, а API обмена есть только в тестовых сборках OpenVitals. Следите за работой на GitHub.'
+    statusText: 'Пока не подключён ни один онлайн-сервис. Сейчас OpenBridge показывает данные, которыми делится OpenVitals (начиная с OpenVitals 2.18.0), и скачивает офлайн-карты и тайлы высот для OpenVitals (начиная с версии 2.22.3). Следите за работой на GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Что собирает hale.ngo при посещении: статистика без cookie, cookie с языком и журналы хостинга.',
@@ -392,6 +392,7 @@ const ru: Messages = {
     text: 'Выберите источник, который подходит под то, как вы обновляете приложения на Android. OpenVitals также доступен в виде подписанных выпусков для тех, кто предпочитает скачивать приложение напрямую у проекта.',
     moreLabel: 'Ещё об установке',
     guide: 'Руководство по установке',
+    haleFdroid: 'Репозиторий F-Droid от Hale',
     cards: [
       {
         title: 'Google Play',

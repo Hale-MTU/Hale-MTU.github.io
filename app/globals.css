@@ -1471,9 +1471,23 @@ figcaption {
   margin-top: 2rem;
 }
 
+/* The store badges, on a row of their own above the buttons. */
+.product-badges {
+  display: flex;
+  flex-basis: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+}
+
 .badge-link img {
   width: auto;
   height: 56px;
+}
+
+/* The store badges carry a margin inside the image; the GitHub one has none. */
+.badge-link[href*="github.com"] img {
+  height: 38px;
 }
 
 .product-grid {

@@ -17,8 +17,8 @@ const gl: Messages = {
     appsLabel: 'As apps',
     apps: {
       openvitals: { text: 'O panel. Le os teus rexistros de Health Connect e convérteos nunha vista diaria; importa, rexistra e anota, todo no teléfono.', link: 'Sobre OpenVitals' },
-      openwatch: { text: 'Os dispositivos. Emparella reloxos Garmin, Wear OS e Huawei, unha báscula Xiaomi e dispositivos de saúde con Bluetooth estándar e copia o que rexistran en Health Connect.', link: 'Sobre OpenWatch' },
-      openbridge: { text: 'A saída. Unha app opcional que pasa os datos que OpenVitals comparte a servizos en liña. En fase inicial.', link: 'Sobre OpenBridge' }
+      openwatch: { text: 'Os dispositivos. Emparella reloxos Garmin, Wear OS e Huawei, unha báscula Xiaomi, tensiómetros Omron e dispositivos de saúde con Bluetooth estándar e copia o que rexistran en Health Connect.', link: 'Sobre OpenWatch' },
+      openbridge: { text: 'A saída. Unha app opcional que pasa os datos que OpenVitals comparte a servizos en liña. Tamén descarga mapas sen conexión para OpenVitals. En fase inicial.', link: 'Sobre OpenBridge' }
     },
     metaTitle: 'Hale - Apps de saúde gratuítas e sen conexión para Android',
     metaDescription: 'Hale MTÜ é a asociación sen ánimo de lucro detrás de OpenVitals, OpenWatch e OpenBridge: apps de saúde libres e gratuítas para Android, sen contas, sen anuncios e sen nube.',
@@ -34,7 +34,7 @@ const gl: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Reloxos e unha báscula para Health Connect',
-    metaDescription: 'OpenWatch emparella reloxos Garmin, Wear OS e Huawei e unha báscula Xiaomi por Bluetooth e copia o que rexistran en Health Connect. Sen conta, sen servidor, sen permiso de internet.',
+    metaDescription: 'OpenWatch emparella reloxos Garmin, Wear OS e Huawei, unha báscula Xiaomi e tensiómetros Omron por Bluetooth e copia o que rexistran en Health Connect. Sen conta, sen servidor, sen permiso de internet.',
     eyebrow: 'Reloxos e unha báscula para Health Connect',
     lede: 'OpenWatch emparella o teu reloxo e a túa báscula por Bluetooth, copia o que rexistran en Health Connect e xestiónaos. Sen conta, sen servidor, sen permiso de internet.',
     devicesTitle: 'Os dispositivos compatibles',
@@ -59,7 +59,7 @@ const gl: Messages = {
     metaTitle: 'OpenBridge - Envía os datos de OpenVitals a servizos en liña',
     metaDescription: 'OpenBridge é unha app opcional para Android que le os datos que OpenVitals comparte e pode envialos a servizos en liña. En fase inicial.',
     eyebrow: 'Opcional, en fase inicial',
-    lede: 'OpenVitals nunca se conecta a internet. OpenBridge é a app á parte que si pode: le só o que deixas compartir a OpenVitals e pode envialo a servizos en liña.',
+    lede: 'OpenVitals nunca se conecta a internet. OpenBridge é a app á parte que si pode: le só o que deixas compartir a OpenVitals e pode envialo a servizos en liña. Tamén descarga mapas sen conexión para OpenVitals.',
     stepsTitle: 'Como obtén os datos',
     steps: [
       'Nos axustes de OpenVitals, activa compartir con outras apps. Vén desactivado.',
@@ -67,7 +67,7 @@ const gl: Messages = {
       'Le un grupo ou todos: totais diarios da última semana, mostras do último día, sesións e rutas do último mes.'
     ],
     statusTitle: 'En que punto está',
-    statusText: 'Aínda non hai ningún servizo en liña conectado e, polo de agora, a API para compartir só está nas versións de proba de OpenVitals. Segue o traballo en GitHub.'
+    statusText: 'Aínda non hai ningún servizo en liña conectado. Polo de agora, OpenBridge mostra os datos que OpenVitals comparte (desde OpenVitals 2.18.0) e descarga mapas sen conexión e teselas de elevación para OpenVitals (desde a versión 2.22.3). Segue o traballo en GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Que recolle hale.ngo cando o visitas: estatísticas sen cookies, unha cookie de idioma e rexistros do aloxamento.',
@@ -392,6 +392,7 @@ const gl: Messages = {
     text: 'Escolle a canle de Android que mellor encaixe coa túa forma de actualizar as apps. OpenVitals tamén está dispoñible en versións asinadas para quen prefira descargalas directamente do proxecto.',
     moreLabel: 'Máis recursos de instalación',
     guide: 'Guía de instalación',
+    haleFdroid: 'Repositorio F-Droid de Hale',
     cards: [
       {
         title: 'Google Play',

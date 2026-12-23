@@ -185,6 +185,8 @@ export type Messages = {
     text: string
     moreLabel: string
     guide: string
+    /** The link to Hale's own F-Droid repository, which holds all three apps. */
+    haleFdroid: string
     cards: {
       title: string
       text: string

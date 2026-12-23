@@ -17,8 +17,8 @@ const et: Messages = {
     appsLabel: 'Rakendused',
     apps: {
       openvitals: { text: 'Töölaud. Loeb sinu Health Connecti kirjeid ja teeb neist päevavaate; impordib, salvestab ja logib, kõik telefonis.', link: 'OpenVitalsist lähemalt' },
-      openwatch: { text: 'Seadmed. Seob Garmini, Wear OS-i ja Huawei kellad, Xiaomi kaalu ning standardsed Bluetoothi terviseseadmed ja kopeerib nende salvestused Health Connecti.', link: 'OpenWatchist lähemalt' },
-      openbridge: { text: 'Väljapääs. Valikuline rakendus, mis edastab OpenVitalsi jagatud andmed veebiteenustele. Varajases faasis.', link: 'OpenBridge’ist lähemalt' }
+      openwatch: { text: 'Seadmed. Seob Garmini, Wear OS-i ja Huawei kellad, Xiaomi kaalu, Omroni vererõhumõõtjad ning standardsed Bluetoothi terviseseadmed ja kopeerib nende salvestused Health Connecti.', link: 'OpenWatchist lähemalt' },
+      openbridge: { text: 'Väljapääs. Valikuline rakendus, mis edastab OpenVitalsi jagatud andmed veebiteenustele. Samuti laadib see OpenVitalsi jaoks alla võrguühenduseta kaarte. Varajases faasis.', link: 'OpenBridge’ist lähemalt' }
     },
     metaTitle: 'Hale - Tasuta võrguühenduseta terviserakendused Androidile',
     metaDescription: 'Hale MTÜ on mittetulundusühing rakenduste OpenVitals, OpenWatch ja OpenBridge taga: tasuta avatud lähtekoodiga terviserakendused Androidile, ilma kontode, reklaamide ja pilveta.',
@@ -34,7 +34,7 @@ const et: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Kellad ja kaal Health Connecti jaoks',
-    metaDescription: 'OpenWatch seob Garmini, Wear OS-i ja Huawei kellad ning Xiaomi kaalu Bluetoothi kaudu ja kopeerib nende salvestused Health Connecti. Ilma kontota, ilma serverita, ilma internetiloata.',
+    metaDescription: 'OpenWatch seob Garmini, Wear OS-i ja Huawei kellad, Xiaomi kaalu ning Omroni vererõhumõõtjad Bluetoothi kaudu ja kopeerib nende salvestused Health Connecti. Ilma kontota, ilma serverita, ilma internetiloata.',
     eyebrow: 'Kellad ja kaal Health Connecti jaoks',
     lede: 'OpenWatch seob sinu kella ja kaalu Bluetoothi kaudu, kopeerib nende salvestused Health Connecti ja haldab neid. Ilma kontota, ilma serverita, ilma internetiloata.',
     devicesTitle: 'Toetatud seadmed',
@@ -59,7 +59,7 @@ const et: Messages = {
     metaTitle: 'OpenBridge - OpenVitalsi andmete edastamine veebiteenustele',
     metaDescription: 'OpenBridge on valikuline Androidi rakendus, mis loeb OpenVitalsi jagatud andmeid ja saab neid veebiteenustele edastada. Varajases faasis.',
     eyebrow: 'Valikuline, varajases faasis',
-    lede: 'OpenVitals ei ühendu kunagi internetti. OpenBridge on eraldi rakendus, mis seda suudab: ta loeb ainult seda, mida lubad OpenVitalsil jagada, ja saab selle veebiteenustele edastada.',
+    lede: 'OpenVitals ei ühendu kunagi internetti. OpenBridge on eraldi rakendus, mis seda suudab: ta loeb ainult seda, mida lubad OpenVitalsil jagada, ja saab selle veebiteenustele edastada. Samuti laadib see OpenVitalsi jaoks alla võrguühenduseta kaarte.',
     stepsTitle: 'Kuidas ta andmed saab',
     steps: [
       'Lülita OpenVitalsi seadetes sisse jagamine teiste rakendustega. Algul on see väljas.',
@@ -67,7 +67,7 @@ const et: Messages = {
       'Loe üht gruppi või kõiki: viimase nädala päevakokkuvõtted, viimase päeva mõõtmised, viimase kuu treeningud ja marsruudid.'
     ],
     statusTitle: 'Kus asi on',
-    statusText: 'Ükski veebiteenus pole veel ühendatud ja jagamise liides on praegu ainult OpenVitalsi testversioonides. Jälgi tööd GitHubis.'
+    statusText: 'Ükski veebiteenus pole veel ühendatud. Praegu näitab OpenBridge OpenVitalsi jagatud andmeid (alates OpenVitalsi versioonist 2.18.0) ning laadib OpenVitalsi jaoks alla võrguühenduseta kaarte ja kõrguspaane (alates versioonist 2.22.3). Jälgi tööd GitHubis.'
   },
   websitePrivacy: {
     metaDescription: 'Mida hale.ngo külastamisel kogub: küpsisteta statistika, keeleküpsis ja majutuse logid.',
@@ -392,6 +392,7 @@ const et: Messages = {
     text: 'Vali kanal, mis sobib sellega, kuidas sa rakendusi uuendad. OpenVitals on saadaval ka allkirjastatud väljalasetena neile, kes eelistavad laadida otse projektist.',
     moreLabel: 'Veel paigaldusabi',
     guide: 'Paigaldusjuhend',
+    haleFdroid: 'Hale F-Droidi hoidla',
     cards: [
       {
         title: 'Google Play',

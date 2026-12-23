@@ -3,10 +3,12 @@ import { localeTags, type Locale } from './i18n'
 export const siteUrl = 'https://hale.ngo'
 export const orgUrl = 'https://github.com/Hale-MTU'
 
-// The docs and the blog are sections of this site: GitHub Pages serves their
-// repositories under hale.ngo, at /docs and /blog.
+// The docs, the blog and the F-Droid repository are sections of this site: GitHub
+// Pages serves their repositories under hale.ngo, at /docs, /blog and /fdroid.
 export const docsUrl = `${siteUrl}/docs/`
 export const blogUrl = `${siteUrl}/blog/`
+/** Hale's own F-Droid repository, with all three apps, served from the `fdroid` repository. */
+export const haleFdroidUrl = `${siteUrl}/fdroid/`
 /** The OpenVitals section of the docs; the docs give each app its own. */
 export const openVitalsDocsUrl = `${docsUrl}openvitals/`
 export const installUrl = `${openVitalsDocsUrl}app/install/`
@@ -23,7 +25,10 @@ export const openVitalsCodeUrl = `${orgUrl}/OpenVitals`
 export const openVitalsReleasesUrl = `${openVitalsCodeUrl}/releases`
 export const openVitalsFdroidUrl = 'https://f-droid.org/en/packages/tech.mmarca.openvitals/'
 export const openWatchCodeUrl = `${orgUrl}/OpenWatch`
+export const openWatchReleasesUrl = `${openWatchCodeUrl}/releases`
+export const openWatchFdroidUrl = 'https://f-droid.org/en/packages/tech.mmarca.openwatch/'
 export const openBridgeCodeUrl = `${orgUrl}/OpenBridge`
+export const openBridgeReleasesUrl = `${openBridgeCodeUrl}/releases`
 
 /** A Play listing in the page's language; each app language has one. */
 export function playStoreHref(packageName: string, locale: Locale) {

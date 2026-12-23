@@ -17,8 +17,8 @@ const fi: Messages = {
     appsLabel: 'Sovellukset',
     apps: {
       openvitals: { text: 'Kojelauta. Lukee Health Connect -tietueesi ja kokoaa niistä päivänäkymän; tuo, tallentaa ja kirjaa, kaikki puhelimessa.', link: 'Tietoa OpenVitalsista' },
-      openwatch: { text: 'Laitteet. Yhdistää Garmin-, Wear OS- ja Huawei-kellot, Xiaomi-vaa\'an sekä vakio-Bluetooth-profiileja käyttävät terveyslaitteet ja kopioi niiden tallenteet Health Connectiin.', link: 'Tietoa OpenWatchista' },
-      openbridge: { text: 'Ulospääsy. Valinnainen sovellus, joka välittää OpenVitalsin jakamat tiedot verkkopalveluihin. Varhaisessa vaiheessa.', link: 'Tietoa OpenBridgesta' }
+      openwatch: { text: 'Laitteet. Yhdistää Garmin-, Wear OS- ja Huawei-kellot, Xiaomi-vaa\'an, Omron-verenpainemittarit sekä vakio-Bluetooth-profiileja käyttävät terveyslaitteet ja kopioi niiden tallenteet Health Connectiin.', link: 'Tietoa OpenWatchista' },
+      openbridge: { text: 'Ulospääsy. Valinnainen sovellus, joka välittää OpenVitalsin jakamat tiedot verkkopalveluihin. Se lataa myös offline-karttoja OpenVitalsille. Varhaisessa vaiheessa.', link: 'Tietoa OpenBridgesta' }
     },
     metaTitle: 'Hale - Ilmaisia, verkottomia terveyssovelluksia Androidille',
     metaDescription: 'Hale MTÜ on voittoa tavoittelematon yhdistys OpenVitalsin, OpenWatchin ja OpenBridgen takana: ilmaisia avoimen lähdekoodin terveyssovelluksia Androidille ilman tilejä, mainoksia tai pilveä.',
@@ -34,7 +34,7 @@ const fi: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Kellot ja vaaka Health Connectiin',
-    metaDescription: 'OpenWatch yhdistää Garmin-, Wear OS- ja Huawei-kellot sekä Xiaomi-vaa\'an Bluetoothilla ja kopioi niiden tallenteet Health Connectiin. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
+    metaDescription: 'OpenWatch yhdistää Garmin-, Wear OS- ja Huawei-kellot, Xiaomi-vaa\'an sekä Omron-verenpainemittarit Bluetoothilla ja kopioi niiden tallenteet Health Connectiin. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
     eyebrow: 'Kellot ja vaaka Health Connectiin',
     lede: 'OpenWatch yhdistää kellosi ja vaakasi Bluetoothilla, kopioi niiden tallenteet Health Connectiin ja hallitsee niitä. Ilman tiliä, ilman palvelinta, ilman internet-lupaa.',
     devicesTitle: 'Tuetut laitteet',
@@ -59,7 +59,7 @@ const fi: Messages = {
     metaTitle: 'OpenBridge - OpenVitalsin tietojen välitys verkkopalveluihin',
     metaDescription: 'OpenBridge on valinnainen Android-sovellus, joka lukee OpenVitalsin jakamat tiedot ja voi välittää ne verkkopalveluihin. Varhaisessa vaiheessa.',
     eyebrow: 'Valinnainen, varhaisessa vaiheessa',
-    lede: 'OpenVitals ei koskaan yhdisty internetiin. OpenBridge on erillinen sovellus, joka voi: se lukee vain sen, minkä annat OpenVitalsin jakaa, ja voi välittää sen verkkopalveluihin.',
+    lede: 'OpenVitals ei koskaan yhdisty internetiin. OpenBridge on erillinen sovellus, joka voi: se lukee vain sen, minkä annat OpenVitalsin jakaa, ja voi välittää sen verkkopalveluihin. Se lataa myös offline-karttoja OpenVitalsille.',
     stepsTitle: 'Miten se saa tiedot',
     steps: [
       'Ota OpenVitalsin asetuksista käyttöön jakaminen muiden sovellusten kanssa. Se on aluksi pois päältä.',
@@ -67,7 +67,7 @@ const fi: Messages = {
       'Lue yksi ryhmä tai kaikki: viimeisen viikon päiväsummat, viimeisen päivän näytteet, viimeisen kuukauden harjoitukset ja reitit.'
     ],
     statusTitle: 'Missä mennään',
-    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty, ja jakamisrajapinta on toistaiseksi vain OpenVitalsin testiversioissa. Seuraa työtä GitHubissa.'
+    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty. Toistaiseksi OpenBridge näyttää OpenVitalsin jakamat tiedot (OpenVitals 2.18.0 tai uudempi) ja lataa sille offline-karttoja ja korkeusruutuja (2.22.3 tai uudempi). Seuraa työtä GitHubissa.'
   },
   websitePrivacy: {
     metaDescription: 'Mitä hale.ngo kerää vierailusi aikana: evästeettömät tilastot, kielieväste ja palvelinlokit.',
@@ -392,6 +392,7 @@ const fi: Messages = {
     text: 'Valitse kanava sen mukaan, miten päivität sovelluksiasi. OpenVitals on saatavilla myös allekirjoitettuina julkaisuina, jos haluat ladata sen suoraan projektilta.',
     moreLabel: 'Lisää asennusohjeita',
     guide: 'Asennusohje',
+    haleFdroid: 'Halen F-Droid-ohjelmalähde',
     cards: [
       {
         title: 'Google Play',

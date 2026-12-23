@@ -17,8 +17,8 @@ const en: Messages = {
     appsLabel: 'The apps',
     apps: {
       openvitals: { text: 'The dashboard. Reads your Health Connect records and turns them into a daily view; imports, records and logs, all on the phone.', link: 'About OpenVitals' },
-      openwatch: { text: 'The devices. Pairs Garmin, Wear OS and Huawei watches, a Xiaomi scale and standard Bluetooth health devices and copies what they record into Health Connect.', link: 'About OpenWatch' },
-      openbridge: { text: 'The way out. An optional app that passes the data OpenVitals shares on to online services. Early stage.', link: 'About OpenBridge' }
+      openwatch: { text: 'The devices. Pairs Garmin, Wear OS and Huawei watches, a Xiaomi scale, Omron blood pressure monitors and standard Bluetooth health devices and copies what they record into Health Connect.', link: 'About OpenWatch' },
+      openbridge: { text: 'The way out. An optional app that passes the data OpenVitals shares on to online services. It also downloads offline maps for OpenVitals. Early stage.', link: 'About OpenBridge' }
     },
     metaTitle: 'Hale - Free, offline health apps for Android',
     metaDescription: 'Hale MTÜ is the non-profit association behind OpenVitals, OpenWatch and OpenBridge: free, open-source health apps for Android with no accounts, no ads and no cloud.',
@@ -34,7 +34,7 @@ const en: Messages = {
   },
   openwatch: {
     metaTitle: 'OpenWatch - Watches and a scale for Health Connect',
-    metaDescription: 'OpenWatch pairs Garmin, Wear OS and Huawei watches and a Xiaomi scale over Bluetooth and copies what they record into Health Connect. No account, no server, no internet permission.',
+    metaDescription: 'OpenWatch pairs Garmin, Wear OS and Huawei watches, a Xiaomi scale and Omron blood pressure monitors over Bluetooth and copies what they record into Health Connect. No account, no server, no internet permission.',
     eyebrow: 'Watches and a scale for Health Connect',
     lede: 'OpenWatch pairs your watch and your scale over Bluetooth, copies what they record into Health Connect, and manages them. No account, no server, no internet permission.',
     devicesTitle: 'The devices it works with',
@@ -59,7 +59,7 @@ const en: Messages = {
     metaTitle: 'OpenBridge - Pass OpenVitals data on to online services',
     metaDescription: 'OpenBridge is an optional Android app that reads the data OpenVitals shares and can pass it on to online services. Early stage.',
     eyebrow: 'Optional, early stage',
-    lede: 'OpenVitals never reaches the internet. OpenBridge is the separate app that can: it reads only what you let OpenVitals share and can pass it on to online services.',
+    lede: 'OpenVitals never reaches the internet. OpenBridge is the separate app that can: it reads only what you let OpenVitals share and can pass it on to online services. It also downloads offline maps for OpenVitals.',
     stepsTitle: 'How it gets data',
     steps: [
       'In OpenVitals, turn on sharing with other apps in the settings. It starts off.',
@@ -67,7 +67,7 @@ const en: Messages = {
       'Read one group or all of them: daily totals for the last week, samples for the last day, sessions and routes for the last month.'
     ],
     statusTitle: 'Where it stands',
-    statusText: 'No online service is connected yet, and the sharing API is only in test builds of OpenVitals for now. Follow the work on GitHub.'
+    statusText: 'No online service is connected yet. For now, OpenBridge shows the data OpenVitals shares (OpenVitals 2.18.0 or newer) and downloads offline maps and elevation tiles for it (2.22.3 or newer). Follow the work on GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'What hale.ngo collects when you visit: cookie-free statistics, a language cookie and hosting logs.',
@@ -422,6 +422,7 @@ const en: Messages = {
     text: 'Choose the Android channel that fits how you update apps. OpenVitals is also available as signed releases for people who prefer direct project downloads.',
     moreLabel: 'More install resources',
     guide: 'Install guide',
+    haleFdroid: 'Hale\'s F-Droid repository',
     cards: [
       {
         title: 'Google Play',

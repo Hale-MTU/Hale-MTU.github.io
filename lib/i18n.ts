@@ -1,4 +1,4 @@
-/** The app's languages, in its picker's order. `pt` is European Portuguese, `zh` Simplified Chinese. */
+/** The site's languages; OpenVitals has a few more. `pt` is European Portuguese, `zh` Simplified Chinese. */
 export const locales = [
   'en',
   'cs',

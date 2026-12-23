@@ -8,8 +8,11 @@ import { isLocale, type Locale } from '@/lib/i18n'
 import {
   appMarks,
   appPath,
+  haleFdroidUrl,
   openWatchCodeUrl,
+  openWatchFdroidUrl,
   openWatchPackage,
+  openWatchReleasesUrl,
   playStoreHref
 } from '@/lib/links'
 import { getMessages } from '@/lib/messages'
@@ -43,7 +46,11 @@ export default async function OpenWatchPage({
   const copy = getMessages(locale)
   const page = copy.openwatch
   const playHref = playStoreHref(openWatchPackage, locale)
-  const playBadge = copy.install.cards.find((card) => card.hrefKey === 'playStore')
+  const installHrefs = {
+    playStore: playHref,
+    fdroid: openWatchFdroidUrl,
+    releases: openWatchReleasesUrl
+  }
 
   return (
     <main>
@@ -60,11 +67,17 @@ export default async function OpenWatchPage({
           <h1>OpenWatch</h1>
           <p className="product-lede">{page.lede}</p>
           <div className="product-actions">
-            {playBadge && (
-              <a className="badge-link" href={playHref}>
-                <img src={playBadge.badge} alt={playBadge.alt} height="56" />
-              </a>
-            )}
+            <div className="product-badges">
+              {copy.install.cards.map((card) => (
+                <a className="badge-link" href={installHrefs[card.hrefKey]} key={card.hrefKey}>
+                  <img src={card.badge} alt={card.alt} height="56" />
+                </a>
+              ))}
+            </div>
+            <a className="button button-secondary" href={haleFdroidUrl}>
+              {copy.install.haleFdroid}
+              <ArrowIcon />
+            </a>
             <a className="button button-secondary" href={openWatchCodeUrl}>
               {copy.footer.source}
               <ExternalIcon />

@@ -7,6 +7,7 @@ import { SiteFooter } from '@/app/components/SiteFooter'
 import { SiteHeader } from '@/app/components/SiteHeader'
 import { isLocale, localeTags, type Locale } from '@/lib/i18n'
 import {
+  haleFdroidUrl,
   healthConnectDocsUrl,
   installUrl,
   liberapayUrl,
@@ -319,6 +320,10 @@ export default async function OpenVitalsPage({
         <div className="install-links" aria-label={copy.install.moreLabel}>
           <a href={installUrl}>
             {copy.install.guide}
+            <ArrowIcon />
+          </a>
+          <a href={haleFdroidUrl}>
+            {copy.install.haleFdroid}
             <ArrowIcon />
           </a>
         </div>

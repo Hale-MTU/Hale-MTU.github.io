@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "license": "AGPL-3.0-or-later",
-  "description": "Marketing landing page for OpenVitals.",
+  "description": "Website of Hale MTÜ and its apps, OpenVitals, OpenWatch and OpenBridge.",
   "homepage": "https://hale.ngo/",
   "repository": {
     "type": "git",

@@ -5,7 +5,13 @@ import { ArrowIcon, ExternalIcon } from '@/app/components/Icons'
 import { SiteFooter } from '@/app/components/SiteFooter'
 import { SiteHeader } from '@/app/components/SiteHeader'
 import { isLocale, type Locale } from '@/lib/i18n'
-import { appMarks, appPath, openBridgeCodeUrl } from '@/lib/links'
+import {
+  appMarks,
+  appPath,
+  haleFdroidUrl,
+  openBridgeCodeUrl,
+  openBridgeReleasesUrl
+} from '@/lib/links'
 import { getMessages } from '@/lib/messages'
 import { pageMetadata } from '@/lib/seo'
 
@@ -36,6 +42,7 @@ export default async function OpenBridgePage({
   const locale: Locale = rawLocale
   const copy = getMessages(locale)
   const page = copy.openbridge
+  const releasesBadge = copy.install.cards.find((card) => card.hrefKey === 'releases')
 
   return (
     <main>
@@ -47,7 +54,16 @@ export default async function OpenBridgePage({
           <h1>OpenBridge</h1>
           <p className="product-lede">{page.lede}</p>
           <div className="product-actions">
-            <a className="button button-primary" href={openBridgeCodeUrl}>
+            {releasesBadge && (
+              <a className="badge-link" href={openBridgeReleasesUrl}>
+                <img src={releasesBadge.badge} alt={releasesBadge.alt} height="56" />
+              </a>
+            )}
+            <a className="button button-primary" href={haleFdroidUrl}>
+              {copy.install.haleFdroid}
+              <ArrowIcon />
+            </a>
+            <a className="button button-secondary" href={openBridgeCodeUrl}>
               {copy.footer.source}
               <ExternalIcon />
             </a>

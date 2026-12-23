@@ -15,9 +15,9 @@
     {
       "guid": "openvitals",
       "name": "OpenVitals",
-      "description": "A privacy-first health dashboard that reads Health Connect records and shows them locally, with no account or cloud; the Android app does not request the INTERNET permission. It covers activity, sleep, heart, vitals, body and nutrition, with manual logging, Apple Health and FIT/GPX imports, GPS activity recording, cycle tracking, PDF health reports and workout plans. Translated into 14 languages and distributed through Google Play, F-Droid and GitHub. On Google Play it is installed on over 1,600 devices (December 2026, up from 460 in September) with around 240 daily active users; F-Droid and GitHub installs are not tracked. Funding goes to maintenance and releases (dependency updates, Health Connect API changes, F-Droid builds), more automated tests on the import and recording paths, and an iOS version built on Apple HealthKit with the same local-first design. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
+      "description": "A privacy-first health dashboard that reads Health Connect records and shows them locally, with no account or cloud; the Android app does not request the INTERNET permission. It covers activity, sleep, heart, vitals, body and nutrition, with manual logging, Apple Health and FIT/GPX imports, GPS activity recording, cycle tracking, PDF health reports and workout plans. Translated into 17 languages and distributed through Google Play, F-Droid and GitHub. On Google Play it is installed on over 1,600 devices (December 2026, up from 460 in September) with around 240 daily active users; F-Droid and GitHub installs are not tracked. Funding goes to maintenance and releases (dependency updates, Health Connect API changes, F-Droid builds), more automated tests on the import and recording paths, and an iOS version built on Apple HealthKit with the same local-first design. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
       "webpageUrl": {
-        "url": "https://hale.ngo/en/"
+        "url": "https://hale.ngo/en/openvitals/"
       },
       "repositoryUrl": {
         "url": "https://github.com/Hale-MTU/OpenVitals",
@@ -40,9 +40,9 @@
     {
       "guid": "openbridge",
       "name": "OpenBridge",
-      "description": "An optional companion app that passes OpenVitals data to services the user chooses. Funding goes to opt-in sync with self-hosted fitness platforms (Endurain, FitTrackee, Wanderer), so people can share workouts without handing their data to a commercial cloud. Early stage. Funding also covers its maintenance, releases and automated tests.",
+      "description": "An optional companion app that passes OpenVitals data to services the user chooses, and downloads offline maps for OpenVitals. Funding goes to opt-in sync with self-hosted fitness platforms (Endurain, FitTrackee, Wanderer), so people can share workouts without handing their data to a commercial cloud. Early stage. Funding also covers its maintenance, releases and automated tests.",
       "webpageUrl": {
-        "url": "https://hale.ngo/en/"
+        "url": "https://hale.ngo/en/openbridge/"
       },
       "repositoryUrl": {
         "url": "https://github.com/Hale-MTU/OpenBridge",
@@ -63,9 +63,9 @@
     {
       "guid": "openwatch",
       "name": "OpenWatch",
-      "description": "Connects Garmin, Wear OS and Huawei watches, a Xiaomi scale and standard Bluetooth health devices, and copies their data into Health Connect, without the vendors' cloud accounts. Funding goes to maintenance and releases, keeping device support working as vendors change their protocols, and automated tests for device sync and data import. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
+      "description": "Connects Garmin, Wear OS and Huawei watches, a Xiaomi scale, Omron blood pressure monitors and standard Bluetooth health devices, and copies their data into Health Connect, without the vendors' cloud accounts. Funding goes to maintenance and releases, keeping device support working as vendors change their protocols, and automated tests for device sync and data import. AI coding assistants are used in development; every change is reviewed and tested by the maintainer. See AI-USE.md in the repository.",
       "webpageUrl": {
-        "url": "https://hale.ngo/en/"
+        "url": "https://hale.ngo/en/openwatch/"
       },
       "repositoryUrl": {
         "url": "https://github.com/Hale-MTU/OpenWatch",
