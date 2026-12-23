@@ -1390,9 +1390,13 @@ figcaption {
   color: var(--hale-deep);
   overflow-wrap: normal;
   hyphens: auto;
+  /* Only words too long for a narrow phone; shorter ones move to the next line whole. */
+  hyphenate-limit-chars: 12;
 }
 
+/* The hero's narrow measure would hyphenate these titles. */
 .legal-page h1 {
+  max-width: none;
   font-size: clamp(2.2rem, 6vw, 3.5rem);
 }
 
@@ -1416,10 +1420,6 @@ figcaption {
 .legal-page li a {
   color: var(--teal-dark);
   text-decoration: underline;
-}
-
-.donate-page h1 {
-  max-width: none;
 }
 
 .mission-page {
