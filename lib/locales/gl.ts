@@ -57,17 +57,41 @@ const gl: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - Envía os datos de OpenVitals a servizos en liña',
-    metaDescription: 'OpenBridge é unha app opcional para Android que le os datos que OpenVitals comparte e pode envialos a servizos en liña. En fase inicial.',
+    metaDescription: 'OpenBridge é unha app opcional para Android que le os datos que OpenVitals comparte, pode envialos a servizos en liña e descarga mapas sen conexión para OpenVitals. En fase inicial.',
     eyebrow: 'Opcional, en fase inicial',
     lede: 'OpenVitals nunca se conecta a internet. OpenBridge é a app á parte que si pode: le só o que deixas compartir a OpenVitals e pode envialo a servizos en liña. Tamén descarga mapas sen conexión para OpenVitals.',
+    maps: {
+      title: 'Mapas sen conexión para OpenVitals',
+      text: 'OpenVitals debuxa as túas rutas sobre mapas sen conexión, pero non pode descargalos. OpenBridge descárgaos no teléfono e pásallos a OpenVitals.',
+      cards: [
+        { title: 'Escolle unha rexión', text: 'Escolle un continente e logo un país ou unha parte del, e mira canto ocupa o mapa e cando se fixo. Descárgao e envíao a OpenVitals, que o importa en segundo plano.' },
+        { title: 'Con teselas de elevación', text: 'As teselas de elevación da rexión poden vir co mapa. OpenVitals úsaas para corrixir a altitude das túas rutas. As rexións moi grandes veñen sen elas.' },
+        { title: 'Mapas grandes e actualizacións', text: 'Os países grandes tamén están divididos en rexións, e OpenBridge diche canto tarda un mapa grande. A descarga segue en segundo plano e, se se corta, continúa onde quedou. Cando hai un mapa máis novo, OpenBridge ofrécecho.' }
+      ]
+    },
+    satellites: {
+      title: 'Datos de satélites para reloxos Huawei',
+      text: 'Un reloxo Huawei con GPS atopa a súa posición en segundos cando o teléfono lle dá as órbitas dos satélites. OpenWatch non ten acceso a internet, así que llas pide a OpenBridge. É experimental, está desactivado ata que o actives e, polo de agora, só está nas versións nightly das dúas apps.',
+      cards: [
+        { title: 'Órbitas actuais de datos públicos', text: 'Obtéñense do que emiten os satélites de GPS, GLONASS, Galileo e BeiDou, publicado por BKG, a axencia federal alemá de cartografía e xeodesia. Descárganse só cando o reloxo as pide, como moito cada 15 minutos.' },
+        { title: 'Órbitas previstas de Huawei', text: 'Un segundo interruptor engade as órbitas dos próximos días, que o reloxo tamén pide e que só fai Huawei. Veñen dos servidores de Huawei, sen conta de Huawei.' },
+        { title: 'Comprobados antes de envialos', text: 'Uns datos de satélites erróneos chegaron a danar reloxos, así que se comproba cada satélite. O que non está no seu sitio descártase e, ante a dúbida, o reloxo non recibe nada.' }
+      ]
+    },
     stepsTitle: 'Como obtén os datos',
     steps: [
       'Nos axustes de OpenVitals, activa compartir con outras apps. Vén desactivado.',
       'En OpenBridge, pide os grupos que queiras compartir. Android pregunta unha vez por cada un dos once grupos e podes cambiar a resposta despois nos seus axustes.',
       'Le un grupo ou todos: totais diarios da última semana, mostras do último día, sesións e rutas do último mes.'
     ],
+    privacyTitle: 'Onde van os teus datos',
+    privacy: [
+      { title: 'Nada se envía só', text: 'Os datos de saúde só saen do teléfono cando conectas un servizo e tocas Enviar. Aínda non hai ningún servizo conectado.' },
+      { title: 'Descargas sen datos de saúde', text: 'Os servidores ven que ficheiro descarga o teu teléfono, o seu enderezo IP e a versión da app. Non se lles envían datos de saúde nin rutas.' },
+      { title: 'Sen conta, sen servidor de Hale', text: 'Os mapas veñen dunha réplica pública dos mapas de Mapsforge, e os datos de satélites, de BKG e, só se o activas, de Huawei.' }
+    ],
     statusTitle: 'En que punto está',
-    statusText: 'Aínda non hai ningún servizo en liña conectado. Polo de agora, OpenBridge mostra os datos que OpenVitals comparte (desde OpenVitals 2.18.0) e descarga mapas sen conexión e teselas de elevación para OpenVitals (desde a versión 2.22.3). Segue o traballo en GitHub.'
+    statusText: 'Aínda non hai ningún servizo en liña conectado. Ler os datos compartidos precisa OpenVitals 2.18.0 ou posterior, e os mapas, a 2.22.3 ou posterior. Os datos de satélites son experimentais e, polo de agora, só están nas versións nightly de OpenBridge e OpenWatch. Segue o traballo en GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Que recolle hale.ngo cando o visitas: estatísticas sen cookies, unha cookie de idioma e rexistros do aloxamento.',

@@ -57,17 +57,41 @@ const et: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - OpenVitalsi andmete edastamine veebiteenustele',
-    metaDescription: 'OpenBridge on valikuline Androidi rakendus, mis loeb OpenVitalsi jagatud andmeid ja saab neid veebiteenustele edastada. Varajases faasis.',
+    metaDescription: 'OpenBridge on valikuline Androidi rakendus, mis loeb OpenVitalsi jagatud andmeid, saab neid veebiteenustele edastada ja laadib OpenVitalsi jaoks alla võrguühenduseta kaarte. Varajases faasis.',
     eyebrow: 'Valikuline, varajases faasis',
     lede: 'OpenVitals ei ühendu kunagi internetti. OpenBridge on eraldi rakendus, mis seda suudab: ta loeb ainult seda, mida lubad OpenVitalsil jagada, ja saab selle veebiteenustele edastada. Samuti laadib see OpenVitalsi jaoks alla võrguühenduseta kaarte.',
+    maps: {
+      title: 'Võrguühenduseta kaardid OpenVitalsile',
+      text: 'OpenVitals joonistab sinu marsruudid võrguühenduseta kaartidele, kuid ei saa neid ise alla laadida. OpenBridge laadib need telefonis alla ja annab OpenVitalsile üle.',
+      cards: [
+        { title: 'Vali piirkond', text: 'Vali maailmajagu, siis riik või selle osa, ning vaata, kui suur kaart on ja millal see tehti. Laadi see alla ja saada OpenVitalsile, mis impordib selle taustal.' },
+        { title: 'Koos kõrguspaanidega', text: 'Kaardiga saavad kaasa tulla piirkonna kõrguspaanid. OpenVitals korrigeerib nende abil sinu marsruutide kõrgust. Väga suurte piirkondade puhul neid ei laadita.' },
+        { title: 'Suured kaardid ja uuendused', text: 'Suured riigid on jagatud ka piirkondadeks ja OpenBridge ütleb, kui kaua suure kaardi allalaadimine võtab. Allalaadimine käib taustal ja jätkub katkestuse järel sealt, kus pooleli jäi. Kui on olemas uuem kaart, pakub OpenBridge seda.' }
+      ]
+    },
+    satellites: {
+      title: 'Satelliidiandmed Huawei kelladele',
+      text: 'GPS-iga Huawei kell leiab oma asukoha sekunditega, kui telefon annab talle satelliitide orbiidid. OpenWatchil puudub internetiühendus, seepärast küsib ta neid OpenBridge’ilt. See on katseline, välja lülitatud, kuni sa selle sisse lülitad, ja praegu ainult mõlema rakenduse öistes (nightly) versioonides.',
+      cards: [
+        { title: 'Praegused orbiidid avalikest andmetest', text: 'Need põhinevad sellel, mida GPS-i, GLONASS-i, Galileo ja BeiDou satelliidid edastavad ja mida avaldab Saksamaa kartograafia ja geodeesia amet BKG. Need laaditakse alla ainult siis, kui kell neid küsib, kõige rohkem iga 15 minuti järel.' },
+        { title: 'Prognoositud orbiidid Huaweilt', text: 'Teine lüliti lisab lähipäevade orbiidid, mida kell samuti küsib ja mida teeb ainult Huawei. Need tulevad Huawei serveritest, ilma Huawei kontota.' },
+        { title: 'Enne saatmist kontrollitud', text: 'Valed satelliidiandmed on kelli rikkunud, seepärast kontrollitakse iga satelliiti. Vales kohas olev satelliit jäetakse välja ja kahtluse korral ei saa kell midagi.' }
+      ]
+    },
     stepsTitle: 'Kuidas ta andmed saab',
     steps: [
       'Lülita OpenVitalsi seadetes sisse jagamine teiste rakendustega. Algul on see väljas.',
       'Küsi OpenBridge’is gruppe, mida soovid jagada. Android küsib iga üheteistkümnest grupist ühe korra ja vastust saad hiljem tema seadetes muuta.',
       'Loe üht gruppi või kõiki: viimase nädala päevakokkuvõtted, viimase päeva mõõtmised, viimase kuu treeningud ja marsruudid.'
     ],
+    privacyTitle: 'Kuhu sinu andmed lähevad',
+    privacy: [
+      { title: 'Midagi ei saadeta iseenesest', text: 'Terviseandmed lahkuvad telefonist alles siis, kui ühendad teenuse ja puudutad saatmise nuppu. Ükski teenus pole veel ühendatud.' },
+      { title: 'Allalaadimised ilma terviseandmeteta', text: 'Serverid näevad, millist faili su telefon alla laadib, selle IP-aadressi ja rakenduse versiooni. Terviseandmeid ega marsruute neile ei saadeta.' },
+      { title: 'Ilma kontota, ilma Hale serverita', text: 'Kaardid tulevad Mapsforge’i kaartide avalikust peegelserverist, satelliidiandmed BKG-lt ja ainult siis, kui selle sisse lülitad, ka Huaweilt.' }
+    ],
     statusTitle: 'Kus asi on',
-    statusText: 'Ükski veebiteenus pole veel ühendatud. Praegu näitab OpenBridge OpenVitalsi jagatud andmeid (alates OpenVitalsi versioonist 2.18.0) ning laadib OpenVitalsi jaoks alla võrguühenduseta kaarte ja kõrguspaane (alates versioonist 2.22.3). Jälgi tööd GitHubis.'
+    statusText: 'Ükski veebiteenus pole veel ühendatud. Jagatud andmete lugemiseks on vaja OpenVitalsi versiooni 2.18.0 või uuemat, kaartide jaoks 2.22.3 või uuemat. Satelliidiandmed on katselised ja praegu ainult OpenBridge’i ja OpenWatchi öistes (nightly) versioonides. Jälgi tööd GitHubis.'
   },
   websitePrivacy: {
     metaDescription: 'Mida hale.ngo külastamisel kogub: küpsisteta statistika, keeleküpsis ja majutuse logid.',

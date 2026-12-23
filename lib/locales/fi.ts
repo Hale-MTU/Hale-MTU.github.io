@@ -57,17 +57,41 @@ const fi: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - OpenVitalsin tietojen välitys verkkopalveluihin',
-    metaDescription: 'OpenBridge on valinnainen Android-sovellus, joka lukee OpenVitalsin jakamat tiedot ja voi välittää ne verkkopalveluihin. Varhaisessa vaiheessa.',
+    metaDescription: 'OpenBridge on valinnainen Android-sovellus, joka lukee OpenVitalsin jakamat tiedot, voi välittää ne verkkopalveluihin ja lataa offline-karttoja OpenVitalsille. Varhaisessa vaiheessa.',
     eyebrow: 'Valinnainen, varhaisessa vaiheessa',
     lede: 'OpenVitals ei koskaan yhdisty internetiin. OpenBridge on erillinen sovellus, joka voi: se lukee vain sen, minkä annat OpenVitalsin jakaa, ja voi välittää sen verkkopalveluihin. Se lataa myös offline-karttoja OpenVitalsille.',
+    maps: {
+      title: 'Offline-kartat OpenVitalsille',
+      text: 'OpenVitals piirtää reittisi offline-kartoille, mutta ei voi ladata niitä. OpenBridge lataa ne puhelimessa ja antaa ne OpenVitalsille.',
+      cards: [
+        { title: 'Valitse alue', text: 'Valitse maanosa, sitten maa tai sen osa, ja katso, kuinka suuri kartta on ja milloin se on tehty. Lataa se ja lähetä OpenVitalsille, joka tuo sen taustalla.' },
+        { title: 'Mukana korkeusruudut', text: 'Alueen korkeusruudut voi ladata kartan mukana. OpenVitals korjaa niillä reittiesi korkeustiedot. Hyvin suurille alueille niitä ei ladata.' },
+        { title: 'Suuret kartat ja päivitykset', text: 'Suuret maat on jaettu myös alueisiin, ja OpenBridge kertoo, kuinka kauan suuren kartan lataus kestää. Lataus etenee taustalla ja jatkuu katkon jälkeen siitä, mihin se jäi. Kun uudempi kartta on saatavilla, OpenBridge tarjoaa sitä.' }
+      ]
+    },
+    satellites: {
+      title: 'Satelliittitiedot Huawei-kelloille',
+      text: 'GPS:llä varustettu Huawei-kello löytää sijaintinsa sekunneissa, kun puhelin antaa sille satelliittien radat. OpenWatchilla ei ole pääsyä internetiin, joten se pyytää ne OpenBridgeltä. Toiminto on kokeellinen, pois päältä, kunnes otat sen käyttöön, ja toistaiseksi vain molempien sovellusten nightly-versioissa.',
+      cards: [
+        { title: 'Nykyiset radat julkisista tiedoista', text: 'Ne perustuvat siihen, mitä GPS-, GLONASS-, Galileo- ja BeiDou-satelliitit lähettävät ja mitä Saksan liittovaltion kartografia- ja geodesiavirasto BKG julkaisee. Ne ladataan vain, kun kello pyytää, enintään 15 minuutin välein.' },
+        { title: 'Ennustetut radat Huaweilta', text: 'Toinen kytkin lisää lähipäivien radat, joita kello myös pyytää ja joita tekee vain Huawei. Ne tulevat Huawein palvelimilta ilman Huawei-tiliä.' },
+        { title: 'Tarkistettu ennen lähetystä', text: 'Väärät satelliittitiedot ovat rikkoneet kelloja, joten jokainen satelliitti tarkistetaan. Väärässä paikassa oleva jätetään pois, ja epäselvässä tapauksessa kello ei saa mitään.' }
+      ]
+    },
     stepsTitle: 'Miten se saa tiedot',
     steps: [
       'Ota OpenVitalsin asetuksista käyttöön jakaminen muiden sovellusten kanssa. Se on aluksi pois päältä.',
       'Pyydä OpenBridgessa ryhmät, jotka haluat jakaa. Android kysyy kerran kustakin yhdestätoista ryhmästä, ja voit muuttaa vastausta myöhemmin sen asetuksissa.',
       'Lue yksi ryhmä tai kaikki: viimeisen viikon päiväsummat, viimeisen päivän näytteet, viimeisen kuukauden harjoitukset ja reitit.'
     ],
+    privacyTitle: 'Minne tietosi menevät',
+    privacy: [
+      { title: 'Mitään ei lähetetä itsestään', text: 'Terveystiedot lähtevät puhelimestasi vasta, kun yhdistät palvelun ja napautat lähetystä. Yhtään palvelua ei ole vielä yhdistetty.' },
+      { title: 'Lataukset ilman terveystietoja', text: 'Palvelimet näkevät, minkä tiedoston puhelimesi lataa, sen IP-osoitteen ja sovelluksen version. Terveystietoja tai reittejä niille ei lähetetä.' },
+      { title: 'Ei tiliä, ei Halen palvelinta', text: 'Kartat tulevat Mapsforge-karttojen julkiselta peilipalvelimelta ja satelliittitiedot BKG:ltä sekä Huaweilta vain, jos otat sen käyttöön.' }
+    ],
     statusTitle: 'Missä mennään',
-    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty. Toistaiseksi OpenBridge näyttää OpenVitalsin jakamat tiedot (OpenVitals 2.18.0 tai uudempi) ja lataa sille offline-karttoja ja korkeusruutuja (2.22.3 tai uudempi). Seuraa työtä GitHubissa.'
+    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty. Jaettujen tietojen lukeminen vaatii OpenVitalsin version 2.18.0 tai uudemman ja kartat version 2.22.3 tai uudemman. Satelliittitiedot ovat kokeellisia ja toistaiseksi vain OpenBridgen ja OpenWatchin nightly-versioissa. Seuraa työtä GitHubissa.'
   },
   websitePrivacy: {
     metaDescription: 'Mitä hale.ngo kerää vierailusi aikana: evästeettömät tilastot, kielieväste ja palvelinlokit.',

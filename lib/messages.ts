@@ -53,9 +53,15 @@ export type Messages = {
     metaDescription: string
     eyebrow: string
     lede: string
+    /** The maps it downloads for OpenVitals; the page links their guide in the docs. */
+    maps: { title: string; text: string; cards: { title: string; text: string }[] }
+    /** The satellite data it makes for OpenWatch's Huawei watches; linked the same way. */
+    satellites: { title: string; text: string; cards: { title: string; text: string }[] }
     stepsTitle: string
     /** In order: the steps are numbered on the page. */
     steps: string[]
+    privacyTitle: string
+    privacy: { title: string; text: string }[]
     statusTitle: string
     statusText: string
   }

@@ -57,17 +57,41 @@ const en: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - Pass OpenVitals data on to online services',
-    metaDescription: 'OpenBridge is an optional Android app that reads the data OpenVitals shares and can pass it on to online services. Early stage.',
+    metaDescription: 'OpenBridge is an optional Android app that reads the data OpenVitals shares, can pass it on to online services, and downloads offline maps for OpenVitals. Early stage.',
     eyebrow: 'Optional, early stage',
     lede: 'OpenVitals never reaches the internet. OpenBridge is the separate app that can: it reads only what you let OpenVitals share and can pass it on to online services. It also downloads offline maps for OpenVitals.',
+    maps: {
+      title: 'Offline maps for OpenVitals',
+      text: 'OpenVitals draws your routes on offline maps but cannot download them. OpenBridge downloads them on the phone and hands them to OpenVitals.',
+      cards: [
+        { title: 'Pick a region', text: 'Choose a continent, then a country or a part of one, and see how big the map is and when it was made. Download it and send it to OpenVitals, which imports it in the background.' },
+        { title: 'Elevation tiles included', text: 'The region\'s elevation tiles can come with the map. OpenVitals uses them to correct the altitude of your routes. Very large regions come without them.' },
+        { title: 'Large maps and updates', text: 'Large countries are also split into regions, and OpenBridge says how long a large map takes. The download runs in the background and picks up where it stopped. When there is a newer map, OpenBridge offers it.' }
+      ]
+    },
+    satellites: {
+      title: 'Satellite data for Huawei watches',
+      text: 'A Huawei watch with GPS finds its position in seconds when the phone gives it the satellites\' orbits. OpenWatch has no internet access, so it asks OpenBridge. This is experimental, off until you turn it on, and for now only in the nightly builds of both apps.',
+      cards: [
+        { title: 'Current orbits from public data', text: 'Made from what the GPS, GLONASS, Galileo and BeiDou satellites broadcast, as published by BKG, Germany\'s federal agency for cartography and geodesy. Downloaded only when the watch asks, at most every 15 minutes.' },
+        { title: 'Predicted orbits from Huawei', text: 'A second switch adds the orbits for the coming days, which the watch also asks for and only Huawei makes. They come from Huawei\'s servers, with no Huawei account.' },
+        { title: 'Checked before it is sent', text: 'Wrong satellite data has damaged watches, so every satellite is checked. One that is out of place is left out, and when in doubt the watch gets nothing.' }
+      ]
+    },
     stepsTitle: 'How it gets data',
     steps: [
       'In OpenVitals, turn on sharing with other apps in the settings. It starts off.',
       'In OpenBridge, ask for the groups you want. Android asks once for each of the eleven groups, and you can change your answer later in its settings.',
       'Read one group or all of them: daily totals for the last week, samples for the last day, sessions and routes for the last month.'
     ],
+    privacyTitle: 'Where your data goes',
+    privacy: [
+      { title: 'Nothing is sent on its own', text: 'Health data leaves your phone only when you connect a service and tap Send. No service is connected yet.' },
+      { title: 'Downloads carry no health data', text: 'The servers see which file your phone downloads, its IP address and the app\'s version. No health data and no routes are sent to them.' },
+      { title: 'No account, no Hale server', text: 'Maps come from a public mirror of the Mapsforge maps, and satellite data from BKG and, only if you turn it on, Huawei.' }
+    ],
     statusTitle: 'Where it stands',
-    statusText: 'No online service is connected yet. For now, OpenBridge shows the data OpenVitals shares (OpenVitals 2.18.0 or newer) and downloads offline maps and elevation tiles for it (2.22.3 or newer). Follow the work on GitHub.'
+    statusText: 'No online service is connected yet. Reading shared data needs OpenVitals 2.18.0 or newer, and maps need 2.22.3 or newer. Satellite data is experimental and, for now, only in the nightly builds of OpenBridge and OpenWatch. Follow the work on GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'What hale.ngo collects when you visit: cookie-free statistics, a language cookie and hosting logs.',

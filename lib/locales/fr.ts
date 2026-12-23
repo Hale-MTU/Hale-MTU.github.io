@@ -57,17 +57,41 @@ const fr: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - Transmettre les données OpenVitals à des services en ligne',
-    metaDescription: 'OpenBridge est une appli Android facultative qui lit les données partagées par OpenVitals et peut les transmettre à des services en ligne. À un stade précoce.',
+    metaDescription: 'OpenBridge est une appli Android facultative qui lit les données partagées par OpenVitals, peut les transmettre à des services en ligne et télécharge des cartes hors ligne pour OpenVitals. À un stade précoce.',
     eyebrow: 'Facultative, à un stade précoce',
     lede: 'OpenVitals ne se connecte jamais à internet. OpenBridge est l\'appli séparée qui le peut : elle ne lit que ce que vous laissez OpenVitals partager et peut le transmettre à des services en ligne. Elle télécharge aussi des cartes hors ligne pour OpenVitals.',
+    maps: {
+      title: 'Des cartes hors ligne pour OpenVitals',
+      text: 'OpenVitals trace vos itinéraires sur des cartes hors ligne, mais ne peut pas les télécharger. OpenBridge les télécharge sur le téléphone et les remet à OpenVitals.',
+      cards: [
+        { title: 'Choisissez une région', text: 'Choisissez un continent, puis un pays ou une partie de celui-ci, et voyez la taille de la carte et sa date de création. Téléchargez-la et envoyez-la à OpenVitals, qui l\'importe en arrière-plan.' },
+        { title: 'Avec les tuiles d\'altitude', text: 'Les tuiles d\'altitude de la région peuvent accompagner la carte. OpenVitals s\'en sert pour corriger l\'altitude de vos itinéraires. Les très grandes régions n\'en ont pas.' },
+        { title: 'Grandes cartes et mises à jour', text: 'Les grands pays sont aussi découpés en régions, et OpenBridge indique le temps que prend une grande carte. Le téléchargement se fait en arrière-plan et reprend là où il s\'est arrêté. Quand une carte plus récente existe, OpenBridge la propose.' }
+      ]
+    },
+    satellites: {
+      title: 'Des données satellites pour les montres Huawei',
+      text: 'Une montre Huawei avec GPS trouve sa position en quelques secondes quand le téléphone lui donne les orbites des satellites. OpenWatch n\'a pas accès à internet et les demande donc à OpenBridge. C\'est expérimental, désactivé tant que vous ne l\'activez pas et, pour l\'instant, réservé aux versions nightly des deux applis.',
+      cards: [
+        { title: 'Orbites actuelles, de données publiques', text: 'Établies à partir de ce que diffusent les satellites GPS, GLONASS, Galileo et BeiDou, publié par le BKG, l\'agence fédérale allemande de cartographie et de géodésie. Téléchargées seulement quand la montre les demande, au plus toutes les 15 minutes.' },
+        { title: 'Orbites prévues, de Huawei', text: 'Un second interrupteur ajoute les orbites des prochains jours, que la montre demande aussi et que seul Huawei produit. Elles viennent des serveurs de Huawei, sans compte Huawei.' },
+        { title: 'Vérifiées avant l\'envoi', text: 'Des données satellites erronées ont déjà endommagé des montres, donc chaque satellite est vérifié. Celui qui n\'est pas à sa place est écarté et, en cas de doute, la montre ne reçoit rien.' }
+      ]
+    },
     stepsTitle: 'Comment elle obtient les données',
     steps: [
       'Dans les réglages d\'OpenVitals, activez le partage avec d\'autres applis. Il est désactivé au départ.',
       'Dans OpenBridge, demandez les groupes que vous voulez partager. Android pose la question une fois pour chacun des onze groupes, et vous pouvez changer la réponse plus tard dans ses réglages.',
       'Lisez un groupe ou tous : les totaux quotidiens de la dernière semaine, les mesures du dernier jour, les séances et parcours du dernier mois.'
     ],
+    privacyTitle: 'Où vont vos données',
+    privacy: [
+      { title: 'Rien ne part tout seul', text: 'Les données de santé ne quittent votre téléphone que si vous connectez un service et touchez Envoyer. Aucun service n\'est encore connecté.' },
+      { title: 'Des téléchargements sans données de santé', text: 'Les serveurs voient quel fichier votre téléphone télécharge, son adresse IP et la version de l\'appli. Aucune donnée de santé ni aucun itinéraire ne leur est envoyé.' },
+      { title: 'Sans compte, sans serveur Hale', text: 'Les cartes viennent d\'un miroir public des cartes Mapsforge, et les données satellites du BKG et, seulement si vous l\'activez, de Huawei.' }
+    ],
     statusTitle: 'Où elle en est',
-    statusText: 'Aucun service en ligne n\'est encore connecté. Pour l\'instant, OpenBridge affiche les données partagées par OpenVitals (à partir d\'OpenVitals 2.18.0) et télécharge des cartes hors ligne et des tuiles d\'altitude pour OpenVitals (à partir de la version 2.22.3). Suivez le travail sur GitHub.'
+    statusText: 'Aucun service en ligne n\'est encore connecté. La lecture des données partagées demande OpenVitals 2.18.0 ou une version ultérieure, et les cartes la 2.22.3 ou une version ultérieure. Les données satellites sont expérimentales et, pour l\'instant, réservées aux versions nightly d\'OpenBridge et d\'OpenWatch. Suivez le travail sur GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Ce que hale.ngo collecte lors de votre visite : statistiques sans cookies, cookie de langue et journaux d\'hébergement.',

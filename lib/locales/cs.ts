@@ -57,17 +57,41 @@ const cs: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - Předávání dat z OpenVitals online službám',
-    metaDescription: 'OpenBridge je volitelná aplikace pro Android, která čte data sdílená aplikací OpenVitals a může je předávat online službám. V rané fázi.',
+    metaDescription: 'OpenBridge je volitelná aplikace pro Android, která čte data sdílená aplikací OpenVitals, může je předávat online službám a stahuje pro OpenVitals offline mapy. V rané fázi.',
     eyebrow: 'Volitelná, v rané fázi',
     lede: 'OpenVitals se k internetu nikdy nepřipojí. OpenBridge je samostatná aplikace, která to umí: čte jen to, co OpenVitals dovolíte sdílet, a může to předat online službám. Stahuje také offline mapy pro OpenVitals.',
+    maps: {
+      title: 'Offline mapy pro OpenVitals',
+      text: 'OpenVitals kreslí vaše trasy na offline mapy, ale stáhnout je neumí. OpenBridge je stáhne přímo v telefonu a předá je aplikaci OpenVitals.',
+      cards: [
+        { title: 'Vyberte si oblast', text: 'Zvolte světadíl, pak zemi nebo její část a uvidíte, jak je mapa velká a kdy vznikla. Stáhněte ji a odešlete do OpenVitals, která ji naimportuje na pozadí.' },
+        { title: 'I s výškovými dlaždicemi', text: 'S mapou se mohou stáhnout i výškové dlaždice dané oblasti. OpenVitals podle nich opravuje nadmořskou výšku vašich tras. U velmi rozsáhlých oblastí se nestahují.' },
+        { title: 'Velké mapy a aktualizace', text: 'Velké země jsou rozdělené i na regiony a u velké mapy OpenBridge předem řekne, jak dlouho stahování potrvá. Běží na pozadí a po přerušení pokračuje tam, kde skončilo. Když existuje novější mapa, OpenBridge ji nabídne.' }
+      ]
+    },
+    satellites: {
+      title: 'Satelitní data pro hodinky Huawei',
+      text: 'Hodinky Huawei s GPS určí polohu během několika sekund, když jim telefon předá dráhy družic. OpenWatch nemá přístup k internetu, a proto o ně požádá OpenBridge. Funkce je experimentální, vypnutá, dokud ji nezapnete, a zatím jen v nočních sestaveních (nightly) obou aplikací.',
+      cards: [
+        { title: 'Aktuální dráhy z veřejných dat', text: 'Vycházejí z toho, co vysílají družice GPS, GLONASS, Galileo a BeiDou a co zveřejňuje BKG, německý spolkový úřad pro kartografii a geodézii. Stahují se jen tehdy, když o ně hodinky požádají, nejvýše jednou za 15 minut.' },
+        { title: 'Předpověděné dráhy od Huawei', text: 'Druhý přepínač přidá dráhy na příští dny, o které hodinky také žádají a které vytváří jen Huawei. Stahují se ze serverů Huawei, bez účtu Huawei.' },
+        { title: 'Kontrola před odesláním', text: 'Chybná satelitní data už hodinky poškodila, proto se kontroluje každá družice. Ta, která není na svém místě, se vynechá, a v případě pochybností hodinky nedostanou nic.' }
+      ]
+    },
     stepsTitle: 'Jak získává data',
     steps: [
       'V nastavení OpenVitals zapněte sdílení s jinými aplikacemi. Ve výchozím stavu je vypnuté.',
       'V OpenBridge požádejte o skupiny, které chcete sdílet. Android se zeptá jednou na každou z jedenácti skupin a odpověď můžete později změnit v jeho nastavení.',
       'Načtěte jednu skupinu nebo všechny: denní souhrny za poslední týden, vzorky za poslední den, záznamy aktivit a trasy za poslední měsíc.'
     ],
+    privacyTitle: 'Kam jdou vaše data',
+    privacy: [
+      { title: 'Nic se neodesílá samo', text: 'Zdravotní data opustí telefon, až když připojíte službu a klepnete na odeslání. Zatím není připojena žádná služba.' },
+      { title: 'Stahování bez zdravotních dat', text: 'Servery vidí, který soubor telefon stahuje, jeho IP adresu a verzi aplikace. Zdravotní data ani trasy se jim neposílají.' },
+      { title: 'Bez účtu, bez serveru Hale', text: 'Mapy pocházejí z veřejného zrcadla map Mapsforge, satelitní data z BKG a od Huawei jen tehdy, když to zapnete.' }
+    ],
     statusTitle: 'Kde to stojí',
-    statusText: 'Zatím není připojena žádná online služba. OpenBridge zatím zobrazuje data sdílená aplikací OpenVitals (od verze OpenVitals 2.18.0) a stahuje pro ni offline mapy a výškové dlaždice (od verze 2.22.3). Vývoj můžete sledovat na GitHubu.'
+    statusText: 'Zatím není připojena žádná online služba. Čtení sdílených dat vyžaduje OpenVitals 2.18.0 nebo novější, mapy verzi 2.22.3 nebo novější. Satelitní data jsou experimentální a zatím jen v nočních sestaveních OpenBridge a OpenWatch. Vývoj můžete sledovat na GitHubu.'
   },
   websitePrivacy: {
     metaDescription: 'Co hale.ngo shromažďuje při vaší návštěvě: statistiky bez cookies, cookie s jazykem a záznamy hostingu.',

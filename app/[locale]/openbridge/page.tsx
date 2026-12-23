@@ -1,16 +1,19 @@
 import Image from 'next/image'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { ArrowIcon, ExternalIcon } from '@/app/components/Icons'
+import { ArrowIcon, CheckIcon, ExternalIcon } from '@/app/components/Icons'
 import { SiteFooter } from '@/app/components/SiteFooter'
 import { SiteHeader } from '@/app/components/SiteHeader'
 import { isLocale, type Locale } from '@/lib/i18n'
 import {
   appMarks,
   appPath,
+  appPrivacyUrls,
   haleFdroidUrl,
   openBridgeCodeUrl,
-  openBridgeReleasesUrl
+  openBridgeMapsUrl,
+  openBridgeReleasesUrl,
+  openBridgeSatellitesUrl
 } from '@/lib/links'
 import { getMessages } from '@/lib/messages'
 import { pageMetadata } from '@/lib/seo'
@@ -42,6 +45,10 @@ export default async function OpenBridgePage({
   const locale: Locale = rawLocale
   const copy = getMessages(locale)
   const page = copy.openbridge
+  const downloads = [
+    { id: 'maps', href: openBridgeMapsUrl, ...page.maps },
+    { id: 'satellites', href: openBridgeSatellitesUrl, ...page.satellites }
+  ]
   const releasesBadge = copy.install.cards.find((card) => card.hrefKey === 'releases')
 
   return (
@@ -83,6 +90,30 @@ export default async function OpenBridgePage({
         />
       </section>
 
+      {downloads.map((download) => (
+        <section
+          className="product-section"
+          id={download.id}
+          aria-labelledby={`${download.id}-heading`}
+          key={download.id}
+        >
+          <h2 id={`${download.id}-heading`}>{download.title}</h2>
+          <p className="product-intro">{download.text}</p>
+          <div className="product-grid">
+            {download.cards.map((card) => (
+              <article className="product-card" key={card.title}>
+                <h3>{card.title}</h3>
+                <p>{card.text}</p>
+              </article>
+            ))}
+          </div>
+          <a className="text-link" href={download.href}>
+            {copy.hero.docs}
+            <ArrowIcon />
+          </a>
+        </section>
+      ))}
+
       <section className="product-section" aria-labelledby="steps-heading">
         <h2 id="steps-heading">{page.stepsTitle}</h2>
         <ol className="steps">
@@ -90,6 +121,23 @@ export default async function OpenBridgePage({
             <li key={step}>{step}</li>
           ))}
         </ol>
+      </section>
+
+      <section className="product-section" aria-labelledby="privacy-heading">
+        <h2 id="privacy-heading">{page.privacyTitle}</h2>
+        <div className="principles-grid principles-grid-3">
+          {page.privacy.map((point) => (
+            <div key={point.title}>
+              <CheckIcon />
+              <strong>{point.title}</strong>
+              <span>{point.text}</span>
+            </div>
+          ))}
+        </div>
+        <a className="text-link" href={appPrivacyUrls.openbridge}>
+          {copy.privacy.link}
+          <ArrowIcon />
+        </a>
       </section>
 
       <section className="product-pair product-status" aria-labelledby="status-heading">

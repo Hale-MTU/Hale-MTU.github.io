@@ -29,6 +29,8 @@ export const openWatchReleasesUrl = `${openWatchCodeUrl}/releases`
 export const openWatchFdroidUrl = 'https://f-droid.org/en/packages/tech.mmarca.openwatch/'
 export const openBridgeCodeUrl = `${orgUrl}/OpenBridge`
 export const openBridgeReleasesUrl = `${openBridgeCodeUrl}/releases`
+export const openBridgeMapsUrl = `${docsUrl}openbridge/maps/`
+export const openBridgeSatellitesUrl = `${docsUrl}openbridge/satellites/`
 
 /** A Play listing in the page's language; each app language has one. */
 export function playStoreHref(packageName: string, locale: Locale) {

@@ -57,17 +57,41 @@ const zh: Messages = {
   },
   openbridge: {
     metaTitle: 'OpenBridge - 把 OpenVitals 的数据传给在线服务',
-    metaDescription: 'OpenBridge 是一款可选的 Android 应用，读取 OpenVitals 共享的数据，并可以把它传给在线服务。尚处早期。',
+    metaDescription: 'OpenBridge 是一款可选的 Android 应用，读取 OpenVitals 共享的数据，可以把它传给在线服务，还能为 OpenVitals 下载离线地图。尚处早期。',
     eyebrow: '可选，尚处早期',
     lede: 'OpenVitals 从不联网。OpenBridge 是能够联网的独立应用：它只读取你允许 OpenVitals 共享的数据，并可以把它传给在线服务。它还能为 OpenVitals 下载离线地图。',
+    maps: {
+      title: '为 OpenVitals 下载离线地图',
+      text: 'OpenVitals 把你的路线绘制在离线地图上，但它自己无法下载地图。OpenBridge 直接在手机上下载，再交给 OpenVitals。',
+      cards: [
+        { title: '选择地区', text: '先选大洲，再选国家或其中一部分，就能看到地图有多大、是哪天制作的。下载后发送给 OpenVitals，它会在后台导入。' },
+        { title: '附带海拔瓦片', text: '可以连同地图一起下载该地区的海拔瓦片，OpenVitals 用它们校正路线的海拔。面积非常大的地区不提供海拔瓦片。' },
+        { title: '大地图与更新', text: '较大的国家也按地区拆分，下载大地图时 OpenBridge 会告诉你大约需要多久。下载在后台进行，中断后会从断点继续。有更新的地图时，OpenBridge 会提示你更新。' }
+      ]
+    },
+    satellites: {
+      title: '为华为手表提供卫星数据',
+      text: '带 GPS 的华为手表从手机获得卫星轨道后，几秒内就能定位。OpenWatch 不能联网，因此会向 OpenBridge 请求这些数据。这是实验性功能，默认关闭，目前只在两款应用的每夜构建版（nightly）中提供。',
+      cards: [
+        { title: '来自公开数据的当前轨道', text: '根据 GPS、GLONASS、Galileo 和北斗卫星播发、由德国联邦测绘局（BKG）公布的数据生成。只有手表请求时才下载，最多每 15 分钟一次。' },
+        { title: '来自华为的预测轨道', text: '第二个开关会加入未来几天的轨道，手表同样会请求它们，而且只有华为制作。数据来自华为的服务器，无需华为账号。' },
+        { title: '发送前先检查', text: '错误的卫星数据曾损坏过手表，因此每颗卫星都会检查。位置不符的卫星会被剔除，如有疑问，手表不会收到任何数据。' }
+      ]
+    },
     stepsTitle: '它如何获取数据',
     steps: [
       '在 OpenVitals 的设置中开启与其他应用共享。默认是关闭的。',
       '在 OpenBridge 中请求你想共享的数据组。Android 会对十一个数据组逐一询问一次，之后可以在系统设置中更改。',
       '读取一个或全部数据组：最近一周的每日汇总、最近一天的采样、最近一个月的运动和路线。'
     ],
+    privacyTitle: '你的数据去向',
+    privacy: [
+      { title: '不会自动发送任何数据', text: '只有当你连接某项服务并点按发送时，健康数据才会离开手机。目前还没有连接任何服务。' },
+      { title: '下载不涉及健康数据', text: '服务器能看到你的手机下载了哪个文件、手机的 IP 地址和应用版本。不会向它们发送健康数据或路线。' },
+      { title: '无需账户，没有 Hale 服务器', text: '地图来自 Mapsforge 地图的公共镜像，卫星数据来自 BKG；只有在你开启后，才会从华为获取。' }
+    ],
     statusTitle: '目前进展',
-    statusText: '目前还没有连接任何在线服务。现阶段，OpenBridge 可以显示 OpenVitals 共享的数据（需要 OpenVitals 2.18.0 或更高版本），并为它下载离线地图和海拔瓦片（需要 2.22.3 或更高版本）。可以在 GitHub 上关注进展。'
+    statusText: '目前还没有连接任何在线服务。读取共享数据需要 OpenVitals 2.18.0 或更高版本，地图需要 2.22.3 或更高版本。卫星数据是实验性功能，目前只在 OpenBridge 和 OpenWatch 的每夜构建版（nightly）中提供。可以在 GitHub 上关注进展。'
   },
   websitePrivacy: {
     metaDescription: '访问 hale.ngo 时会收集哪些信息：不使用 Cookie 的统计、语言 Cookie 和托管日志。',
