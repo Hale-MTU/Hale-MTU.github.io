@@ -174,7 +174,7 @@ const en: Messages = {
       'pay for a trademark so no greedy corpo can make business out of what we do non-profit'
     ],
     mission: {
-      emphasis: 'We are on important mission',
+      emphasis: 'We are on an important mission',
       text: 'to stop tech companies from using your health data as a commodity.',
       encouragement: 'By supporting us, even if you can’t contribute financially, you make the internet a bit safer and do something good for the next generation. And of course, it shows that you put yourself and your personal data first. Well done you!'
     },
@@ -185,7 +185,7 @@ const en: Messages = {
     navLabel: 'Mission',
     metaDescription: 'Why Hale builds free, private health apps and why health data should stay on your phone.',
     title: 'Our mission',
-    lead: 'We are on important mission',
+    lead: 'We are on an important mission',
     leadContinuation: 'to stop tech companies from using your health data as a commodity.',
     introduction: [
       'We say commodity, because everyone sells data. Be it a health tracker, period tracker, even dating and therapy apps were caught red-handed at some point.',

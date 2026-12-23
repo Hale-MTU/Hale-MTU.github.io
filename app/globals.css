@@ -1675,7 +1675,7 @@ figcaption {
     grid-template-columns: 1fr;
   }
 
-  .donate-page {
+  .legal-page {
     width: min(100% - 2rem, 760px);
     /* The header doesn't overlap the page here. */
     padding-top: 2.5rem;
