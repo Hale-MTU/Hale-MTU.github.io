@@ -44,7 +44,7 @@ const et: Messages = {
       { title: 'Huawei ja Honori käevõrud', text: 'Huawei enda Bluetoothi protokolli kaudu, ilma Huawei rakenduse ja kontota: sammud, pulss, vere hapnikusisaldus, uni koos faasidega, pulsi varieeruvus ja treeningud koos marsruudiga sünkroonitakse Health Connecti, lisaks telefoni teavitused ja kõned, muusika juhtimine, ilm, kalender, äratused, sihverplaadid, kaamera päästik ja telefoni GPS treeningute jaoks. Proovitud HUAWEI Band 11-ga. Uus OpenWatch 0.10.0-s.' },
       { title: 'Xiaomi S400 kaal', text: 'Iga kaalumine salvestub kohe Health Connecti, olgu rakendus avatud või suletud. Keharasva, rasvavaba massi ja kehavett hindab telefon.' },
       { title: 'Omroni vererõhumõõtjad', text: 'X2+ Connect ja M2+ Connect, mida loetakse Omroni enda protokolli kaudu. Iga näit salvestub koos pulsiga Health Connecti varsti pärast mõõtmist, olgu rakendus avatud või suletud. Uus OpenWatchi versioonis 0.9.0.' },
-      { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Uus OpenWatchi versioonis 0.5.0.' },
+      { title: 'Standardsed Bluetoothi seadmed', text: 'Pulsivööd, kaalud, vererõhumõõtjad ja glükomeetrid, mis kasutavad Bluetoothi standardseid terviseprofiile: nende näidud lähevad Health Connecti. Alates OpenWatchi versioonist 0.12.0 ka ratta kiiruse-, kadentsi- ja võimsusandurid ning jooksu jalaandurid treeningu jaoks, mille salvestad OpenVitalsis.' },
       { title: 'AirPods ja Beats LibrePodsi kaudu', text: 'Pulss, mida AirPods Pro 3 mõõdavad ja LibrePods Health Connecti kirjutab, loetakse tagasi reaalajas pulsina treeningule, mida OpenVitalsis salvestad. OpenWatch ei ühendu kõrvaklappidega ega kirjuta midagi. Uus OpenWatchi versioonis 0.11.0.' }
     ],
     privacyTitle: 'Kuhu sinu andmed lähevad',
@@ -71,7 +71,7 @@ const et: Messages = {
     },
     satellites: {
       title: 'Satelliidiandmed Huawei kelladele',
-      text: 'GPS-iga Huawei kell leiab oma asukoha sekunditega, kui telefon annab talle satelliitide orbiidid. OpenWatchil puudub internetiühendus, seepärast küsib ta neid OpenBridge’ilt. See on katseline, välja lülitatud, kuni sa selle sisse lülitad, ja praegu ainult mõlema rakenduse öistes (nightly) versioonides.',
+      text: 'GPS-iga Huawei kell leiab oma asukoha sekunditega, kui telefon annab talle satelliitide orbiidid. OpenWatchil puudub internetiühendus, seepärast küsib ta neid OpenBridge’ilt. See on katseline, välja lülitatud, kuni sa selle sisse lülitad, ja vajab OpenBridge’i versiooni 0.3.0 ja OpenWatchi versiooni 0.12.0 või uuemat.',
       cards: [
         { title: 'Praegused orbiidid avalikest andmetest', text: 'Need põhinevad sellel, mida GPS-i, GLONASS-i, Galileo ja BeiDou satelliidid edastavad ja mida avaldab Saksamaa kartograafia ja geodeesia amet BKG. Need laaditakse alla ainult siis, kui kell neid küsib, kõige rohkem iga 15 minuti järel.' },
         { title: 'Prognoositud orbiidid Huaweilt', text: 'Teine lüliti lisab lähipäevade orbiidid, mida kell samuti küsib ja mida teeb ainult Huawei. Need tulevad Huawei serveritest, ilma Huawei kontota.' },
@@ -91,7 +91,7 @@ const et: Messages = {
       { title: 'Ilma kontota, ilma Hale serverita', text: 'Kaardid tulevad Mapsforge’i kaartide avalikust peegelserverist, satelliidiandmed BKG-lt ja ainult siis, kui selle sisse lülitad, ka Huaweilt.' }
     ],
     statusTitle: 'Kus asi on',
-    statusText: 'Ükski veebiteenus pole veel ühendatud. Jagatud andmete lugemiseks on vaja OpenVitalsi versiooni 2.18.0 või uuemat, kaartide jaoks 2.22.3 või uuemat. Satelliidiandmed on katselised ja praegu ainult OpenBridge’i ja OpenWatchi öistes (nightly) versioonides. Jälgi tööd GitHubis.'
+    statusText: 'Ükski veebiteenus pole veel ühendatud. Jagatud andmete lugemiseks on vaja OpenVitalsi versiooni 2.18.0 või uuemat, kaartide jaoks 2.22.3 või uuemat. Satelliidiandmed on katselised ja vajavad OpenBridge’i versiooni 0.3.0 ja OpenWatchi versiooni 0.12.0 või uuemat. Jälgi tööd GitHubis.'
   },
   websitePrivacy: {
     metaDescription: 'Mida hale.ngo külastamisel kogub: küpsisteta statistika, keeleküpsis ja majutuse logid.',
@@ -249,8 +249,8 @@ const et: Messages = {
         text: 'Kõik su kantava seadme näitajad jõuavad Health Connecti: unefaasid, pulss, HRV, sammud ja treeningud on koos ühes selges kokkuvõttes.'
       },
       {
-        title: 'Reaalajas andurid ühenduvad otse',
-        text: 'BLE-pulsivööd ning sagedus- ja võimsusandurid ühenduvad treeningu salvestamise ajal endiselt otse rakendusega ja edastavad reaalajas andmeid, ning OpenWatchi kaudu saab seda teha ka sinu kella pulss.'
+        title: 'Reaalajas andurid OpenWatchi kaudu',
+        text: 'Pulsivööd, ratta kiiruse-, kadentsi- ja võimsusandurid ning jooksu jalaandurid seotakse OpenWatchis ja need annavad OpenVitalsile treeningu salvestamise ajal reaalajas andmeid, nagu ka sinu kella pulss.'
       }
     ]
   },
@@ -270,7 +270,7 @@ const et: Messages = {
       },
       {
         title: 'Salvesta tegevusi ja treeninguid',
-        text: 'GPS-marsruudid võrguühenduseta kaartidel, mis pöörlevad ja järgivad sind, CoMapsi reaalajas pöördejuhised koos kavandatud marsruudiga kaardil, BLE-pulsi-, sagedus- ja võimsusandurid, häälteated, ringid ja korduste lugemine. Salvestusel võib olla eesmärk: aeg, vahemaa, tempo, intervallid, pulsitsoon või energia. Treeningplaani koostad ühe korra ja läbid seda juhendatud treeninguna: igal harjutusel on oma seeriad, raskus ja puhkeaeg, telefon loeb kordusi ja puhkeajal jookseb pöördloendus. Imporditud ja salvestatud marsruutide kõrgust korrigeeritakse telefoni salvestatud kõrguspaanide abil. Iga treeningu saab ilma marsruudita eksportida TCX-, FIT- või CSV-failina. Health Connecti kirjutatakse alles siis, kui salvestad.',
+        text: 'GPS-marsruudid võrguühenduseta kaartidel, mis pöörlevad ja järgivad sind, CoMapsi reaalajas pöördejuhised koos kavandatud marsruudiga kaardil, BLE-pulsi-, sagedus- ja võimsusandurid, häälteated, ringid ja korduste lugemine. GPS-iga kõnd, jooks või rattasõit võib ise peatuda ja jätkuda. Salvestusel võib olla eesmärk: aeg, vahemaa, tempo, intervallid, pulsitsoon või energia. Treeningplaani koostad ühe korra ja läbid seda juhendatud treeninguna: igal harjutusel on oma seeriad, raskus ja puhkeaeg, telefon loeb kordusi ja puhkeajal jookseb pöördloendus. Imporditud ja salvestatud marsruutide kõrgust korrigeeritakse telefoni salvestatud kõrguspaanide abil. Iga treeningu saab ilma marsruudita eksportida TCX-, FIT- või CSV-failina. Health Connecti kirjutatakse alles siis, kui salvestad.',
         accent: '#d95c3f'
       },
       {

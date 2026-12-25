@@ -44,7 +44,7 @@ const pl: Messages = {
       { title: 'Opaski Huawei i Honor', text: 'Przez własny protokół Bluetooth Huawei, bez aplikacji i konta Huawei: kroki, tętno, natlenienie krwi, sen z fazami, HRV i treningi z trasą synchronizowane z Health Connect, a do tego powiadomienia i połączenia telefonu, sterowanie muzyką, pogoda, kalendarz, alarmy, tarcze, spust aparatu i GPS telefonu dla treningów. Sprawdzone na HUAWEI Band 11. Nowość w OpenWatch 0.10.0.' },
       { title: 'Waga Xiaomi S400', text: 'Każde ważenie trafia od razu do Health Connect, przy otwartej lub zamkniętej aplikacji. Tkankę tłuszczową, beztłuszczową masę ciała i wodę szacuje telefon.' },
       { title: 'Ciśnieniomierze Omron', text: 'X2+ Connect i M2+ Connect, odczytywane własnym protokołem Omron. Każdy odczyt trafia do Health Connect razem z pulsem wkrótce po jego wykonaniu, przy otwartej lub zamkniętej aplikacji. Nowość w OpenWatch 0.9.0.' },
-      { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Nowość w OpenWatch 0.5.0.' },
+      { title: 'Standardowe urządzenia Bluetooth', text: 'Pasy do pomiaru tętna, wagi, ciśnieniomierze i glukometry obsługujące standardowe profile zdrowotne Bluetooth: ich odczyty trafiają do Health Connect. Od OpenWatch 0.12.0 także rowerowe czujniki prędkości, kadencji i mocy oraz biegowe czujniki na but, do treningu nagrywanego w OpenVitals.' },
       { title: 'AirPods i Beats przez LibrePods', text: 'Tętno mierzone przez AirPods Pro 3, które LibrePods zapisuje w Health Connect, odczytywane z powrotem jako tętno na żywo dla treningu nagrywanego w OpenVitals. OpenWatch nie łączy się ze słuchawkami i niczego nie zapisuje. Nowość w OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Dokąd trafiają Twoje dane',
@@ -71,7 +71,7 @@ const pl: Messages = {
     },
     satellites: {
       title: 'Dane satelitarne dla zegarków Huawei',
-      text: 'Zegarek Huawei z GPS znajduje pozycję w kilka sekund, gdy telefon poda mu orbity satelitów. OpenWatch nie ma dostępu do internetu, więc prosi o nie OpenBridge. To funkcja eksperymentalna, wyłączona, dopóki jej nie włączysz, i na razie dostępna tylko w wersjach nightly obu aplikacji.',
+      text: 'Zegarek Huawei z GPS znajduje pozycję w kilka sekund, gdy telefon poda mu orbity satelitów. OpenWatch nie ma dostępu do internetu, więc prosi o nie OpenBridge. To funkcja eksperymentalna, wyłączona, dopóki jej nie włączysz, i wymaga OpenBridge 0.3.0 oraz OpenWatch 0.12.0 lub nowszych wersji.',
       cards: [
         { title: 'Bieżące orbity z danych publicznych', text: 'Powstają z tego, co nadają satelity GPS, GLONASS, Galileo i BeiDou, a publikuje BKG, niemiecki federalny urząd kartografii i geodezji. Są pobierane tylko wtedy, gdy zegarek o nie poprosi, najwyżej co 15 minut.' },
         { title: 'Prognozowane orbity od Huawei', text: 'Drugi przełącznik dodaje orbity na najbliższe dni, o które zegarek też prosi, a które tworzy tylko Huawei. Pochodzą z serwerów Huawei, bez konta Huawei.' },
@@ -91,7 +91,7 @@ const pl: Messages = {
       { title: 'Bez konta, bez serwera Hale', text: 'Mapy pochodzą z publicznego serwera lustrzanego map Mapsforge, a dane satelitarne z BKG i, tylko jeśli to włączysz, od Huawei.' }
     ],
     statusTitle: 'Na jakim jest etapie',
-    statusText: 'Żadna usługa online nie jest jeszcze podłączona. Odczyt udostępnianych danych wymaga OpenVitals 2.18.0 lub nowszej wersji, a mapy 2.22.3 lub nowszej. Dane satelitarne są eksperymentalne i na razie dostępne tylko w wersjach nightly OpenBridge i OpenWatch. Śledź prace na GitHubie.'
+    statusText: 'Żadna usługa online nie jest jeszcze podłączona. Odczyt udostępnianych danych wymaga OpenVitals 2.18.0 lub nowszej wersji, a mapy 2.22.3 lub nowszej. Dane satelitarne są eksperymentalne i wymagają OpenBridge 0.3.0 oraz OpenWatch 0.12.0 lub nowszych wersji. Śledź prace na GitHubie.'
   },
   websitePrivacy: {
     metaDescription: 'Co hale.ngo zbiera podczas wizyty: statystyki bez plików cookie, plik cookie z językiem i logi hostingu.',
@@ -249,8 +249,8 @@ const pl: Messages = {
         text: 'Wszystkie pomiary z urządzenia trafiają do Health Connect: fazy snu, tętno, HRV, kroki i treningi widzisz w jednym czytelnym panelu.'
       },
       {
-        title: 'Czujniki na żywo łączą się bezpośrednio',
-        text: 'Pasy BLE do pomiaru tętna oraz czujniki kadencji i mocy nadal łączą się bezpośrednio z aplikacją i przesyłają dane na żywo, gdy rejestrujesz trening, a przez OpenWatch może to robić także tętno z Twojego zegarka.'
+        title: 'Czujniki na żywo przez OpenWatch',
+        text: 'Pasy do pomiaru tętna, rowerowe czujniki prędkości, kadencji i mocy oraz biegowe czujniki na but parujesz w OpenWatch. Przesyłają do OpenVitals dane na żywo, gdy rejestrujesz trening, podobnie jak tętno z Twojego zegarka.'
       }
     ]
   },
@@ -270,7 +270,7 @@ const pl: Messages = {
       },
       {
         title: 'Rejestruj aktywności i treningi',
-        text: 'Trasy GPS na mapach offline, które obracają się i podążają za Tobą, nawigacja CoMaps na żywo ze wskazówkami zakręt po zakręcie i zaplanowaną trasą na mapie, czujniki BLE tętna, kadencji i mocy, komunikaty głosowe, okrążenia i liczenie powtórzeń. Nagranie może mieć cel: czas, dystans, tempo, interwały, strefę tętna lub energię. Plany treningowe tworzysz raz i uruchamiasz jako sesje prowadzone krok po kroku: serie, ciężar i przerwa dla każdego ćwiczenia, powtórzenia liczone przez telefon i przerwy z odliczaniem. Zaimportowane i nagrane trasy mają poprawianą wysokość na podstawie kafelków wysokościowych zapisanych w telefonie. Każdy trening możesz wyeksportować bez trasy jako TCX, FIT lub CSV. Do Health Connect trafia dopiero wtedy, gdy go zapiszesz.',
+        text: 'Trasy GPS na mapach offline, które obracają się i podążają za Tobą, nawigacja CoMaps na żywo ze wskazówkami zakręt po zakręcie i zaplanowaną trasą na mapie, czujniki BLE tętna, kadencji i mocy, komunikaty głosowe, okrążenia i liczenie powtórzeń. Spacer, bieg lub jazda z GPS mogą same się wstrzymać i wznowić. Nagranie może mieć cel: czas, dystans, tempo, interwały, strefę tętna lub energię. Plany treningowe tworzysz raz i uruchamiasz jako sesje prowadzone krok po kroku: serie, ciężar i przerwa dla każdego ćwiczenia, powtórzenia liczone przez telefon i przerwy z odliczaniem. Zaimportowane i nagrane trasy mają poprawianą wysokość na podstawie kafelków wysokościowych zapisanych w telefonie. Każdy trening możesz wyeksportować bez trasy jako TCX, FIT lub CSV. Do Health Connect trafia dopiero wtedy, gdy go zapiszesz.',
         accent: '#d95c3f'
       },
       {

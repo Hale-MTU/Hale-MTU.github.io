@@ -44,7 +44,7 @@ const fr: Messages = {
       { title: 'Bracelets Huawei et Honor', text: 'Via le protocole Bluetooth propre à Huawei, sans app ni compte Huawei : pas, fréquence cardiaque, oxygène sanguin, sommeil avec ses phases, VFC et entraînements avec leur itinéraire synchronisés avec Santé Connect, ainsi que les notifications et appels du téléphone, les commandes musicales, la météo, l\'agenda, les alarmes, les cadrans, un déclencheur photo et le GPS du téléphone pour les entraînements. Testé avec un HUAWEI Band 11. Nouveau dans OpenWatch 0.10.0.' },
       { title: 'Balance Xiaomi S400', text: 'Chaque pesée est enregistrée dans Health Connect aussitôt, appli ouverte ou fermée. La masse grasse, la masse maigre et l\'eau corporelle sont estimées sur le téléphone.' },
       { title: 'Tensiomètres Omron', text: 'Le X2+ Connect et le M2+ Connect, lus par le protocole propre à Omron. Chaque mesure est enregistrée dans Santé Connect avec son pouls peu après la prise, appli ouverte ou fermée. Nouveau dans OpenWatch 0.9.0.' },
-      { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Nouveau dans OpenWatch 0.5.0.' },
+      { title: 'Appareils Bluetooth standard', text: 'Ceintures cardio, balances, tensiomètres et glucomètres compatibles avec les profils santé standard du Bluetooth : leurs mesures vont dans Santé Connect. Depuis OpenWatch 0.12.0, aussi les capteurs de vitesse, de cadence et de puissance d\'un vélo et les capteurs de foulée, pour un entraînement enregistré dans OpenVitals.' },
       { title: 'AirPods et Beats, via LibrePods', text: 'La fréquence cardiaque que mesurent des AirPods Pro 3 et que LibrePods écrit dans Santé Connect, relue comme fréquence cardiaque en direct pour un entraînement que vous enregistrez dans OpenVitals. OpenWatch ne se connecte pas aux écouteurs et n\'écrit rien. Nouveau dans OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Où vont vos données',
@@ -71,7 +71,7 @@ const fr: Messages = {
     },
     satellites: {
       title: 'Des données satellites pour les montres Huawei',
-      text: 'Une montre Huawei avec GPS trouve sa position en quelques secondes quand le téléphone lui donne les orbites des satellites. OpenWatch n\'a pas accès à internet et les demande donc à OpenBridge. C\'est expérimental, désactivé tant que vous ne l\'activez pas et, pour l\'instant, réservé aux versions nightly des deux applis.',
+      text: 'Une montre Huawei avec GPS trouve sa position en quelques secondes quand le téléphone lui donne les orbites des satellites. OpenWatch n\'a pas accès à internet et les demande donc à OpenBridge. C\'est expérimental, désactivé tant que vous ne l\'activez pas et demande OpenBridge 0.3.0 et OpenWatch 0.12.0 ou une version ultérieure.',
       cards: [
         { title: 'Orbites actuelles, de données publiques', text: 'Établies à partir de ce que diffusent les satellites GPS, GLONASS, Galileo et BeiDou, publié par le BKG, l\'agence fédérale allemande de cartographie et de géodésie. Téléchargées seulement quand la montre les demande, au plus toutes les 15 minutes.' },
         { title: 'Orbites prévues, de Huawei', text: 'Un second interrupteur ajoute les orbites des prochains jours, que la montre demande aussi et que seul Huawei produit. Elles viennent des serveurs de Huawei, sans compte Huawei.' },
@@ -91,7 +91,7 @@ const fr: Messages = {
       { title: 'Sans compte, sans serveur Hale', text: 'Les cartes viennent d\'un miroir public des cartes Mapsforge, et les données satellites du BKG et, seulement si vous l\'activez, de Huawei.' }
     ],
     statusTitle: 'Où elle en est',
-    statusText: 'Aucun service en ligne n\'est encore connecté. La lecture des données partagées demande OpenVitals 2.18.0 ou une version ultérieure, et les cartes la 2.22.3 ou une version ultérieure. Les données satellites sont expérimentales et, pour l\'instant, réservées aux versions nightly d\'OpenBridge et d\'OpenWatch. Suivez le travail sur GitHub.'
+    statusText: 'Aucun service en ligne n\'est encore connecté. La lecture des données partagées demande OpenVitals 2.18.0 ou une version ultérieure, et les cartes la 2.22.3 ou une version ultérieure. Les données satellites sont expérimentales et demandent OpenBridge 0.3.0 et OpenWatch 0.12.0 ou une version ultérieure. Suivez le travail sur GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Ce que hale.ngo collecte lors de votre visite : statistiques sans cookies, cookie de langue et journaux d\'hébergement.',
@@ -249,8 +249,8 @@ const fr: Messages = {
         text: "Toutes les mesures de votre objet connecté arrivent dans Santé Connect : phases de sommeil, fréquence cardiaque, VFC, pas et entraînements s'affichent dans un tableau de bord clair."
       },
       {
-        title: 'Les capteurs en direct restent reliés directement',
-        text: "Les ceintures cardiaques BLE et les capteurs de cadence et de puissance continuent de se connecter directement à l'application pour les données en direct pendant l'enregistrement d'un entraînement, et via OpenWatch, la fréquence cardiaque de votre montre aussi."
+        title: 'Les capteurs en direct passent par OpenWatch',
+        text: "Les ceintures cardiaques, les capteurs de vitesse, de cadence et de puissance d'un vélo et les capteurs de foulée s'associent dans OpenWatch et donnent des données en direct à OpenVitals pendant l'enregistrement d'un entraînement, tout comme la fréquence cardiaque de votre montre."
       }
     ]
   },
@@ -270,7 +270,7 @@ const fr: Messages = {
       },
       {
         title: 'Enregistrez activités et entraînements',
-        text: "Itinéraires GPS tracés sur des cartes hors ligne qui pivotent et vous suivent, guidage CoMaps étape par étape en direct avec l'itinéraire prévu sur la carte, capteurs BLE de fréquence cardiaque, de cadence et de puissance, annonces vocales, tours et comptage des répétitions. Un enregistrement peut viser un objectif : une durée, une distance, une allure, des intervalles, une zone de fréquence cardiaque ou une dépense d'énergie. Des plans d'entraînement créés une fois puis suivis en séances guidées, avec séries, charge et repos pour chaque exercice, répétitions comptées par le téléphone et temps de repos avec compte à rebours. Les itinéraires importés et enregistrés voient leur altitude corrigée grâce aux tuiles d'altitude stockées sur le téléphone. Tout entraînement s'exporte sans son itinéraire en TCX, FIT ou CSV. Rien n'est écrit dans Santé Connect tant que vous n'avez pas sauvegardé.",
+        text: "Itinéraires GPS tracés sur des cartes hors ligne qui pivotent et vous suivent, guidage CoMaps étape par étape en direct avec l'itinéraire prévu sur la carte, capteurs BLE de fréquence cardiaque, de cadence et de puissance, annonces vocales, tours et comptage des répétitions. Une marche, une course ou une sortie à vélo avec GPS peut se mettre en pause et reprendre toute seule. Un enregistrement peut viser un objectif : une durée, une distance, une allure, des intervalles, une zone de fréquence cardiaque ou une dépense d'énergie. Des plans d'entraînement créés une fois puis suivis en séances guidées, avec séries, charge et repos pour chaque exercice, répétitions comptées par le téléphone et temps de repos avec compte à rebours. Les itinéraires importés et enregistrés voient leur altitude corrigée grâce aux tuiles d'altitude stockées sur le téléphone. Tout entraînement s'exporte sans son itinéraire en TCX, FIT ou CSV. Rien n'est écrit dans Santé Connect tant que vous n'avez pas sauvegardé.",
         accent: '#d95c3f'
       },
       {

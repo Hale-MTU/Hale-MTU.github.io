@@ -44,7 +44,7 @@ const gl: Messages = {
       { title: 'Pulseiras Huawei e Honor', text: 'Co protocolo Bluetooth propio de Huawei, sen app nin conta de Huawei: pasos, frecuencia cardíaca, osíxeno no sangue, sono coas súas fases, VFC e adestramentos coa súa ruta sincronizados con Health Connect, ademais das notificacións e chamadas do teléfono, controis de música, o tempo, o calendario, alarmas, esferas, un disparador da cámara e o GPS do teléfono para os adestramentos. Probado cunha HUAWEI Band 11. Novo en OpenWatch 0.10.0.' },
       { title: 'Báscula Xiaomi S400', text: 'Cada pesaxe gárdase en Health Connect ao momento, coa app aberta ou pechada. A graxa corporal, a masa magra e a auga corporal estímanse no teléfono.' },
       { title: 'Tensiómetros Omron', text: 'O X2+ Connect e o M2+ Connect, lidos co protocolo propio de Omron. Cada lectura gárdase en Health Connect co seu pulso pouco despois de tomala, coa app aberta ou pechada. Novidade en OpenWatch 0.9.0.' },
-      { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardíaca, básculas, tensiómetros e glucómetros compatibles cos perfís de saúde estándar de Bluetooth: as súas lecturas van a Health Connect. Novidade en OpenWatch 0.5.0.' },
+      { title: 'Dispositivos Bluetooth estándar', text: 'Bandas de frecuencia cardíaca, básculas, tensiómetros e glucómetros compatibles cos perfís de saúde estándar de Bluetooth: as súas lecturas van a Health Connect. Desde OpenWatch 0.12.0 tamén os sensores de velocidade, cadencia e potencia dunha bicicleta e os sensores de pé para correr, para un adestramento que gravas en OpenVitals.' },
       { title: 'AirPods e Beats, a través de LibrePods', text: 'A frecuencia cardíaca que miden uns AirPods Pro 3 e que LibrePods escribe en Health Connect, lida de volta como frecuencia cardíaca en directo para un adestramento que graves en OpenVitals. OpenWatch non se conecta aos auriculares nin escribe nada. Novidade en OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Onde van os teus datos',
@@ -71,7 +71,7 @@ const gl: Messages = {
     },
     satellites: {
       title: 'Datos de satélites para reloxos Huawei',
-      text: 'Un reloxo Huawei con GPS atopa a súa posición en segundos cando o teléfono lle dá as órbitas dos satélites. OpenWatch non ten acceso a internet, así que llas pide a OpenBridge. É experimental, está desactivado ata que o actives e, polo de agora, só está nas versións nightly das dúas apps.',
+      text: 'Un reloxo Huawei con GPS atopa a súa posición en segundos cando o teléfono lle dá as órbitas dos satélites. OpenWatch non ten acceso a internet, así que llas pide a OpenBridge. É experimental, está desactivado ata que o actives e precisa OpenBridge 0.3.0 e OpenWatch 0.12.0 ou posteriores.',
       cards: [
         { title: 'Órbitas actuais de datos públicos', text: 'Obtéñense do que emiten os satélites de GPS, GLONASS, Galileo e BeiDou, publicado por BKG, a axencia federal alemá de cartografía e xeodesia. Descárganse só cando o reloxo as pide, como moito cada 15 minutos.' },
         { title: 'Órbitas previstas de Huawei', text: 'Un segundo interruptor engade as órbitas dos próximos días, que o reloxo tamén pide e que só fai Huawei. Veñen dos servidores de Huawei, sen conta de Huawei.' },
@@ -91,7 +91,7 @@ const gl: Messages = {
       { title: 'Sen conta, sen servidor de Hale', text: 'Os mapas veñen dunha réplica pública dos mapas de Mapsforge, e os datos de satélites, de BKG e, só se o activas, de Huawei.' }
     ],
     statusTitle: 'En que punto está',
-    statusText: 'Aínda non hai ningún servizo en liña conectado. Ler os datos compartidos precisa OpenVitals 2.18.0 ou posterior, e os mapas, a 2.22.3 ou posterior. Os datos de satélites son experimentais e, polo de agora, só están nas versións nightly de OpenBridge e OpenWatch. Segue o traballo en GitHub.'
+    statusText: 'Aínda non hai ningún servizo en liña conectado. Ler os datos compartidos precisa OpenVitals 2.18.0 ou posterior, e os mapas, a 2.22.3 ou posterior. Os datos de satélites son experimentais e precisan OpenBridge 0.3.0 e OpenWatch 0.12.0 ou posteriores. Segue o traballo en GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'Que recolle hale.ngo cando o visitas: estatísticas sen cookies, unha cookie de idioma e rexistros do aloxamento.',
@@ -249,8 +249,8 @@ const gl: Messages = {
         text: 'Todas as métricas do teu wearable chegan a Health Connect: fases do sono, frecuencia cardíaca, VFC, pasos e adestramentos aparecen nun panel claro.'
       },
       {
-        title: 'Os sensores en directo conéctanse sen intermediarios',
-        text: 'As bandas de frecuencia cardíaca BLE e os sensores de cadencia e potencia seguen conectándose á app para darche datos en directo mentres gravas un adestramento, e a través de OpenWatch tamén a frecuencia cardíaca do teu reloxo.'
+        title: 'Sensores en directo a través de OpenWatch',
+        text: 'As bandas de frecuencia cardíaca, os sensores de velocidade, cadencia e potencia dunha bicicleta e os sensores de pé para correr emparéllanse en OpenWatch e dan datos en directo a OpenVitals mentres gravas un adestramento, igual que a frecuencia cardíaca do teu reloxo.'
       }
     ]
   },
@@ -270,7 +270,7 @@ const gl: Messages = {
       },
       {
         title: 'Grava actividades e adestramentos',
-        text: 'Rutas GPS sobre mapas sen conexión que xiran e te seguen, guía xiro a xiro de CoMaps en directo coa ruta planificada no mapa, sensores BLE de frecuencia cardíaca, cadencia e potencia, avisos de voz, voltas e reconto de repeticións. Unha gravación pode ter un obxectivo: un tempo, unha distancia, un ritmo, intervalos, unha zona de frecuencia cardíaca ou enerxía. Plans de adestramento que creas unha vez e segues como sesións guiadas, con series, peso e descanso por exercicio, repeticións contadas polo teléfono e descansos con conta atrás. As rutas importadas e gravadas corrixen a súa altitude coas teselas de elevación gardadas no teléfono. Calquera adestramento pódese exportar sen a súa ruta como TCX, FIT ou CSV. Só se escribe en Health Connect cando gardas.',
+        text: 'Rutas GPS sobre mapas sen conexión que xiran e te seguen, guía xiro a xiro de CoMaps en directo coa ruta planificada no mapa, sensores BLE de frecuencia cardíaca, cadencia e potencia, avisos de voz, voltas e reconto de repeticións. Unha camiñada, carreira ou saída en bicicleta con GPS pode pararse e continuar soa. Unha gravación pode ter un obxectivo: un tempo, unha distancia, un ritmo, intervalos, unha zona de frecuencia cardíaca ou enerxía. Plans de adestramento que creas unha vez e segues como sesións guiadas, con series, peso e descanso por exercicio, repeticións contadas polo teléfono e descansos con conta atrás. As rutas importadas e gravadas corrixen a súa altitude coas teselas de elevación gardadas no teléfono. Calquera adestramento pódese exportar sen a súa ruta como TCX, FIT ou CSV. Só se escribe en Health Connect cando gardas.',
         accent: '#d95c3f'
       },
       {

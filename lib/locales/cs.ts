@@ -44,7 +44,7 @@ const cs: Messages = {
       { title: 'Náramky Huawei a Honor', text: 'Přes vlastní protokol Bluetooth od Huawei, bez aplikace a účtu Huawei: kroky, tep, okysličení krve, spánek s fázemi, HRV a tréninky s trasou se synchronizují do Health Connect, k tomu oznámení a hovory telefonu, ovládání hudby, počasí, kalendář, budíky, ciferníky, spoušť fotoaparátu a GPS telefonu pro tréninky. Vyzkoušeno s HUAWEI Band 11. Novinka v OpenWatch 0.10.0.' },
       { title: 'Váha Xiaomi S400', text: 'Každé vážení se uloží do Health Connect hned, ať je aplikace otevřená, nebo zavřená. Tělesný tuk, svalovou hmotu a vodu odhaduje telefon.' },
       { title: 'Tlakoměry Omron', text: 'X2+ Connect a M2+ Connect, čtené vlastním protokolem Omronu. Každé měření se i s pulzem uloží do Health Connect krátce po pořízení, ať je aplikace otevřená, nebo zavřená. Novinka v OpenWatch 0.9.0.' },
-      { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Novinka v OpenWatch 0.5.0.' },
+      { title: 'Standardní zařízení Bluetooth', text: 'Hrudní pásy, váhy, tlakoměry a glukometry se standardními zdravotními profily Bluetooth: jejich naměřené hodnoty putují do Health Connect. Od OpenWatch 0.12.0 také senzory rychlosti, kadence a výkonu na kolo a běžecké nožní senzory pro trénink, který zaznamenáváte v OpenVitals.' },
       { title: 'AirPods a Beats přes LibrePods', text: 'Tep, který AirPods Pro 3 měří a LibrePods zapisuje do Health Connect, se čte zpět jako živý tep pro trénink zaznamenávaný v OpenVitals. OpenWatch se ke sluchátkům nepřipojuje a nic nezapisuje. Novinka v OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Kam jdou vaše data',
@@ -71,7 +71,7 @@ const cs: Messages = {
     },
     satellites: {
       title: 'Satelitní data pro hodinky Huawei',
-      text: 'Hodinky Huawei s GPS určí polohu během několika sekund, když jim telefon předá dráhy družic. OpenWatch nemá přístup k internetu, a proto o ně požádá OpenBridge. Funkce je experimentální, vypnutá, dokud ji nezapnete, a zatím jen v nočních sestaveních (nightly) obou aplikací.',
+      text: 'Hodinky Huawei s GPS určí polohu během několika sekund, když jim telefon předá dráhy družic. OpenWatch nemá přístup k internetu, a proto o ně požádá OpenBridge. Funkce je experimentální, vypnutá, dokud ji nezapnete, a vyžaduje OpenBridge 0.3.0 a OpenWatch 0.12.0 nebo novější.',
       cards: [
         { title: 'Aktuální dráhy z veřejných dat', text: 'Vycházejí z toho, co vysílají družice GPS, GLONASS, Galileo a BeiDou a co zveřejňuje BKG, německý spolkový úřad pro kartografii a geodézii. Stahují se jen tehdy, když o ně hodinky požádají, nejvýše jednou za 15 minut.' },
         { title: 'Předpověděné dráhy od Huawei', text: 'Druhý přepínač přidá dráhy na příští dny, o které hodinky také žádají a které vytváří jen Huawei. Stahují se ze serverů Huawei, bez účtu Huawei.' },
@@ -91,7 +91,7 @@ const cs: Messages = {
       { title: 'Bez účtu, bez serveru Hale', text: 'Mapy pocházejí z veřejného zrcadla map Mapsforge, satelitní data z BKG a od Huawei jen tehdy, když to zapnete.' }
     ],
     statusTitle: 'Kde to stojí',
-    statusText: 'Zatím není připojena žádná online služba. Čtení sdílených dat vyžaduje OpenVitals 2.18.0 nebo novější, mapy verzi 2.22.3 nebo novější. Satelitní data jsou experimentální a zatím jen v nočních sestaveních OpenBridge a OpenWatch. Vývoj můžete sledovat na GitHubu.'
+    statusText: 'Zatím není připojena žádná online služba. Čtení sdílených dat vyžaduje OpenVitals 2.18.0 nebo novější, mapy verzi 2.22.3 nebo novější. Satelitní data jsou experimentální a vyžadují OpenBridge 0.3.0 a OpenWatch 0.12.0 nebo novější. Vývoj můžete sledovat na GitHubu.'
   },
   websitePrivacy: {
     metaDescription: 'Co hale.ngo shromažďuje při vaší návštěvě: statistiky bez cookies, cookie s jazykem a záznamy hostingu.',
@@ -249,8 +249,8 @@ const cs: Messages = {
         text: 'Všechny metriky z vašeho zařízení končí v Health Connect: fáze spánku, srdeční tep, HRV, kroky a tréninky uvidíte v jednom srozumitelném přehledu.'
       },
       {
-        title: 'Senzory v reálném čase se připojují přímo',
-        text: 'Pásy na měření tepu přes BLE a senzory kadence a výkonu se dál připojují přímo k aplikaci a posílají data v reálném čase, když zaznamenáváte trénink, a přes OpenWatch to zvládne i tep z vašich hodinek.'
+        title: 'Senzory v reálném čase přes OpenWatch',
+        text: 'Hrudní pásy, senzory rychlosti, kadence a výkonu na kolo a běžecké nožní senzory se párují v OpenWatch a posílají do OpenVitals data v reálném čase, když zaznamenáváte trénink, stejně jako tep z vašich hodinek.'
       }
     ]
   },
@@ -270,7 +270,7 @@ const cs: Messages = {
       },
       {
         title: 'Zaznamenávejte aktivity a tréninky',
-        text: 'Trasy GPS na offline mapách, které se otáčejí a sledují vaši polohu, navigace CoMaps v reálném čase s pokyny k odbočení a plánovanou trasou na mapě, senzory tepu, kadence a výkonu přes BLE, hlasová hlášení, kola a počítání opakování. Záznam může mít cíl: čas, vzdálenost, tempo, intervaly, tepovou zónu nebo energii. Tréninkové plány vytvoříte jednou a pak je spouštíte jako řízené tréninky: série, váha a odpočinek u každého cviku, opakování počítá telefon a odpočinek se sám odpočítává. Importovaným i zaznamenaným trasám se opraví nadmořská výška podle výškových dlaždic uložených v telefonu. Každý trénink lze exportovat bez trasy jako TCX, FIT nebo CSV. Do Health Connect se zapíše, až když ho uložíte.',
+        text: 'Trasy GPS na offline mapách, které se otáčejí a sledují vaši polohu, navigace CoMaps v reálném čase s pokyny k odbočení a plánovanou trasou na mapě, senzory tepu, kadence a výkonu přes BLE, hlasová hlášení, kola a počítání opakování. Chůze, běh nebo jízda na kole s GPS se může sama pozastavit a znovu spustit. Záznam může mít cíl: čas, vzdálenost, tempo, intervaly, tepovou zónu nebo energii. Tréninkové plány vytvoříte jednou a pak je spouštíte jako řízené tréninky: série, váha a odpočinek u každého cviku, opakování počítá telefon a odpočinek se sám odpočítává. Importovaným i zaznamenaným trasám se opraví nadmořská výška podle výškových dlaždic uložených v telefonu. Každý trénink lze exportovat bez trasy jako TCX, FIT nebo CSV. Do Health Connect se zapíše, až když ho uložíte.',
         accent: '#d95c3f'
       },
       {

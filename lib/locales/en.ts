@@ -44,7 +44,7 @@ const en: Messages = {
       { title: 'Huawei and Honor bands', text: 'Over Huawei\'s own Bluetooth protocol, with no Huawei app or account: steps, heart rate, blood oxygen, sleep with its stages, HRV and workouts with their route synced to Health Connect, plus the phone\'s notifications and calls, music controls, weather, calendar, alarms, watch faces, a camera shutter and the phone\'s GPS for workouts. Tried on a HUAWEI Band 11. New in OpenWatch 0.10.0.' },
       { title: 'Xiaomi S400 scale', text: 'Every weigh-in saved to Health Connect as it happens, with the app open or closed. Body fat, lean mass and body water are estimated on the phone.' },
       { title: 'Omron blood pressure monitors', text: 'The X2+ Connect and M2+ Connect, read over Omron\'s own protocol. Each reading is saved to Health Connect with its pulse soon after you take it, with the app open or closed. New in OpenWatch 0.9.0.' },
-      { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. New in OpenWatch 0.5.0.' },
+      { title: 'Standard Bluetooth devices', text: 'Heart rate straps, scales, blood pressure monitors and glucose meters that speak the Bluetooth standard health profiles: their readings go to Health Connect. Since OpenWatch 0.12.0 also a bike\'s speed, cadence and power sensors and running foot pods, for a workout you record in OpenVitals.' },
       { title: 'AirPods and Beats, through LibrePods', text: 'The heart rate AirPods Pro 3 measure, which LibrePods writes to Health Connect, read back as a live heart rate for a workout you record in OpenVitals. OpenWatch opens no link to the earbuds and writes nothing. New in OpenWatch 0.11.0.' }
     ],
     privacyTitle: 'Where your data goes',
@@ -71,7 +71,7 @@ const en: Messages = {
     },
     satellites: {
       title: 'Satellite data for Huawei watches',
-      text: 'A Huawei watch with GPS finds its position in seconds when the phone gives it the satellites\' orbits. OpenWatch has no internet access, so it asks OpenBridge. This is experimental, off until you turn it on, and for now only in the nightly builds of both apps.',
+      text: 'A Huawei watch with GPS finds its position in seconds when the phone gives it the satellites\' orbits. OpenWatch has no internet access, so it asks OpenBridge. This is experimental, off until you turn it on, and needs OpenBridge 0.3.0 and OpenWatch 0.12.0 or newer.',
       cards: [
         { title: 'Current orbits from public data', text: 'Made from what the GPS, GLONASS, Galileo and BeiDou satellites broadcast, as published by BKG, Germany\'s federal agency for cartography and geodesy. Downloaded only when the watch asks, at most every 15 minutes.' },
         { title: 'Predicted orbits from Huawei', text: 'A second switch adds the orbits for the coming days, which the watch also asks for and only Huawei makes. They come from Huawei\'s servers, with no Huawei account.' },
@@ -91,7 +91,7 @@ const en: Messages = {
       { title: 'No account, no Hale server', text: 'Maps come from a public mirror of the Mapsforge maps, and satellite data from BKG and, only if you turn it on, Huawei.' }
     ],
     statusTitle: 'Where it stands',
-    statusText: 'No online service is connected yet. Reading shared data needs OpenVitals 2.18.0 or newer, and maps need 2.22.3 or newer. Satellite data is experimental and, for now, only in the nightly builds of OpenBridge and OpenWatch. Follow the work on GitHub.'
+    statusText: 'No online service is connected yet. Reading shared data needs OpenVitals 2.18.0 or newer, and maps need 2.22.3 or newer. Satellite data is experimental and needs OpenBridge 0.3.0 and OpenWatch 0.12.0 or newer. Follow the work on GitHub.'
   },
   websitePrivacy: {
     metaDescription: 'What hale.ngo collects when you visit: cookie-free statistics, a language cookie and hosting logs.',
@@ -279,8 +279,8 @@ const en: Messages = {
         text: 'All your wearable metrics land in Health Connect: sleep stages, heart rate, HRV, steps, and workouts appear in one clear dashboard.'
       },
       {
-        title: 'Live sensors stay direct',
-        text: 'BLE heart-rate straps and cadence and power sensors still connect to the app for live data while you record a workout, and through OpenWatch so can your watch\'s heart rate.'
+        title: 'Live sensors through OpenWatch',
+        text: 'Heart rate straps, a bike\'s speed, cadence and power sensors and running foot pods pair in OpenWatch and give OpenVitals live data while you record a workout, and so does your watch\'s heart rate.'
       }
     ]
   },
@@ -300,7 +300,7 @@ const en: Messages = {
       },
       {
         title: 'Record activities and workouts',
-        text: 'GPS routes drawn on offline maps that rotate and follow you, live CoMaps turn-by-turn guidance with the planned route on the map, BLE heart-rate, cadence, and power sensors, voice announcements, laps, and rep counting. A recording can run toward a goal: a time, a distance, a pace, intervals, a heart rate zone or energy. Workout plans built once and run as guided sessions, with sets, weight and rest per exercise, reps counted by the phone and rests that count down. Imported and recorded routes get their altitude corrected from elevation tiles stored on the phone. Any workout exports without its route as TCX, FIT, or CSV. Written to Health Connect only when you save.',
+        text: 'GPS routes drawn on offline maps that rotate and follow you, live CoMaps turn-by-turn guidance with the planned route on the map, BLE heart-rate, cadence, and power sensors, voice announcements, laps, and rep counting. A GPS walk, run or ride can pause and resume by itself. A recording can run toward a goal: a time, a distance, a pace, intervals, a heart rate zone or energy. Workout plans built once and run as guided sessions, with sets, weight and rest per exercise, reps counted by the phone and rests that count down. Imported and recorded routes get their altitude corrected from elevation tiles stored on the phone. Any workout exports without its route as TCX, FIT, or CSV. Written to Health Connect only when you save.',
         accent: '#d95c3f'
       },
       {

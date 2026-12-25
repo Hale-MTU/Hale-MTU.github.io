@@ -44,7 +44,7 @@ const fi: Messages = {
       { title: 'Huawein ja Honorin rannekkeet', text: 'Huawein omalla Bluetooth-protokollalla, ilman Huawein sovellusta tai tiliä: askeleet, syke, veren happipitoisuus, uni vaiheineen, sykevälivaihtelu ja treenit reitteineen synkronoidaan Health Connectiin, lisäksi puhelimen ilmoitukset ja puhelut, musiikin ohjaus, sää, kalenteri, herätykset, kellotaulut, kameran laukaisin ja puhelimen GPS treeneihin. Kokeiltu HUAWEI Band 11:llä. Uutta OpenWatch 0.10.0:ssa.' },
       { title: 'Xiaomi S400 -vaaka', text: 'Jokainen punnitus tallentuu heti Health Connectiin, oli sovellus auki tai kiinni. Kehon rasvan, rasvattoman massan ja kehon veden arvioi puhelin.' },
       { title: 'Omron-verenpainemittarit', text: 'X2+ Connect ja M2+ Connect, joita luetaan Omronin omalla protokollalla. Jokainen lukema tallentuu pulsseineen Health Connectiin pian mittauksen jälkeen, oli sovellus auki tai kiinni. Uutta OpenWatchin versiossa 0.9.0.' },
-      { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. Uutta OpenWatchin versiossa 0.5.0.' },
+      { title: 'Vakio-Bluetooth-laitteet', text: 'Sykevyöt, vaa\'at, verenpainemittarit ja verensokerimittarit, jotka käyttävät Bluetoothin vakiomuotoisia terveysprofiileja: niiden lukemat menevät Health Connectiin. OpenWatchin versiosta 0.12.0 alkaen myös pyörän nopeus-, kadenssi- ja tehoanturit sekä juoksun jalka-anturit harjoitukseen, jonka tallennat OpenVitalsissa.' },
       { title: 'AirPods ja Beats LibrePodsin kautta', text: 'AirPods Pro 3:n mittaama syke, jonka LibrePods kirjoittaa Health Connectiin, luetaan takaisin reaaliaikaisena sykkeenä harjoitukselle, jonka tallennat OpenVitalsissa. OpenWatch ei yhdisty kuulokkeisiin eikä kirjoita mitään. Uutta OpenWatchin versiossa 0.11.0.' }
     ],
     privacyTitle: 'Minne tietosi menevät',
@@ -71,7 +71,7 @@ const fi: Messages = {
     },
     satellites: {
       title: 'Satelliittitiedot Huawei-kelloille',
-      text: 'GPS:llä varustettu Huawei-kello löytää sijaintinsa sekunneissa, kun puhelin antaa sille satelliittien radat. OpenWatchilla ei ole pääsyä internetiin, joten se pyytää ne OpenBridgeltä. Toiminto on kokeellinen, pois päältä, kunnes otat sen käyttöön, ja toistaiseksi vain molempien sovellusten nightly-versioissa.',
+      text: 'GPS:llä varustettu Huawei-kello löytää sijaintinsa sekunneissa, kun puhelin antaa sille satelliittien radat. OpenWatchilla ei ole pääsyä internetiin, joten se pyytää ne OpenBridgeltä. Toiminto on kokeellinen, pois päältä, kunnes otat sen käyttöön, ja vaatii OpenBridgen version 0.3.0 ja OpenWatchin version 0.12.0 tai uudemman.',
       cards: [
         { title: 'Nykyiset radat julkisista tiedoista', text: 'Ne perustuvat siihen, mitä GPS-, GLONASS-, Galileo- ja BeiDou-satelliitit lähettävät ja mitä Saksan liittovaltion kartografia- ja geodesiavirasto BKG julkaisee. Ne ladataan vain, kun kello pyytää, enintään 15 minuutin välein.' },
         { title: 'Ennustetut radat Huaweilta', text: 'Toinen kytkin lisää lähipäivien radat, joita kello myös pyytää ja joita tekee vain Huawei. Ne tulevat Huawein palvelimilta ilman Huawei-tiliä.' },
@@ -91,7 +91,7 @@ const fi: Messages = {
       { title: 'Ei tiliä, ei Halen palvelinta', text: 'Kartat tulevat Mapsforge-karttojen julkiselta peilipalvelimelta ja satelliittitiedot BKG:ltä sekä Huaweilta vain, jos otat sen käyttöön.' }
     ],
     statusTitle: 'Missä mennään',
-    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty. Jaettujen tietojen lukeminen vaatii OpenVitalsin version 2.18.0 tai uudemman ja kartat version 2.22.3 tai uudemman. Satelliittitiedot ovat kokeellisia ja toistaiseksi vain OpenBridgen ja OpenWatchin nightly-versioissa. Seuraa työtä GitHubissa.'
+    statusText: 'Yhtään verkkopalvelua ei ole vielä yhdistetty. Jaettujen tietojen lukeminen vaatii OpenVitalsin version 2.18.0 tai uudemman ja kartat version 2.22.3 tai uudemman. Satelliittitiedot ovat kokeellisia ja vaativat OpenBridgen version 0.3.0 ja OpenWatchin version 0.12.0 tai uudemman. Seuraa työtä GitHubissa.'
   },
   websitePrivacy: {
     metaDescription: 'Mitä hale.ngo kerää vierailusi aikana: evästeettömät tilastot, kielieväste ja palvelinlokit.',
@@ -249,8 +249,8 @@ const fi: Messages = {
         text: 'Kaikki puettavan laitteesi mittaukset päätyvät Health Connectiin: univaiheet, syke, HRV, askeleet ja treenit näkyvät yhdessä selkeässä yhteenvedossa.'
       },
       {
-        title: 'Reaaliaikaiset anturit yhdistyvät suoraan',
-        text: 'BLE-sykevyöt sekä kadenssi- ja tehoanturit yhdistyvät edelleen suoraan sovellukseen ja välittävät reaaliaikaiset tiedot, kun tallennat treeniä, ja OpenWatchin kautta myös kellosi syke.'
+        title: 'Reaaliaikaiset anturit OpenWatchin kautta',
+        text: 'Sykevyöt, pyörän nopeus-, kadenssi- ja tehoanturit sekä juoksun jalka-anturit yhdistetään OpenWatchissa, ja ne antavat OpenVitalsille reaaliaikaista tietoa, kun tallennat treeniä, samoin kuin kellosi syke.'
       }
     ]
   },
@@ -270,7 +270,7 @@ const fi: Messages = {
       },
       {
         title: 'Tallenna aktiviteetteja ja treenejä',
-        text: 'GPS-reitit offline-kartoilla, jotka kääntyvät ja seuraavat sinua, CoMapsin reaaliaikainen käännöskohtainen opastus ja suunniteltu reitti kartalla, BLE-syke-, kadenssi- ja tehoanturit, ääni-ilmoitukset, kierrokset ja toistojen laskenta. Tallennukselle voi asettaa tavoitteen: ajan, matkan, tahdin, intervallit, sykealueen tai energiankulutuksen. Treenisuunnitelman teet kerran ja käyt sen läpi ohjattuna treeninä: jokaiselle harjoitukselle omat sarjat, paino ja lepoaika, puhelin laskee toistot ja lepoaika laskee alaspäin. Tuotujen ja tallennettujen reittien korkeustiedot korjataan puhelimeen tallennettujen korkeusruutujen avulla. Minkä tahansa treenin voi viedä ilman reittiä TCX-, FIT- tai CSV-tiedostona. Health Connectiin kirjoitetaan vasta, kun tallennat.',
+        text: 'GPS-reitit offline-kartoilla, jotka kääntyvät ja seuraavat sinua, CoMapsin reaaliaikainen käännöskohtainen opastus ja suunniteltu reitti kartalla, BLE-syke-, kadenssi- ja tehoanturit, ääni-ilmoitukset, kierrokset ja toistojen laskenta. GPS-kävely, -juoksu tai -pyöräily voi keskeytyä ja jatkua itsestään. Tallennukselle voi asettaa tavoitteen: ajan, matkan, tahdin, intervallit, sykealueen tai energiankulutuksen. Treenisuunnitelman teet kerran ja käyt sen läpi ohjattuna treeninä: jokaiselle harjoitukselle omat sarjat, paino ja lepoaika, puhelin laskee toistot ja lepoaika laskee alaspäin. Tuotujen ja tallennettujen reittien korkeustiedot korjataan puhelimeen tallennettujen korkeusruutujen avulla. Minkä tahansa treenin voi viedä ilman reittiä TCX-, FIT- tai CSV-tiedostona. Health Connectiin kirjoitetaan vasta, kun tallennat.',
         accent: '#d95c3f'
       },
       {

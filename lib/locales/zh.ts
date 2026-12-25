@@ -44,7 +44,7 @@ const zh: Messages = {
       { title: '华为和荣耀手环', text: '通过华为自己的蓝牙协议连接，无需华为应用或账号：步数、心率、血氧、含分期的睡眠、心率变异性以及带路线的锻炼同步到 Health Connect，另有手机通知和来电、音乐控制、天气、日历、闹钟、表盘、相机快门以及锻炼用的手机 GPS。已在 HUAWEI Band 11 上测试。OpenWatch 0.10.0 新增。' },
       { title: '小米 S400 体重秤', text: '每次称重都会立即写入 Health Connect，无论应用是否打开。体脂、去脂体重和身体水分由手机估算。' },
       { title: 'Omron 血压计', text: '支持 X2+ Connect 和 M2+ Connect，通过 Omron 自有协议读取。测量后不久，每次读数会连同脉搏写入 Health Connect，无论应用是否打开。OpenWatch 0.9.0 新增支持。' },
-      { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。OpenWatch 0.5.0 新增支持。' },
+      { title: '标准蓝牙设备', text: '支持蓝牙标准健康配置文件的心率带、体重秤、血压计和血糖仪：读数会写入 Health Connect。从 OpenWatch 0.12.0 起，还支持自行车速度、踏频和功率传感器以及跑步足部传感器，用于在 OpenVitals 中记录的锻炼。' },
       { title: '通过 LibrePods 连接 AirPods 和 Beats', text: 'AirPods Pro 3 测得、由 LibrePods 写入 Health Connect 的心率，会读回作为你在 OpenVitals 中记录锻炼时的实时心率。OpenWatch 不连接耳机，也不写入任何数据。OpenWatch 0.11.0 新增支持。' }
     ],
     privacyTitle: '你的数据去向',
@@ -71,7 +71,7 @@ const zh: Messages = {
     },
     satellites: {
       title: '为华为手表提供卫星数据',
-      text: '带 GPS 的华为手表从手机获得卫星轨道后，几秒内就能定位。OpenWatch 不能联网，因此会向 OpenBridge 请求这些数据。这是实验性功能，默认关闭，目前只在两款应用的每夜构建版（nightly）中提供。',
+      text: '带 GPS 的华为手表从手机获得卫星轨道后，几秒内就能定位。OpenWatch 不能联网，因此会向 OpenBridge 请求这些数据。这是实验性功能，默认关闭，需要 OpenBridge 0.3.0 和 OpenWatch 0.12.0 或更高版本。',
       cards: [
         { title: '来自公开数据的当前轨道', text: '根据 GPS、GLONASS、Galileo 和北斗卫星播发、由德国联邦测绘局（BKG）公布的数据生成。只有手表请求时才下载，最多每 15 分钟一次。' },
         { title: '来自华为的预测轨道', text: '第二个开关会加入未来几天的轨道，手表同样会请求它们，而且只有华为制作。数据来自华为的服务器，无需华为账号。' },
@@ -91,7 +91,7 @@ const zh: Messages = {
       { title: '无需账户，没有 Hale 服务器', text: '地图来自 Mapsforge 地图的公共镜像，卫星数据来自 BKG；只有在你开启后，才会从华为获取。' }
     ],
     statusTitle: '目前进展',
-    statusText: '目前还没有连接任何在线服务。读取共享数据需要 OpenVitals 2.18.0 或更高版本，地图需要 2.22.3 或更高版本。卫星数据是实验性功能，目前只在 OpenBridge 和 OpenWatch 的每夜构建版（nightly）中提供。可以在 GitHub 上关注进展。'
+    statusText: '目前还没有连接任何在线服务。读取共享数据需要 OpenVitals 2.18.0 或更高版本，地图需要 2.22.3 或更高版本。卫星数据是实验性功能，需要 OpenBridge 0.3.0 和 OpenWatch 0.12.0 或更高版本。可以在 GitHub 上关注进展。'
   },
   websitePrivacy: {
     metaDescription: '访问 hale.ngo 时会收集哪些信息：不使用 Cookie 的统计、语言 Cookie 和托管日志。',
@@ -249,8 +249,8 @@ const zh: Messages = {
         text: '可穿戴设备的各项指标都会进入 Health Connect：睡眠分期、心率、HRV、步数和锻炼，都显示在一个清晰的概览中。'
       },
       {
-        title: '实时传感器直接连接',
-        text: '记录锻炼时，BLE 心率带、踏频传感器和功率传感器仍会直接连接应用，提供实时数据；通过 OpenWatch，手表的心率也可以。'
+        title: '实时传感器通过 OpenWatch 连接',
+        text: '心率带、自行车速度、踏频和功率传感器以及跑步足部传感器在 OpenWatch 中配对，在你记录锻炼时向 OpenVitals 提供实时数据，手表的心率也是如此。'
       }
     ]
   },
@@ -270,7 +270,7 @@ const zh: Messages = {
       },
       {
         title: '记录活动与锻炼',
-        text: 'GPS 路线绘制在离线地图上，地图会随你转向并跟随你移动；CoMaps 实时提供转弯导航，并在地图上显示规划路线；支持 BLE 心率、踏频和功率传感器，还有语音播报、计圈和次数计数。记录时可以设定目标：时间、距离、配速、间歇、心率区间或消耗热量。训练计划只需创建一次，之后即可按引导逐步完成：每个动作可设置组数、重量和休息时间，次数由手机计数，休息时自动倒计时。导入和记录的路线，会用手机上存储的海拔瓦片校正海拔。任何锻炼都可以导出为 TCX、FIT 或 CSV（不含路线）。只有在你保存时，才会写入 Health Connect。',
+        text: 'GPS 路线绘制在离线地图上，地图会随你转向并跟随你移动；CoMaps 实时提供转弯导航，并在地图上显示规划路线；支持 BLE 心率、踏频和功率传感器，还有语音播报、计圈和次数计数。使用 GPS 的步行、跑步或骑行可以自动暂停和恢复。记录时可以设定目标：时间、距离、配速、间歇、心率区间或消耗热量。训练计划只需创建一次，之后即可按引导逐步完成：每个动作可设置组数、重量和休息时间，次数由手机计数，休息时自动倒计时。导入和记录的路线，会用手机上存储的海拔瓦片校正海拔。任何锻炼都可以导出为 TCX、FIT 或 CSV（不含路线）。只有在你保存时，才会写入 Health Connect。',
         accent: '#d95c3f'
       },
       {
